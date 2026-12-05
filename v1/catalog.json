@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "templates": [
     {
       "id": "drop-atlas-weekend",
@@ -58,6 +58,23 @@
         "gallery-citrus",
         "editorial-florals"
       ]
+    },
+    {
+      "id": "drop-sunday-letters",
+      "title": "Sunday Letters",
+      "theme": "Lifestyle",
+      "shape": "story",
+      "layouts": [
+        "masonry",
+        "offset"
+      ],
+      "palette": "olive",
+      "photos": [
+        "editorial-picnic",
+        "editorial-espresso",
+        "editorial-florals",
+        "gallery-stairwell"
+      ]
     }
   ],
   "reels": [
@@ -98,6 +115,11 @@
       "title": "Prism Butterfly",
       "asset": "remote-2ee52f94c6383dafdd29f471d04c17141563d7fff790d33e16781a751f72b397",
       "premium": false
+    },
+    {
+      "title": "Sunday Coffee",
+      "asset": "remote-edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314",
+      "premium": false
     }
   ],
   "assets": [
@@ -110,6 +132,11 @@
       "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
       "format": "ttf",
       "bytes": 360440
+    },
+    {
+      "sha256": "edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314",
+      "format": "png",
+      "bytes": 44337
     }
   ]
 }
