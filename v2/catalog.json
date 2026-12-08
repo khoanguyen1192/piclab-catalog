@@ -1,0 +1,4587 @@
+{
+  "templates": [
+    {
+      "id": "drop-atlas-weekend",
+      "title": "Weekend Atlas",
+      "theme": "Recaps",
+      "shape": "story",
+      "layouts": [
+        "offCenter",
+        "feature",
+        "masonry"
+      ],
+      "palette": "mist",
+      "photos": [
+        "editorial-museum",
+        "editorial-headland",
+        "editorial-espresso",
+        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+        "remote-18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1",
+        "editorial-florals"
+      ]
+    },
+    {
+      "id": "drop-alpine-post",
+      "title": "Alpine Post",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "feature",
+        "offset",
+        "diptych"
+      ],
+      "palette": "chalk",
+      "photos": [
+        "remote-7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614",
+        "editorial-lobby",
+        "editorial-headland",
+        "gallery-kayak",
+        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b"
+      ]
+    },
+    {
+      "id": "drop-table-for-two",
+      "title": "Table for Two",
+      "theme": "Food",
+      "shape": "square",
+      "layouts": [
+        "splitFocus",
+        "masonry"
+      ],
+      "palette": "rosewood",
+      "photos": [
+        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+        "editorial-espresso",
+        "editorial-picnic",
+        "gallery-citrus",
+        "editorial-florals"
+      ]
+    },
+    {
+      "id": "drop-sunday-letters",
+      "title": "Sunday Letters",
+      "theme": "Lifestyle",
+      "shape": "story",
+      "layouts": [
+        "masonry",
+        "offset"
+      ],
+      "palette": "olive",
+      "photos": [
+        "editorial-picnic",
+        "editorial-espresso",
+        "editorial-florals",
+        "gallery-stairwell"
+      ]
+    },
+    {
+      "id": "story-table-for-two",
+      "title": "Table for Two",
+      "layouts": [
+        "feature",
+        "offCenter"
+      ],
+      "shape": "story",
+      "spacing": "regular",
+      "palette": "oat",
+      "captionStyle": "editorial",
+      "signature": "AT THE TABLE",
+      "theme": "Food",
+      "photos": [
+        "editorial-espresso",
+        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+        "editorial-florals",
+        "editorial-picnic",
+        "gallery-citrus"
+      ]
+    },
+    {
+      "id": "portrait-after-the-rain",
+      "title": "After the Rain",
+      "layouts": [
+        "cascade",
+        "offset"
+      ],
+      "shape": "portrait",
+      "spacing": "compact",
+      "palette": "ink",
+      "captionStyle": "mono",
+      "signature": "AFTER HOURS",
+      "theme": "Style",
+      "photos": [
+        "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
+        "editorial-cyclist",
+        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+        "editorial-museum",
+        "editorial-lobby",
+        "gallery-stairwell"
+      ]
+    },
+    {
+      "id": "portrait-coastal-postcard",
+      "title": "Coastal Postcard",
+      "layouts": [
+        "feature"
+      ],
+      "shape": "portrait",
+      "spacing": "regular",
+      "palette": "chalk",
+      "captionStyle": "editorial",
+      "signature": "COASTAL NOTES",
+      "theme": "Travel",
+      "photos": [
+        "editorial-headland",
+        "gallery-citrus",
+        "gallery-stairwell"
+      ]
+    },
+    {
+      "id": "portrait-city-issue",
+      "title": "City Issue",
+      "layouts": [
+        "cascade"
+      ],
+      "shape": "portrait",
+      "spacing": "compact",
+      "palette": "ink",
+      "captionStyle": "modern",
+      "signature": "STREET NOTES",
+      "theme": "Style",
+      "photos": [
+        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+        "editorial-museum",
+        "editorial-cyclist",
+        "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233"
+      ]
+    },
+    {
+      "id": "story-bloom-notes",
+      "title": "Bloom Notes",
+      "layouts": [
+        "feature"
+      ],
+      "shape": "story",
+      "spacing": "regular",
+      "palette": "olive",
+      "captionStyle": "editorial",
+      "signature": "BOTANICAL EDIT",
+      "theme": "Lifestyle",
+      "photos": [
+        "editorial-florals",
+        "editorial-picnic",
+        "remote-18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1"
+      ]
+    },
+    {
+      "id": "story-dinner-party",
+      "title": "Dinner Party",
+      "layouts": [
+        "feature"
+      ],
+      "shape": "story",
+      "spacing": "regular",
+      "palette": "rosewood",
+      "captionStyle": "editorial",
+      "signature": "AFTER HOURS",
+      "theme": "Occasions",
+      "photos": [
+        "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6",
+        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+        "editorial-florals"
+      ]
+    },
+    {
+      "id": "portrait-check-in",
+      "title": "Late Check-In",
+      "layouts": [
+        "offset",
+        "feature"
+      ],
+      "shape": "portrait",
+      "spacing": "compact",
+      "palette": "pine",
+      "captionStyle": "mono",
+      "signature": "ROOM KEY",
+      "theme": "Travel",
+      "photos": [
+        "editorial-lobby",
+        "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
+        "gallery-stairwell",
+        "gallery-citrus",
+        "editorial-museum"
+      ]
+    },
+    {
+      "id": "story-alpine",
+      "title": "Above the Timberline",
+      "layouts": [
+        "feature"
+      ],
+      "shape": "story",
+      "spacing": "compact",
+      "palette": "mist",
+      "captionStyle": "mono",
+      "signature": "ALPINE CLUB",
+      "theme": "Travel",
+      "photos": [
+        "remote-7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614",
+        "editorial-headland",
+        "editorial-lobby"
+      ]
+    },
+    {
+      "id": "classic-tart",
+      "title": "Lemon & Linen",
+      "layouts": [
+        "feature"
+      ],
+      "shape": "classic",
+      "spacing": "regular",
+      "palette": "oat",
+      "captionStyle": "editorial",
+      "signature": "AT THE TABLE",
+      "theme": "Food",
+      "photos": [
+        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+        "editorial-espresso",
+        "editorial-picnic"
+      ]
+    },
+    {
+      "id": "square-soft-focus",
+      "title": "Soft Focus",
+      "layouts": [
+        "offset"
+      ],
+      "shape": "square",
+      "spacing": "regular",
+      "palette": "lavender",
+      "captionStyle": "editorial",
+      "signature": "IN SEASON",
+      "theme": "Lifestyle",
+      "photos": [
+        "editorial-florals",
+        "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6"
+      ]
+    },
+    {
+      "id": "portrait-structure",
+      "title": "Lines of Light",
+      "layouts": [
+        "splitFocus"
+      ],
+      "shape": "portrait",
+      "spacing": "compact",
+      "palette": "chalk",
+      "captionStyle": "mono",
+      "signature": "FORM STUDY",
+      "theme": "Minimal",
+      "photos": [
+        "editorial-museum",
+        "editorial-lobby",
+        "gallery-kayak",
+        "coast"
+      ]
+    },
+    {
+      "id": "story-weekend-recap",
+      "title": "Weekend Recap",
+      "layouts": [
+        "cascade",
+        "offCenter"
+      ],
+      "shape": "story",
+      "spacing": "compact",
+      "palette": "oat",
+      "captionStyle": "mono",
+      "signature": "THE WEEKEND",
+      "theme": "Recaps",
+      "photos": [
+        "editorial-lobby",
+        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+        "editorial-cyclist",
+        "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
+        "editorial-florals"
+      ]
+    },
+    {
+      "id": "story-city-in-six",
+      "title": "City in Six",
+      "layouts": [
+        "feature",
+        "feature"
+      ],
+      "shape": "story",
+      "spacing": "regular",
+      "palette": "ink",
+      "captionStyle": "modern",
+      "signature": "CONTACT SHEET",
+      "theme": "Recaps",
+      "photos": [
+        "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
+        "editorial-cyclist",
+        "editorial-museum",
+        "gallery-stairwell",
+        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+        "gallery-citrus"
+      ]
+    },
+    {
+      "id": "story-quiet-month",
+      "title": "A Quiet Month",
+      "layouts": [
+        "splitFocus",
+        "offset"
+      ],
+      "shape": "story",
+      "spacing": "regular",
+      "palette": "olive",
+      "captionStyle": "editorial",
+      "signature": "LITTLE MOMENTS",
+      "theme": "Recaps",
+      "photos": [
+        "editorial-florals",
+        "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6",
+        "editorial-picnic",
+        "editorial-espresso",
+        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+        "editorial-headland"
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "name": "Atlas in Motion",
+      "sound": "Warm piano",
+      "bpm": 104,
+      "beatPattern": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "ratio": "9:16",
+      "instrument": "keys",
+      "notes": [
+        196,
+        246.94,
+        293.66,
+        392,
+        220,
+        261.63,
+        329.63,
+        440
+      ],
+      "cover": "editorial-museum",
+      "styling": {
+        "title": "WEEKEND ATLAS",
+        "type": "Masthead",
+        "filter": "Amber",
+        "position": 0.7
+      },
+      "theme": "Recaps"
+    },
+    {
+      "name": "Daybook",
+      "sound": "Soft keys",
+      "bpm": 96,
+      "beatPattern": [
+        4
+      ],
+      "ratio": "9:16",
+      "instrument": "keys",
+      "notes": [
+        261.63,
+        329.63,
+        392,
+        440,
+        293.66,
+        349.23,
+        440,
+        392
+      ],
+      "cover": "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+      "styling": {
+        "title": "A day in frames",
+        "type": "Postcard",
+        "filter": "Fade",
+        "position": 0.72
+      },
+      "theme": "Recaps"
+    },
+    {
+      "name": "After Hours",
+      "sound": "Electronic pulse",
+      "bpm": 120,
+      "beatPattern": [
+        2
+      ],
+      "ratio": "9:16",
+      "instrument": "pulse",
+      "notes": [
+        130.81,
+        164.81,
+        196,
+        164.81,
+        116.54,
+        155.56,
+        174.61,
+        155.56
+      ],
+      "cover": "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
+      "styling": {
+        "title": "After hours",
+        "type": "After Hours",
+        "filter": "Cinema",
+        "position": 0.26
+      },
+      "theme": "Lifestyle"
+    },
+    {
+      "name": "Postcard",
+      "sound": "Warm arpeggio",
+      "bpm": 84,
+      "beatPattern": [
+        4
+      ],
+      "ratio": "4:5",
+      "instrument": "pluck",
+      "notes": [
+        196,
+        246.94,
+        293.66,
+        369.99,
+        220,
+        261.63,
+        329.63,
+        392
+      ],
+      "cover": "gallery-citrus",
+      "styling": {
+        "title": "Wish you were here",
+        "type": "Matchbook",
+        "filter": "Amber",
+        "position": 0.66
+      },
+      "theme": "Travel"
+    },
+    {
+      "name": "Coast Cut",
+      "sound": "Syncopated plucks",
+      "bpm": 108,
+      "beatPattern": [
+        4,
+        2,
+        2
+      ],
+      "ratio": "9:16",
+      "instrument": "pluck",
+      "notes": [
+        174.61,
+        220,
+        261.63,
+        329.63,
+        146.83,
+        220,
+        293.66,
+        261.63
+      ],
+      "cover": "editorial-headland",
+      "styling": {
+        "title": "On the coast",
+        "type": "Postcard",
+        "filter": "Amber",
+        "position": 0.28
+      },
+      "theme": "Travel"
+    },
+    {
+      "name": "Night Edit",
+      "sound": "Deep synth",
+      "bpm": 128,
+      "beatPattern": [
+        2,
+        1,
+        1,
+        4
+      ],
+      "ratio": "9:16",
+      "instrument": "pulse",
+      "notes": [
+        98,
+        98,
+        146.83,
+        130.81,
+        110,
+        110,
+        164.81,
+        130.81
+      ],
+      "cover": "editorial-cyclist",
+      "styling": {
+        "title": "AFTER DARK",
+        "type": "Masthead",
+        "filter": "Mono",
+        "position": 0.46
+      },
+      "theme": "Style"
+    },
+    {
+      "name": "City Lines",
+      "sound": "Midtempo keys",
+      "bpm": 102,
+      "beatPattern": [
+        4,
+        4,
+        2
+      ],
+      "ratio": "3:4",
+      "instrument": "keys",
+      "notes": [
+        220,
+        329.63,
+        440,
+        493.88,
+        196,
+        293.66,
+        392,
+        440
+      ],
+      "cover": "editorial-museum",
+      "styling": {
+        "title": "CITY LINES",
+        "type": "Byline",
+        "filter": "Mono",
+        "position": 0.68
+      },
+      "theme": "Minimal"
+    },
+    {
+      "name": "Market Morning",
+      "sound": "Bright plucks",
+      "bpm": 114,
+      "beatPattern": [
+        2,
+        3,
+        3
+      ],
+      "ratio": "9:16",
+      "instrument": "pluck",
+      "notes": [
+        261.63,
+        392,
+        329.63,
+        523.25,
+        293.66,
+        440,
+        349.23,
+        587.33
+      ],
+      "cover": "editorial-picnic",
+      "styling": {
+        "title": "Market morning",
+        "type": "Field Notes",
+        "filter": "Amber",
+        "position": 0.22
+      },
+      "theme": "Food"
+    },
+    {
+      "name": "In Bloom",
+      "sound": "Airy keys",
+      "bpm": 88,
+      "beatPattern": [
+        4,
+        6,
+        2
+      ],
+      "ratio": "4:5",
+      "instrument": "keys",
+      "notes": [
+        174.61,
+        261.63,
+        329.63,
+        440,
+        196,
+        293.66,
+        349.23,
+        493.88
+      ],
+      "cover": "editorial-florals",
+      "styling": {
+        "title": "In bloom",
+        "type": "After Hours",
+        "filter": "Fade",
+        "position": 0.65
+      },
+      "theme": "Lifestyle"
+    },
+    {
+      "name": "Street Edit",
+      "sound": "Syncopated synth",
+      "bpm": 122,
+      "beatPattern": [
+        2,
+        2,
+        4
+      ],
+      "ratio": "9:16",
+      "instrument": "pulse",
+      "notes": [
+        110,
+        164.81,
+        123.47,
+        146.83,
+        130.81,
+        196,
+        146.83,
+        164.81
+      ],
+      "cover": "remote-18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1",
+      "styling": {
+        "title": "STREET EDIT",
+        "type": "Masthead",
+        "filter": "Cinema",
+        "position": 0.27
+      },
+      "theme": "Style"
+    },
+    {
+      "name": "Make a Wish",
+      "sound": "Sparkling keys",
+      "bpm": 116,
+      "beatPattern": [
+        4,
+        2,
+        4
+      ],
+      "ratio": "9:16",
+      "instrument": "keys",
+      "notes": [
+        261.63,
+        392,
+        523.25,
+        440,
+        329.63,
+        493.88,
+        392,
+        587.33
+      ],
+      "cover": "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6",
+      "styling": {
+        "title": "Make a wish",
+        "type": "After Hours",
+        "filter": "Amber",
+        "position": 0.7
+      },
+      "theme": "Occasions"
+    },
+    {
+      "name": "Alpine Hours",
+      "sound": "Slow plucks",
+      "bpm": 89,
+      "beatPattern": [
+        4,
+        3,
+        3
+      ],
+      "ratio": "9:16",
+      "instrument": "pluck",
+      "notes": [
+        164.81,
+        246.94,
+        329.63,
+        369.99,
+        220,
+        277.18,
+        329.63,
+        440
+      ],
+      "cover": "remote-7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614",
+      "styling": {
+        "title": "ALPINE HOURS",
+        "type": "Byline",
+        "filter": "Fade",
+        "position": 0.24
+      },
+      "theme": "Travel"
+    }
+  ],
+  "stickers": [
+    {
+      "title": "Prism Butterfly",
+      "asset": "remote-2ee52f94c6383dafdd29f471d04c17141563d7fff790d33e16781a751f72b397",
+      "premium": false
+    },
+    {
+      "title": "Sunday Coffee",
+      "asset": "remote-edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314",
+      "premium": false
+    },
+    {
+      "title": "Clementine",
+      "id": "art:sticker-weekend-3",
+      "asset": "sticker-weekend-3",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Porcelain Flower",
+      "id": "art:sticker-weekend-5",
+      "asset": "sticker-weekend-5",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Cobalt Shell",
+      "id": "art:sticker-weekend-6",
+      "asset": "sticker-weekend-6",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Amber Shades",
+      "id": "art:sticker-weekend-7",
+      "asset": "sticker-weekend-7",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Ballet Flat",
+      "id": "art:sticker-weekend-8",
+      "asset": "sticker-weekend-8",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Pressed Cosmos",
+      "id": "art:sticker-weekend-10",
+      "asset": "sticker-weekend-10",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Paper Tag",
+      "id": "art:sticker-weekend-12",
+      "asset": "sticker-weekend-12",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Blue Cherries",
+      "id": "art:sticker-weekend-14",
+      "asset": "sticker-weekend-14",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Croissant",
+      "id": "art:sticker-weekend-15",
+      "asset": "sticker-weekend-15",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Gingham Heart",
+      "id": "art:sticker-weekend-16",
+      "asset": "sticker-weekend-16",
+      "pack": "Weekend",
+      "premium": true
+    },
+    {
+      "title": "Tulip",
+      "id": "art:sticker-flower-market-1",
+      "asset": "sticker-flower-market-1",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Rose",
+      "id": "art:sticker-flower-market-2",
+      "asset": "sticker-flower-market-2",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Sunflower",
+      "id": "art:sticker-flower-market-3",
+      "asset": "sticker-flower-market-3",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Hibiscus",
+      "id": "art:sticker-flower-market-4",
+      "asset": "sticker-flower-market-4",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Lotus",
+      "id": "art:sticker-flower-market-5",
+      "asset": "sticker-flower-market-5",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Cherry Blossom",
+      "id": "art:sticker-flower-market-6",
+      "asset": "sticker-flower-market-6",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Blossom",
+      "id": "art:sticker-flower-market-7",
+      "asset": "sticker-flower-market-7",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Seedling",
+      "id": "art:sticker-flower-market-8",
+      "asset": "sticker-flower-market-8",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Herbs",
+      "id": "art:sticker-flower-market-9",
+      "asset": "sticker-flower-market-9",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Clover",
+      "id": "art:sticker-flower-market-10",
+      "asset": "sticker-flower-market-10",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Potted Plant",
+      "id": "art:sticker-flower-market-11",
+      "asset": "sticker-flower-market-11",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Cactus",
+      "id": "art:sticker-flower-market-12",
+      "asset": "sticker-flower-market-12",
+      "pack": "Flower Market",
+      "premium": true
+    },
+    {
+      "title": "Lemon",
+      "id": "art:sticker-cafe-table-1",
+      "asset": "sticker-cafe-table-1",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Strawberry",
+      "id": "art:sticker-cafe-table-2",
+      "asset": "sticker-cafe-table-2",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Cherries",
+      "id": "art:sticker-cafe-table-3",
+      "asset": "sticker-cafe-table-3",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Peach",
+      "id": "art:sticker-cafe-table-4",
+      "asset": "sticker-cafe-table-4",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Grapes",
+      "id": "art:sticker-cafe-table-5",
+      "asset": "sticker-cafe-table-5",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Watermelon",
+      "id": "art:sticker-cafe-table-6",
+      "asset": "sticker-cafe-table-6",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Butter Croissant",
+      "id": "art:sticker-cafe-table-7",
+      "asset": "sticker-cafe-table-7",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Pretzel",
+      "id": "art:sticker-cafe-table-8",
+      "asset": "sticker-cafe-table-8",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Pancakes",
+      "id": "art:sticker-cafe-table-9",
+      "asset": "sticker-cafe-table-9",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Green Tea",
+      "id": "art:sticker-cafe-table-10",
+      "asset": "sticker-cafe-table-10",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Bubble Tea",
+      "id": "art:sticker-cafe-table-11",
+      "asset": "sticker-cafe-table-11",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "Doughnut",
+      "id": "art:sticker-cafe-table-12",
+      "asset": "sticker-cafe-table-12",
+      "pack": "Cafe Table",
+      "premium": true
+    },
+    {
+      "title": "National Park",
+      "id": "art:sticker-weekend-away-1",
+      "asset": "sticker-weekend-away-1",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Compass",
+      "id": "art:sticker-weekend-away-2",
+      "asset": "sticker-weekend-away-2",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Campsite",
+      "id": "art:sticker-weekend-away-3",
+      "asset": "sticker-weekend-away-3",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Mountain",
+      "id": "art:sticker-weekend-away-4",
+      "asset": "sticker-weekend-away-4",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Island",
+      "id": "art:sticker-weekend-away-5",
+      "asset": "sticker-weekend-away-5",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Luggage",
+      "id": "art:sticker-weekend-away-6",
+      "asset": "sticker-weekend-away-6",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Globe",
+      "id": "art:sticker-weekend-away-7",
+      "asset": "sticker-weekend-away-7",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Tent",
+      "id": "art:sticker-weekend-away-8",
+      "asset": "sticker-weekend-away-8",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Sunrise",
+      "id": "art:sticker-weekend-away-9",
+      "asset": "sticker-weekend-away-9",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Sunset",
+      "id": "art:sticker-weekend-away-10",
+      "asset": "sticker-weekend-away-10",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Sailboat",
+      "id": "art:sticker-weekend-away-11",
+      "asset": "sticker-weekend-away-11",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Departure",
+      "id": "art:sticker-weekend-away-12",
+      "asset": "sticker-weekend-away-12",
+      "pack": "Weekend Away",
+      "premium": true
+    },
+    {
+      "title": "Roller Skate",
+      "id": "art:sticker-after-hours-1",
+      "asset": "sticker-after-hours-1",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Disco Ball",
+      "id": "art:sticker-after-hours-2",
+      "asset": "sticker-after-hours-2",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Headphones",
+      "id": "art:sticker-after-hours-3",
+      "asset": "sticker-after-hours-3",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Paint Palette",
+      "id": "art:sticker-after-hours-4",
+      "asset": "sticker-after-hours-4",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Game Controller",
+      "id": "art:sticker-after-hours-5",
+      "asset": "sticker-after-hours-5",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Microphone",
+      "id": "art:sticker-after-hours-6",
+      "asset": "sticker-after-hours-6",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Electric Guitar",
+      "id": "art:sticker-after-hours-7",
+      "asset": "sticker-after-hours-7",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Clapperboard",
+      "id": "art:sticker-after-hours-8",
+      "asset": "sticker-after-hours-8",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Movie Camera",
+      "id": "art:sticker-after-hours-9",
+      "asset": "sticker-after-hours-9",
+      "pack": "After Hours",
+      "premium": true
+    },
+    {
+      "title": "Fountain Pen",
+      "id": "art:sticker-keepsakes-1",
+      "asset": "sticker-keepsakes-1",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Wax Seal",
+      "id": "art:sticker-keepsakes-2",
+      "asset": "sticker-keepsakes-2",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Checker Stamp",
+      "id": "art:sticker-keepsakes-3",
+      "asset": "sticker-keepsakes-3",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Silver Key",
+      "id": "art:sticker-keepsakes-4",
+      "asset": "sticker-keepsakes-4",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Blue Star Charm",
+      "id": "art:sticker-keepsakes-5",
+      "asset": "sticker-keepsakes-5",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Lilac Scrunchie",
+      "id": "art:sticker-keepsakes-6",
+      "asset": "sticker-keepsakes-6",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Strawberry",
+      "id": "art:sticker-keepsakes-7",
+      "asset": "sticker-keepsakes-7",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Espresso Cups",
+      "id": "art:sticker-keepsakes-8",
+      "asset": "sticker-keepsakes-8",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Paper Sun",
+      "id": "art:sticker-keepsakes-9",
+      "asset": "sticker-keepsakes-9",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Checked Ribbon",
+      "id": "art:sticker-keepsakes-10",
+      "asset": "sticker-keepsakes-10",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Flower Stamp",
+      "id": "art:sticker-keepsakes-11",
+      "asset": "sticker-keepsakes-11",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Poodle Charm",
+      "id": "art:sticker-keepsakes-12",
+      "asset": "sticker-keepsakes-12",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Red Scribble",
+      "id": "art:sticker-keepsakes-13",
+      "asset": "sticker-keepsakes-13",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Mimosa Sprig",
+      "id": "art:sticker-keepsakes-14",
+      "asset": "sticker-keepsakes-14",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Chrome Heart",
+      "id": "art:sticker-keepsakes-15",
+      "asset": "sticker-keepsakes-15",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Lace Ribbon",
+      "id": "art:sticker-keepsakes-16",
+      "asset": "sticker-keepsakes-16",
+      "pack": "Keepsakes",
+      "premium": true
+    },
+    {
+      "title": "Sailboat Stamp",
+      "id": "art:sticker-souvenirs-1",
+      "asset": "sticker-souvenirs-1",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Silk Bow",
+      "id": "art:sticker-souvenirs-2",
+      "asset": "sticker-souvenirs-2",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Blue Film Camera",
+      "id": "art:sticker-souvenirs-3",
+      "asset": "sticker-souvenirs-3",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Pressed Chamomile",
+      "id": "art:sticker-souvenirs-4",
+      "asset": "sticker-souvenirs-4",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Cherry Shades",
+      "id": "art:sticker-souvenirs-5",
+      "asset": "sticker-souvenirs-5",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Pearl Shell",
+      "id": "art:sticker-souvenirs-6",
+      "asset": "sticker-souvenirs-6",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Olive Ticket",
+      "id": "art:sticker-souvenirs-7",
+      "asset": "sticker-souvenirs-7",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Gingham Keepsake",
+      "id": "art:sticker-souvenirs-8",
+      "asset": "sticker-souvenirs-8",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Silver Spark",
+      "id": "art:sticker-souvenirs-9",
+      "asset": "sticker-souvenirs-9",
+      "pack": "Souvenirs",
+      "premium": true
+    },
+    {
+      "title": "Motel Key",
+      "id": "art:sticker-playdate-1",
+      "asset": "sticker-playdate-1",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Mountain Postcard",
+      "id": "art:sticker-playdate-2",
+      "asset": "sticker-playdate-2",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Enamel Compass",
+      "id": "art:sticker-playdate-3",
+      "asset": "sticker-playdate-3",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Roller Skate",
+      "id": "art:sticker-playdate-4",
+      "asset": "sticker-playdate-4",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Star Pennant",
+      "id": "art:sticker-playdate-5",
+      "asset": "sticker-playdate-5",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Film Canister",
+      "id": "art:sticker-playdate-6",
+      "asset": "sticker-playdate-6",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Iris Stamp",
+      "id": "art:sticker-playdate-7",
+      "asset": "sticker-playdate-7",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Cherry Pie",
+      "id": "art:sticker-playdate-8",
+      "asset": "sticker-playdate-8",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Lilac Balloon",
+      "id": "art:sticker-playdate-9",
+      "asset": "sticker-playdate-9",
+      "pack": "Playdate",
+      "premium": true
+    },
+    {
+      "title": "Fluent Sparkles",
+      "id": "art:sticker-fluent-1",
+      "asset": "sticker-fluent-1",
+      "pack": "Fluent",
+      "premium": true
+    },
+    {
+      "title": "Fluent Heart",
+      "id": "art:sticker-fluent-2",
+      "asset": "sticker-fluent-2",
+      "pack": "Fluent",
+      "premium": true
+    },
+    {
+      "title": "Fluent Camera",
+      "id": "art:sticker-fluent-4",
+      "asset": "sticker-fluent-4",
+      "pack": "Fluent",
+      "premium": true
+    },
+    {
+      "title": "Fluent Cupcake",
+      "id": "art:sticker-fluent-5",
+      "asset": "sticker-fluent-5",
+      "pack": "Fluent",
+      "premium": true
+    },
+    {
+      "title": "Fluent Butterfly",
+      "id": "art:sticker-fluent-6",
+      "asset": "sticker-fluent-6",
+      "pack": "Fluent",
+      "premium": true
+    },
+    {
+      "title": "Roller Girl",
+      "id": "art:sticker-open-doodles-2",
+      "asset": "sticker-open-doodles-2",
+      "pack": "Open Doodles",
+      "premium": true
+    },
+    {
+      "title": "Plant Friend",
+      "id": "art:sticker-open-doodles-3",
+      "asset": "sticker-open-doodles-3",
+      "pack": "Open Doodles",
+      "premium": true
+    },
+    {
+      "title": "Corduroy Cap",
+      "id": "art:sticker-weekend-objects-1",
+      "asset": "sticker-weekend-objects-1",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Ivory Snapshot",
+      "id": "art:sticker-weekend-objects-2",
+      "asset": "sticker-weekend-objects-2",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Canvas Tote",
+      "id": "art:sticker-weekend-objects-3",
+      "asset": "sticker-weekend-objects-3",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Amber Perfume",
+      "id": "art:sticker-weekend-objects-4",
+      "asset": "sticker-weekend-objects-4",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Canvas Sneaker",
+      "id": "art:sticker-weekend-objects-5",
+      "asset": "sticker-weekend-objects-5",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Burgundy Headphones",
+      "id": "art:sticker-weekend-objects-6",
+      "asset": "sticker-weekend-objects-6",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Silver Hair Clip",
+      "id": "art:sticker-weekend-objects-7",
+      "asset": "sticker-weekend-objects-7",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Blood Orange",
+      "id": "art:sticker-weekend-objects-8",
+      "asset": "sticker-weekend-objects-8",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Fresh Cherries",
+      "id": "art:sticker-weekend-objects-9",
+      "asset": "sticker-weekend-objects-9",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Gingham Picnic",
+      "id": "art:sticker-weekend-objects-10",
+      "asset": "sticker-weekend-objects-10",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Silver Flip Phone",
+      "id": "art:sticker-weekend-objects-11",
+      "asset": "sticker-weekend-objects-11",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Daisy Cutout",
+      "id": "art:sticker-weekend-objects-12",
+      "asset": "sticker-weekend-objects-12",
+      "pack": "Weekend Objects",
+      "premium": true
+    },
+    {
+      "title": "Bagel",
+      "id": "art:sticker-coffee-run-1",
+      "asset": "sticker-coffee-run-1",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Waffle",
+      "id": "art:sticker-coffee-run-2",
+      "asset": "sticker-coffee-run-2",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Honey pot",
+      "id": "art:sticker-coffee-run-3",
+      "asset": "sticker-coffee-run-3",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Cookie",
+      "id": "art:sticker-coffee-run-4",
+      "asset": "sticker-coffee-run-4",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Chocolate bar",
+      "id": "art:sticker-coffee-run-5",
+      "asset": "sticker-coffee-run-5",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Glass of milk",
+      "id": "art:sticker-coffee-run-6",
+      "asset": "sticker-coffee-run-6",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Baguette bread",
+      "id": "art:sticker-coffee-run-7",
+      "asset": "sticker-coffee-run-7",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Shortcake",
+      "id": "art:sticker-coffee-run-8",
+      "asset": "sticker-coffee-run-8",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Jar",
+      "id": "art:sticker-coffee-run-9",
+      "asset": "sticker-coffee-run-9",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Coconut",
+      "id": "art:sticker-coffee-run-10",
+      "asset": "sticker-coffee-run-10",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Dumpling",
+      "id": "art:sticker-coffee-run-11",
+      "asset": "sticker-coffee-run-11",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Bento box",
+      "id": "art:sticker-coffee-run-12",
+      "asset": "sticker-coffee-run-12",
+      "pack": "Coffee Run",
+      "premium": true
+    },
+    {
+      "title": "Billed cap",
+      "id": "art:sticker-daily-fits-1",
+      "asset": "sticker-daily-fits-1",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Handbag",
+      "id": "art:sticker-daily-fits-2",
+      "asset": "sticker-daily-fits-2",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Lipstick",
+      "id": "art:sticker-daily-fits-3",
+      "asset": "sticker-daily-fits-3",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Jeans",
+      "id": "art:sticker-daily-fits-4",
+      "asset": "sticker-daily-fits-4",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Scarf",
+      "id": "art:sticker-daily-fits-5",
+      "asset": "sticker-daily-fits-5",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Running shoe",
+      "id": "art:sticker-daily-fits-6",
+      "asset": "sticker-daily-fits-6",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Dress",
+      "id": "art:sticker-daily-fits-7",
+      "asset": "sticker-daily-fits-7",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "T-shirt",
+      "id": "art:sticker-daily-fits-8",
+      "asset": "sticker-daily-fits-8",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Coat",
+      "id": "art:sticker-daily-fits-9",
+      "asset": "sticker-daily-fits-9",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Glasses",
+      "id": "art:sticker-daily-fits-10",
+      "asset": "sticker-daily-fits-10",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Lotion bottle",
+      "id": "art:sticker-daily-fits-11",
+      "asset": "sticker-daily-fits-11",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Mirror",
+      "id": "art:sticker-daily-fits-12",
+      "asset": "sticker-daily-fits-12",
+      "pack": "Daily Fits",
+      "premium": true
+    },
+    {
+      "title": "Film projector",
+      "id": "art:sticker-studio-desk-1",
+      "asset": "sticker-studio-desk-1",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Videocassette",
+      "id": "art:sticker-studio-desk-2",
+      "asset": "sticker-studio-desk-2",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Film frames",
+      "id": "art:sticker-studio-desk-3",
+      "asset": "sticker-studio-desk-3",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Radio",
+      "id": "art:sticker-studio-desk-4",
+      "asset": "sticker-studio-desk-4",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Notebook with decorative cover",
+      "id": "art:sticker-studio-desk-5",
+      "asset": "sticker-studio-desk-5",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Crayon",
+      "id": "art:sticker-studio-desk-6",
+      "asset": "sticker-studio-desk-6",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Paintbrush",
+      "id": "art:sticker-studio-desk-7",
+      "asset": "sticker-studio-desk-7",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Pencil",
+      "id": "art:sticker-studio-desk-8",
+      "asset": "sticker-studio-desk-8",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Scissors",
+      "id": "art:sticker-studio-desk-9",
+      "asset": "sticker-studio-desk-9",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Paperclip",
+      "id": "art:sticker-studio-desk-10",
+      "asset": "sticker-studio-desk-10",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Calendar",
+      "id": "art:sticker-studio-desk-11",
+      "asset": "sticker-studio-desk-11",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Open book",
+      "id": "art:sticker-studio-desk-12",
+      "asset": "sticker-studio-desk-12",
+      "pack": "Studio Desk",
+      "premium": true
+    },
+    {
+      "title": "Admission tickets",
+      "id": "art:sticker-city-break-1",
+      "asset": "sticker-city-break-1",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Cityscape at dusk",
+      "id": "art:sticker-city-break-2",
+      "asset": "sticker-city-break-2",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Fountain",
+      "id": "art:sticker-city-break-3",
+      "asset": "sticker-city-break-3",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Taxi",
+      "id": "art:sticker-city-break-4",
+      "asset": "sticker-city-break-4",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Light rail",
+      "id": "art:sticker-city-break-5",
+      "asset": "sticker-city-break-5",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Kick scooter",
+      "id": "art:sticker-city-break-6",
+      "asset": "sticker-city-break-6",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Motor scooter",
+      "id": "art:sticker-city-break-7",
+      "asset": "sticker-city-break-7",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Bridge at night",
+      "id": "art:sticker-city-break-8",
+      "asset": "sticker-city-break-8",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Department store",
+      "id": "art:sticker-city-break-9",
+      "asset": "sticker-city-break-9",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Beach with umbrella",
+      "id": "art:sticker-city-break-10",
+      "asset": "sticker-city-break-10",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Hiking boot",
+      "id": "art:sticker-city-break-11",
+      "asset": "sticker-city-break-11",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Backpack",
+      "id": "art:sticker-city-break-12",
+      "asset": "sticker-city-break-12",
+      "pack": "City Break",
+      "premium": true
+    },
+    {
+      "title": "Crystal ball",
+      "id": "art:sticker-night-shift-1",
+      "asset": "sticker-night-shift-1",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Studio microphone",
+      "id": "art:sticker-night-shift-2",
+      "asset": "sticker-night-shift-2",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Musical keyboard",
+      "id": "art:sticker-night-shift-3",
+      "asset": "sticker-night-shift-3",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Saxophone",
+      "id": "art:sticker-night-shift-4",
+      "asset": "sticker-night-shift-4",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Violin",
+      "id": "art:sticker-night-shift-5",
+      "asset": "sticker-night-shift-5",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Long drum",
+      "id": "art:sticker-night-shift-6",
+      "asset": "sticker-night-shift-6",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Sparkler",
+      "id": "art:sticker-night-shift-7",
+      "asset": "sticker-night-shift-7",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Fireworks",
+      "id": "art:sticker-night-shift-8",
+      "asset": "sticker-night-shift-8",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Tropical drink",
+      "id": "art:sticker-night-shift-9",
+      "asset": "sticker-night-shift-9",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Clinking glasses",
+      "id": "art:sticker-night-shift-10",
+      "asset": "sticker-night-shift-10",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Red paper lantern",
+      "id": "art:sticker-night-shift-11",
+      "asset": "sticker-night-shift-11",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Loudspeaker",
+      "id": "art:sticker-night-shift-12",
+      "asset": "sticker-night-shift-12",
+      "pack": "Night Shift",
+      "premium": true
+    },
+    {
+      "title": "Bouquet",
+      "id": "art:sticker-little-garden-1",
+      "asset": "sticker-little-garden-1",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Brown mushroom",
+      "id": "art:sticker-little-garden-2",
+      "asset": "sticker-little-garden-2",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Lady beetle",
+      "id": "art:sticker-little-garden-3",
+      "asset": "sticker-little-garden-3",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Honeybee",
+      "id": "art:sticker-little-garden-4",
+      "asset": "sticker-little-garden-4",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Snail",
+      "id": "art:sticker-little-garden-5",
+      "asset": "sticker-little-garden-5",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Jellyfish",
+      "id": "art:sticker-little-garden-6",
+      "asset": "sticker-little-garden-6",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Coral",
+      "id": "art:sticker-little-garden-7",
+      "asset": "sticker-little-garden-7",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Dove",
+      "id": "art:sticker-little-garden-8",
+      "asset": "sticker-little-garden-8",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Paw prints",
+      "id": "art:sticker-little-garden-9",
+      "asset": "sticker-little-garden-9",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Tropical fish",
+      "id": "art:sticker-little-garden-10",
+      "asset": "sticker-little-garden-10",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Fallen leaf",
+      "id": "art:sticker-little-garden-11",
+      "asset": "sticker-little-garden-11",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "White flower",
+      "id": "art:sticker-little-garden-12",
+      "asset": "sticker-little-garden-12",
+      "pack": "Little Garden",
+      "premium": true
+    },
+    {
+      "title": "Avocado",
+      "id": "art:sticker-in-season-1",
+      "asset": "sticker-in-season-1",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Carrot",
+      "id": "art:sticker-in-season-2",
+      "asset": "sticker-in-season-2",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Kiwi fruit",
+      "id": "art:sticker-in-season-3",
+      "asset": "sticker-in-season-3",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Pear",
+      "id": "art:sticker-in-season-4",
+      "asset": "sticker-in-season-4",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Mango",
+      "id": "art:sticker-in-season-5",
+      "asset": "sticker-in-season-5",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Pineapple",
+      "id": "art:sticker-in-season-6",
+      "asset": "sticker-in-season-6",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Tomato",
+      "id": "art:sticker-in-season-7",
+      "asset": "sticker-in-season-7",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Bell pepper",
+      "id": "art:sticker-in-season-8",
+      "asset": "sticker-in-season-8",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Eggplant",
+      "id": "art:sticker-in-season-9",
+      "asset": "sticker-in-season-9",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Melon",
+      "id": "art:sticker-in-season-10",
+      "asset": "sticker-in-season-10",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Leafy green",
+      "id": "art:sticker-in-season-11",
+      "asset": "sticker-in-season-11",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Chestnut",
+      "id": "art:sticker-in-season-12",
+      "asset": "sticker-in-season-12",
+      "pack": "In Season",
+      "premium": true
+    },
+    {
+      "title": "Gem stone",
+      "id": "art:sticker-love-notes-1",
+      "asset": "sticker-love-notes-1",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Love letter",
+      "id": "art:sticker-love-notes-2",
+      "asset": "sticker-love-notes-2",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Mending heart",
+      "id": "art:sticker-love-notes-3",
+      "asset": "sticker-love-notes-3",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Heart with arrow",
+      "id": "art:sticker-love-notes-4",
+      "asset": "sticker-love-notes-4",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Envelope with arrow",
+      "id": "art:sticker-love-notes-5",
+      "asset": "sticker-love-notes-5",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Red envelope",
+      "id": "art:sticker-love-notes-6",
+      "asset": "sticker-love-notes-6",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Bookmark",
+      "id": "art:sticker-love-notes-7",
+      "asset": "sticker-love-notes-7",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Safety pin",
+      "id": "art:sticker-love-notes-8",
+      "asset": "sticker-love-notes-8",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Wrapped gift",
+      "id": "art:sticker-love-notes-9",
+      "asset": "sticker-love-notes-9",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Bottle with popping cork",
+      "id": "art:sticker-love-notes-10",
+      "asset": "sticker-love-notes-10",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Dotted six-pointed star",
+      "id": "art:sticker-love-notes-11",
+      "asset": "sticker-love-notes-11",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Shooting star",
+      "id": "art:sticker-love-notes-12",
+      "asset": "sticker-love-notes-12",
+      "pack": "Love Notes",
+      "premium": true
+    },
+    {
+      "title": "Sun",
+      "id": "sun",
+      "asset": "",
+      "pack": "Originals",
+      "premium": true
+    },
+    {
+      "title": "Leaf",
+      "id": "leaf",
+      "asset": "",
+      "pack": "Originals",
+      "premium": true
+    },
+    {
+      "title": "Bolt",
+      "id": "bolt",
+      "asset": "",
+      "pack": "Originals",
+      "premium": true
+    },
+    {
+      "title": "Orbit",
+      "id": "orbit",
+      "asset": "",
+      "pack": "Originals",
+      "premium": true
+    },
+    {
+      "title": "Cloud",
+      "id": "cloud",
+      "asset": "",
+      "pack": "Originals",
+      "premium": true
+    },
+    {
+      "title": "Ribbon",
+      "id": "ribbon",
+      "asset": "",
+      "pack": "Originals",
+      "premium": true
+    },
+    {
+      "title": "Confetti popper",
+      "id": "symbol:party.popper.fill",
+      "asset": "",
+      "pack": "Celebrate",
+      "premium": true
+    },
+    {
+      "title": "Crown",
+      "id": "symbol:crown.fill",
+      "asset": "",
+      "pack": "Celebrate",
+      "premium": true
+    },
+    {
+      "title": "Glitter",
+      "id": "symbol:sparkles",
+      "asset": "",
+      "pack": "Celebrate",
+      "premium": true
+    },
+    {
+      "title": "Trophy",
+      "id": "symbol:trophy.fill",
+      "asset": "",
+      "pack": "Celebrate",
+      "premium": true
+    },
+    {
+      "title": "Music note",
+      "id": "symbol:music.note",
+      "asset": "",
+      "pack": "Celebrate",
+      "premium": true
+    },
+    {
+      "title": "Suitcase",
+      "id": "symbol:suitcase.rolling.fill",
+      "asset": "",
+      "pack": "Travel",
+      "premium": true
+    },
+    {
+      "title": "Mountains",
+      "id": "symbol:mountain.2.fill",
+      "asset": "",
+      "pack": "Travel",
+      "premium": true
+    },
+    {
+      "title": "Sunset",
+      "id": "symbol:sun.horizon.fill",
+      "asset": "",
+      "pack": "Travel",
+      "premium": true
+    },
+    {
+      "title": "Sailboat",
+      "id": "symbol:sailboat.fill",
+      "asset": "",
+      "pack": "Travel",
+      "premium": true
+    },
+    {
+      "title": "Map",
+      "id": "symbol:map.fill",
+      "asset": "",
+      "pack": "Travel",
+      "premium": true
+    },
+    {
+      "title": "Compass",
+      "id": "symbol:location.north.circle.fill",
+      "asset": "",
+      "pack": "Travel",
+      "premium": true
+    },
+    {
+      "title": "Book",
+      "id": "symbol:book.fill",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    },
+    {
+      "title": "Headphones",
+      "id": "symbol:headphones",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    },
+    {
+      "title": "Cat",
+      "id": "symbol:cat.fill",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    },
+    {
+      "title": "Moon and stars",
+      "id": "symbol:moon.stars.fill",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    },
+    {
+      "title": "Rainbow",
+      "id": "symbol:rainbow",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    },
+    {
+      "title": "Letter",
+      "id": "symbol:envelope.fill",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    },
+    {
+      "title": "Butterfly",
+      "id": "symbol:butterfly.fill",
+      "asset": "",
+      "pack": "Everyday",
+      "premium": true
+    }
+  ],
+  "schemaVersion": 2,
+  "revision": 1,
+  "aliases": [
+    {
+      "name": "sticker-weekend-3",
+      "file": "remote-94e2d0df0425b41d45dbc1197d7768b8240ef70354f288799ea8cf7ce0964995.png"
+    },
+    {
+      "name": "sticker-weekend-5",
+      "file": "remote-4ae1b4ec86bb568638baacebdd42f7cef3057dd74c9946cf91944d75eb9632d9.png"
+    },
+    {
+      "name": "sticker-weekend-6",
+      "file": "remote-28fb2c9ecc53361ae78104e504ee99d3e5a43d77b73fe6828e4e5da16017efd9.png"
+    },
+    {
+      "name": "sticker-weekend-7",
+      "file": "remote-426476eaf0ba85925c3a5c0a94cd2afe4792201e0f06a85f3db2f7b0e46564ec.png"
+    },
+    {
+      "name": "sticker-weekend-8",
+      "file": "remote-e061a742867f05d942e3338e637b1f6ba9def7f4d043c6ab1e87502d0d643670.png"
+    },
+    {
+      "name": "sticker-weekend-10",
+      "file": "remote-b84d44fa5eee21220337e2067c4b447ab60ac7d3bdf1f83ab26a2d8026a426d1.png"
+    },
+    {
+      "name": "sticker-weekend-12",
+      "file": "remote-bfbadf574e5b12747df4586e4e0f7fe4ef8bce14a9327d3cb12aa4a51a338238.png"
+    },
+    {
+      "name": "sticker-weekend-14",
+      "file": "remote-8dfb308bf3277152050a9f39b56243ddfeee1c656a76ea393d496a43ff499c52.png"
+    },
+    {
+      "name": "sticker-weekend-15",
+      "file": "remote-49a35adab99415d38e2386d7a97ccda10e1bc2360ab2c4e43182515b972fa58a.png"
+    },
+    {
+      "name": "sticker-weekend-16",
+      "file": "remote-6413e19fa1387c0d542470511dc88e1219e9814867db56f988c75b7cee941576.png"
+    },
+    {
+      "name": "sticker-flower-market-1",
+      "file": "remote-dbf0252b8c748da89c3436e109926979167ce9225c0b999823ef32b5a973bda5.png"
+    },
+    {
+      "name": "sticker-flower-market-2",
+      "file": "remote-24a9794f108eb27d8d51ac8fc1898f8cee20e19f1b4e8c063efec5215d28d947.png"
+    },
+    {
+      "name": "sticker-flower-market-3",
+      "file": "remote-14eb41f2cb9afa1387e9b925a9458d8fc768be3bd32210e3064fb7f320e123ca.png"
+    },
+    {
+      "name": "sticker-flower-market-4",
+      "file": "remote-91d2d16a023e8b2f4bb8de3aeb5c3e6063d5baaacc70a29f58df7133bf215d7b.png"
+    },
+    {
+      "name": "sticker-flower-market-5",
+      "file": "remote-68fa9716e5a993f9307637e5db422cd55392b35a4dd9be35242516858139470e.png"
+    },
+    {
+      "name": "sticker-flower-market-6",
+      "file": "remote-e911aad0884966bbeb2a3feda131d5b5aa2fb3d70284e97b9cc1e94a75f953c0.png"
+    },
+    {
+      "name": "sticker-flower-market-7",
+      "file": "remote-2ff4c5405a79e81d134fa27e563e9a381a8bcae7e46c014f1ac3401f5342c850.png"
+    },
+    {
+      "name": "sticker-flower-market-8",
+      "file": "remote-b16c51b1b36c68b87bc05b92841d3cbd25d93919911057bb0eb3648717615cc1.png"
+    },
+    {
+      "name": "sticker-flower-market-9",
+      "file": "remote-d3067e96989cb432c525c47c9e79f4facc3c85b1b52651737b698fe4131e9f92.png"
+    },
+    {
+      "name": "sticker-flower-market-10",
+      "file": "remote-37b310abbb0914050cb033ffcb99fe25b09c4e47d1d0ef93988f60f6fd849d07.png"
+    },
+    {
+      "name": "sticker-flower-market-11",
+      "file": "remote-c7356d6e738b2267ba1c6eb862ed4d46ddea9f5e786e07eb129b0cf9ad4e7516.png"
+    },
+    {
+      "name": "sticker-flower-market-12",
+      "file": "remote-29b605a5fe3559f5830192a5d73df0685f7b3961c49a2df1150880444f99f436.png"
+    },
+    {
+      "name": "sticker-cafe-table-1",
+      "file": "remote-b0919ced1b7ae879f8900af4a71a001491280dbd9a6592eca808ee4801c673dc.png"
+    },
+    {
+      "name": "sticker-cafe-table-2",
+      "file": "remote-446d640c24e146d03e8382c61ae52862848b11aadf74e7b47d200bc44d2f0223.png"
+    },
+    {
+      "name": "sticker-cafe-table-3",
+      "file": "remote-3ebbdc0c13ab42cdf9b5ed27f444b17e92a01b08eac76a4c893c2210e86bca73.png"
+    },
+    {
+      "name": "sticker-cafe-table-4",
+      "file": "remote-16c8580f3d7e81234fb8dc0e2a56853efc2735d851ad26f55fba94d13341753a.png"
+    },
+    {
+      "name": "sticker-cafe-table-5",
+      "file": "remote-862ea99e063a228682b5b2da59613ddb2e64d7ad0144712125eb34d9cd2fa36d.png"
+    },
+    {
+      "name": "sticker-cafe-table-6",
+      "file": "remote-00bacc111ae855cf0621d35ba987d519c07fb4103500edc4af2152fa6d27177e.png"
+    },
+    {
+      "name": "sticker-cafe-table-7",
+      "file": "remote-e597c363b47377aaf24d96bce84ea47c1450b7c31ba6d4152bf344d747f16ba4.png"
+    },
+    {
+      "name": "sticker-cafe-table-8",
+      "file": "remote-628c91de7db3be2eec0638dc7269a02397b1818c6f2b022798db2a0c9c35e111.png"
+    },
+    {
+      "name": "sticker-cafe-table-9",
+      "file": "remote-5170256c720af02a4b4a0c971aaf6f10822a988d3034180e0e7725f44b3fe444.png"
+    },
+    {
+      "name": "sticker-cafe-table-10",
+      "file": "remote-dfe2e8975bab243637c9d05a2453850c99fe4a4b9c762f55fd8b631dfadff954.png"
+    },
+    {
+      "name": "sticker-cafe-table-11",
+      "file": "remote-a641ba6510d10b00d861406412a3e72eecec2ad78b00dfbe570e441a54a22377.png"
+    },
+    {
+      "name": "sticker-cafe-table-12",
+      "file": "remote-5527fa6a366ad366a45f84b71432e8a54aa502debea3b53d3926c2823fcdf986.png"
+    },
+    {
+      "name": "sticker-weekend-away-1",
+      "file": "remote-7923efeea75cd3ebfaf5589064b7ea5fd8c89d68d17555c5083f28483300fc48.png"
+    },
+    {
+      "name": "sticker-weekend-away-2",
+      "file": "remote-146e39368bbeb95049ca200ba6fca3ded48f0883bc042230d9fa1939b6aec2e7.png"
+    },
+    {
+      "name": "sticker-weekend-away-3",
+      "file": "remote-c3b9a78c1b6df54884512f64b5b249feda7b071de29160cf4f4e28863cb87e62.png"
+    },
+    {
+      "name": "sticker-weekend-away-4",
+      "file": "remote-1ad6bb64d9596690fa8074d5abd9175c8e3d6111d44344101bf03f7f763c536a.png"
+    },
+    {
+      "name": "sticker-weekend-away-5",
+      "file": "remote-8ba252c3390d681b29ffb302cfc28027d8f13e7d5e18617761f60420f2257242.png"
+    },
+    {
+      "name": "sticker-weekend-away-6",
+      "file": "remote-4af3bc650c55c2f94a95146a7e92d2c5c969324fb4e19badf977f467a497856b.png"
+    },
+    {
+      "name": "sticker-weekend-away-7",
+      "file": "remote-4acbea40bef64badd9acd7430cc51318ba57381786818e3df338b7cee8f5d855.png"
+    },
+    {
+      "name": "sticker-weekend-away-8",
+      "file": "remote-358343b871e0feb95ffa66db96cf41b1332469c89fcc5d6d3904055c81e84511.png"
+    },
+    {
+      "name": "sticker-weekend-away-9",
+      "file": "remote-c0c29c2c4d095cd4cd1a8bafbc8a21ad375db82e6b0f11b6d521a994e8343067.png"
+    },
+    {
+      "name": "sticker-weekend-away-10",
+      "file": "remote-eaf81d22207a684c48758bb85e11d207df4a4bd4ebae21ce98f6a6a8dc8ed5a0.png"
+    },
+    {
+      "name": "sticker-weekend-away-11",
+      "file": "remote-afac9f137599084a542bb68f11a7c56af4adc479ff2326b1184a0ea1af38276d.png"
+    },
+    {
+      "name": "sticker-weekend-away-12",
+      "file": "remote-07c8cbf1f6463251be3faf64079afb48aeef22224dec5f0b7f484d29f6e2084e.png"
+    },
+    {
+      "name": "sticker-after-hours-1",
+      "file": "remote-64c3251de0972eedf8b3a5322151c245418d972b460951341892e191252249eb.png"
+    },
+    {
+      "name": "sticker-after-hours-2",
+      "file": "remote-128ceb2aee9555fd12ba2790f2f94d8ae89bd641fe6459857b9247bb6326fc77.png"
+    },
+    {
+      "name": "sticker-after-hours-3",
+      "file": "remote-e7c26d433340b1706f20c733558da412cbf70b1a95048d51a80eb0ed2c0a02c9.png"
+    },
+    {
+      "name": "sticker-after-hours-4",
+      "file": "remote-147e62f6523e7e923add4ed5497bf90982d22e04eb2e65ab916b743de2dbe1d2.png"
+    },
+    {
+      "name": "sticker-after-hours-5",
+      "file": "remote-4b01e22089defe553717d49624e673cb5492ecdd9c6a8eddb7e6ba12d400c0da.png"
+    },
+    {
+      "name": "sticker-after-hours-6",
+      "file": "remote-99ccf1ae9f0df5a0449441da687cd5337581c029f452db8ed135f14c6a6e0121.png"
+    },
+    {
+      "name": "sticker-after-hours-7",
+      "file": "remote-a993e9066855f890c1c89eaa0295e75fbc5a1accb17db41fcb3b05c888fb9b27.png"
+    },
+    {
+      "name": "sticker-after-hours-8",
+      "file": "remote-1a6e2d6681865c8834b29576398f82045b170177e4e745d7bce210e80cc98561.png"
+    },
+    {
+      "name": "sticker-after-hours-9",
+      "file": "remote-1a62dfdbca5a6a9e90aeacd9a0b3781ff588f4cb96025155fb55829f4020dd0c.png"
+    },
+    {
+      "name": "sticker-keepsakes-1",
+      "file": "remote-7ba7e3ac3cfe1b22a40dabc9dd9894b328721d031ee6f7dd21b8a95211eedc5e.png"
+    },
+    {
+      "name": "sticker-keepsakes-2",
+      "file": "remote-c0c46a96b3b4663373cee77bbb7e4b189dc22ce698345bee0222817a7ddf1cda.png"
+    },
+    {
+      "name": "sticker-keepsakes-3",
+      "file": "remote-467045fcb9d638ccb4ba0e1da22f2e32f2af4ca3bc7e89fe11a4210323014252.png"
+    },
+    {
+      "name": "sticker-keepsakes-4",
+      "file": "remote-44d654534435ba1ca187bf570fde7d44af102e4cdccdd5b69c76ffacbab52c16.png"
+    },
+    {
+      "name": "sticker-keepsakes-5",
+      "file": "remote-bde81e044328ca21548beb4f3ad9adccffa925afd826844855aa50d99100a36f.png"
+    },
+    {
+      "name": "sticker-keepsakes-6",
+      "file": "remote-8cd6b7ed005ba4792b3ef140099412efe9f1db90d073b92a44050bf90a0aebc6.png"
+    },
+    {
+      "name": "sticker-keepsakes-7",
+      "file": "remote-9cc45d2f5805206d7c405fc3a92b91bf715b206de2c910c6446038cbf6f55a61.png"
+    },
+    {
+      "name": "sticker-keepsakes-8",
+      "file": "remote-058ae1ab8f65a464063b09a1fbb8fc902bd3b53349606cb304538fa55fa12fb3.png"
+    },
+    {
+      "name": "sticker-keepsakes-9",
+      "file": "remote-a13905c3cfda8ce7906ee69e741ab0e2b9ed47020f1314f4303796272b493fc0.png"
+    },
+    {
+      "name": "sticker-keepsakes-10",
+      "file": "remote-b3d84ca3cf445ae374608ca0b1cf0641bdcee420098a0d740380c8dc77526d4c.png"
+    },
+    {
+      "name": "sticker-keepsakes-11",
+      "file": "remote-2327a1d8709d9ff574571f52f419937ba6df2538c9ab8b6b01a108287cab0338.png"
+    },
+    {
+      "name": "sticker-keepsakes-12",
+      "file": "remote-6c282f3c3fce7e2ac3f2391032ef078dafd48f1402441a385c47ed23b5fc3555.png"
+    },
+    {
+      "name": "sticker-keepsakes-13",
+      "file": "remote-a6fd22c5306ff70e3c99288951bfad951a9e385113661eee8976273c0c772616.png"
+    },
+    {
+      "name": "sticker-keepsakes-14",
+      "file": "remote-6a1fc7dff75140170a74cc337514731bcbf500d5b3416b3e1ee535b86207ae3e.png"
+    },
+    {
+      "name": "sticker-keepsakes-15",
+      "file": "remote-bc4b66530eff836e6d7917316b69250cdc47a1d820d540b0074d237a2701dcca.png"
+    },
+    {
+      "name": "sticker-keepsakes-16",
+      "file": "remote-e67eb71a8bc71b23636df772a84423d7c5fe1c381598bf60c04784c0fa56b156.png"
+    },
+    {
+      "name": "sticker-souvenirs-1",
+      "file": "remote-d465c10bb76a4d03e4f80651c61bffeee371a4606d0b8c567bda4f5cad2f8303.png"
+    },
+    {
+      "name": "sticker-souvenirs-2",
+      "file": "remote-bc5291b0080d48965e6043200a81f0711f752776f21826da68766f167324abe4.png"
+    },
+    {
+      "name": "sticker-souvenirs-3",
+      "file": "remote-bfedc596d6b20c7ac0e502804ab27878720bd9ca98f556431973e6b874662f1e.png"
+    },
+    {
+      "name": "sticker-souvenirs-4",
+      "file": "remote-f4bb78075dd48533e2d90b2ba55e98e11e0c543d8a13d8b28d2870c19db09e29.png"
+    },
+    {
+      "name": "sticker-souvenirs-5",
+      "file": "remote-66719a30db9341ea38ae5372d7d155131ba99671f87e34021ea0fab03d64d1f3.png"
+    },
+    {
+      "name": "sticker-souvenirs-6",
+      "file": "remote-69430abff655f413204deadeb8dee3be2d8e78bc46ea9e89c5d136fa229599ce.png"
+    },
+    {
+      "name": "sticker-souvenirs-7",
+      "file": "remote-c27230a223204d92c923c21a00e64637f5bb2e8cbd2fa797360d650ef9967732.png"
+    },
+    {
+      "name": "sticker-souvenirs-8",
+      "file": "remote-3d085307f2be9988cef7d7d34a5e05aea7e8b40da3b1be51efb4045d1c089aaa.png"
+    },
+    {
+      "name": "sticker-souvenirs-9",
+      "file": "remote-e9f11dd3f8ed2786395acc3ab74c70f1b9686600f4331b3286516b1ea94871d2.png"
+    },
+    {
+      "name": "sticker-playdate-1",
+      "file": "remote-ae2ae939473d52bb7f886aef3e17f7d75e422e91577305a1ed88fa33fe9b99f1.png"
+    },
+    {
+      "name": "sticker-playdate-2",
+      "file": "remote-00f724f3b322051b0ec913453697cfe7dc21b768d98a7edcd19da7a128f8a6a6.png"
+    },
+    {
+      "name": "sticker-playdate-3",
+      "file": "remote-a34211c9cf0b8d7e4432ad9a1834066f48108e31ae9b2fc3ae96c6dd7c7c73e3.png"
+    },
+    {
+      "name": "sticker-playdate-4",
+      "file": "remote-2e6a134d90eac6e47fe023a6d692a4590cb432ca86da4396f49a5a55938d59dc.png"
+    },
+    {
+      "name": "sticker-playdate-5",
+      "file": "remote-ec1d4ed4b476a64363e55c386b728825c6b3ed7c97f48f435d7c16f960c82c9a.png"
+    },
+    {
+      "name": "sticker-playdate-6",
+      "file": "remote-7c38787f2eeb9497949da2a3d568fa8ba5519896049a74d25a3578297d5eb656.png"
+    },
+    {
+      "name": "sticker-playdate-7",
+      "file": "remote-043ec5b173e3dab66d576e3876e5e0aa0f6f37e5e55137cdd8f4e13eb47d1fa7.png"
+    },
+    {
+      "name": "sticker-playdate-8",
+      "file": "remote-2096d286269dcf2017c0e90e842a347b8796a3764cb671ede2a9f062babfc769.png"
+    },
+    {
+      "name": "sticker-playdate-9",
+      "file": "remote-bc8ba65bb137b26520f49ee6033496a0c2c8c1d1f3641d9863f62a2bfeab71e0.png"
+    },
+    {
+      "name": "sticker-fluent-1",
+      "file": "remote-e4490c9ff74a3fd73a8f99c760d65b6ed51b8a3e4ad28da137fec050b77e1058.png"
+    },
+    {
+      "name": "sticker-fluent-2",
+      "file": "remote-12d143337d7cf23ab0c08d2afa6e479c2ba51334f179169fc763f0ec15f48c58.png"
+    },
+    {
+      "name": "sticker-fluent-4",
+      "file": "remote-fabe124e007add8f59f1312760b0f634deafe039e81a640f91e9dba3582d7a80.png"
+    },
+    {
+      "name": "sticker-fluent-5",
+      "file": "remote-1d39177c541e5a3253922f88fc8c33aae4e8ad26d13a4f2272f830d168c02289.png"
+    },
+    {
+      "name": "sticker-fluent-6",
+      "file": "remote-2ee52f94c6383dafdd29f471d04c17141563d7fff790d33e16781a751f72b397.png"
+    },
+    {
+      "name": "sticker-open-doodles-2",
+      "file": "remote-a2e406b9447ef8033f3094cf0d6dfa7fc7a1d4a78db9eaf817da81ca71a14b1a.png"
+    },
+    {
+      "name": "sticker-open-doodles-3",
+      "file": "remote-4e921e6a440d72b6ffa00d2e2b7be6ac813993c13959e267138280cece9cc408.png"
+    },
+    {
+      "name": "sticker-weekend-objects-1",
+      "file": "remote-6e814d0770f50ecaa774805fffc92ebfc69d11922d1ce60830a12e7ab6de604e.png"
+    },
+    {
+      "name": "sticker-weekend-objects-2",
+      "file": "remote-2d30a23a80ab593306848befcdd363e52ef45bf636eb2879a385c51636133f81.png"
+    },
+    {
+      "name": "sticker-weekend-objects-3",
+      "file": "remote-02f7e626aa99a949d881b8eaa7a9c9ca9feffb62a868370a913f4a9e65f0393a.png"
+    },
+    {
+      "name": "sticker-weekend-objects-4",
+      "file": "remote-bae5d04a79d0ec0ca83991b418c374f49891b63749ff848d2aaaf63e92b00007.png"
+    },
+    {
+      "name": "sticker-weekend-objects-5",
+      "file": "remote-f1356f57f37d4d0f97304422592fa3625f4269f7d600d191f21710690540cb95.png"
+    },
+    {
+      "name": "sticker-weekend-objects-6",
+      "file": "remote-6a036e8c64b32cb4d6033e601da03ef2660bef1c27941ae4bcaa8337ff990f16.png"
+    },
+    {
+      "name": "sticker-weekend-objects-7",
+      "file": "remote-76e0ba2b6fa70169f374a040ca62a3b2242a45d92c9bd851bf1da1401f02a595.png"
+    },
+    {
+      "name": "sticker-weekend-objects-8",
+      "file": "remote-10a2c723c147480adf022b0c64a0486faf8dfc0a71f07744dc8fe456f709888a.png"
+    },
+    {
+      "name": "sticker-weekend-objects-9",
+      "file": "remote-5201bf2cb5a47f29fc13baa08e599f1c2dad916c82008c1d90a8415e7d21a3a6.png"
+    },
+    {
+      "name": "sticker-weekend-objects-10",
+      "file": "remote-e4a28866ba997ffaadf433b4f26b6e235b2e0c0146e0a98cb1d468debd0e7ac9.png"
+    },
+    {
+      "name": "sticker-weekend-objects-11",
+      "file": "remote-f5e45730df511e3e07b2efcc53eef160229200fa570fc5b091315ff5106a71af.png"
+    },
+    {
+      "name": "sticker-weekend-objects-12",
+      "file": "remote-f9f6c68ba533d321e2330e6d37abbcf7c03428ad90c692e729db3db44a08ede8.png"
+    },
+    {
+      "name": "sticker-coffee-run-1",
+      "file": "remote-5ca71d02a99357ec640004a0900d368b45265b94bea71999cb67bc0fafd96f9f.png"
+    },
+    {
+      "name": "sticker-coffee-run-2",
+      "file": "remote-941f6349d70ba26ebe4d6aa3567eb8e3b460ff7e97a672acf9332b342e88c31a.png"
+    },
+    {
+      "name": "sticker-coffee-run-3",
+      "file": "remote-cbaaf7c2e53ff4c1ad4100dce96438f947131cf458dcd4472ed3333d6d3269d5.png"
+    },
+    {
+      "name": "sticker-coffee-run-4",
+      "file": "remote-d3c5f5e2864d3178bf2033074c0cf679b067192fa9b5e1aa136267c7ac95d376.png"
+    },
+    {
+      "name": "sticker-coffee-run-5",
+      "file": "remote-cc1d1cf934113021204000db8e42574f243ebd668d5490c8242bb4263e79faee.png"
+    },
+    {
+      "name": "sticker-coffee-run-6",
+      "file": "remote-7ee5292b46edaa06d94bf719b02ffae4c96e95a8ae7f960cb90f24f1ccd99320.png"
+    },
+    {
+      "name": "sticker-coffee-run-7",
+      "file": "remote-d03898f1c2cc6638aac2d7c1bf14a26d3f3d39703d935eb0b8116be1416a5659.png"
+    },
+    {
+      "name": "sticker-coffee-run-8",
+      "file": "remote-0acebe0de7e4d5393c8825ee1a233ea8780e52bfec71ab52dd3e0135e8a9fb37.png"
+    },
+    {
+      "name": "sticker-coffee-run-9",
+      "file": "remote-b21208b7402603f4520ce8e188b369ccafa1b8a183d268d6b70dfcb447d326be.png"
+    },
+    {
+      "name": "sticker-coffee-run-10",
+      "file": "remote-20c84fde8e98b14987700e37cdacf5056f0f281a9989d2c056d412d00108dcfa.png"
+    },
+    {
+      "name": "sticker-coffee-run-11",
+      "file": "remote-79938989161be1b37415ae7e7715611c5858e2e38d786d79de751f795116a3ff.png"
+    },
+    {
+      "name": "sticker-coffee-run-12",
+      "file": "remote-7578704a1f66d8f5bf47c4be398bd3f33c6cbce2c3900703a3eec460994d4946.png"
+    },
+    {
+      "name": "sticker-daily-fits-1",
+      "file": "remote-c0bca67c099cd4199af0eeeebfae76721d96f84353b0020e9cd76438d6f69909.png"
+    },
+    {
+      "name": "sticker-daily-fits-2",
+      "file": "remote-ec13a2f40d2e8c632904c9bb670f737b743c4ceeb6fe72bac8e555b9b59ce949.png"
+    },
+    {
+      "name": "sticker-daily-fits-3",
+      "file": "remote-29cb2c82a59177defefc4feb1731a0b76f45aaa0ae283952f84f2199597999b3.png"
+    },
+    {
+      "name": "sticker-daily-fits-4",
+      "file": "remote-fee54f83199aaefcd30b7cd61c835c4d0bce21b00a99ec82eb0c30801129aeba.png"
+    },
+    {
+      "name": "sticker-daily-fits-5",
+      "file": "remote-f04c375910a91e6c6108837b75b5b105225638324c2c922eaf43f1ba7701a626.png"
+    },
+    {
+      "name": "sticker-daily-fits-6",
+      "file": "remote-33cdf4673e2a909e096dd6301ba50903e0d3507429bb4bc8e219211a825ca2c6.png"
+    },
+    {
+      "name": "sticker-daily-fits-7",
+      "file": "remote-f1faa6bfe0c2b741110065d53f57d2d142d3ba758e827fc8fe410f230865b72f.png"
+    },
+    {
+      "name": "sticker-daily-fits-8",
+      "file": "remote-e343973ae02fc0cb537413d0ddaf7bd45f41acf22854898321367567909375d7.png"
+    },
+    {
+      "name": "sticker-daily-fits-9",
+      "file": "remote-36b2c4951a94dbe7a39b88bcceabcd925eec2b40ca65675f9897acc29980705b.png"
+    },
+    {
+      "name": "sticker-daily-fits-10",
+      "file": "remote-10a5cfe48753130cf73ec5248d2fdec3199d768124ba3eed52db2c8804e97497.png"
+    },
+    {
+      "name": "sticker-daily-fits-11",
+      "file": "remote-a065d7c9d54740af0e36614c88f193f82411fcfe595f41076238f89ccd5d1b1c.png"
+    },
+    {
+      "name": "sticker-daily-fits-12",
+      "file": "remote-7d3522d8a521298bc218f106e92ca58c1241810e4d72dcd24e03cccefbf9ffd8.png"
+    },
+    {
+      "name": "sticker-studio-desk-1",
+      "file": "remote-9820ef5195047d1d0ccfee5b68f364feac9a7ffc22a431667b9c94e086b53e21.png"
+    },
+    {
+      "name": "sticker-studio-desk-2",
+      "file": "remote-c9633af782098de1ba209b8fc18a8ba60839a0f606e0257bab0ecfe397f17c5d.png"
+    },
+    {
+      "name": "sticker-studio-desk-3",
+      "file": "remote-3fa36c09de78704e74c7c02d226b96eca3c152221f513366ff930655970ba9b9.png"
+    },
+    {
+      "name": "sticker-studio-desk-4",
+      "file": "remote-026f123284db1a4d770e4c82f14012884704179e99ae70ae16d3db8f32a00dfb.png"
+    },
+    {
+      "name": "sticker-studio-desk-5",
+      "file": "remote-cb1e7efebec3e7e14ee7160559dd33fe8cfee3af6c81e7856da23067d87b24f7.png"
+    },
+    {
+      "name": "sticker-studio-desk-6",
+      "file": "remote-527a8904f07a9f8fbd87eca60185ea03d20d95342c6e4edc6f439ab57518d42b.png"
+    },
+    {
+      "name": "sticker-studio-desk-7",
+      "file": "remote-1b5069bbdb3e19eea6d149f7fbfb7a6c4abbf19c047a76b7149a16474d30c739.png"
+    },
+    {
+      "name": "sticker-studio-desk-8",
+      "file": "remote-c33b52acc157fe010851709a6ba06ee7b9e107f9e421436c97fd4404c25dec3f.png"
+    },
+    {
+      "name": "sticker-studio-desk-9",
+      "file": "remote-0e256f6c048e438cefd0bccdbd77ac9c58e3a0921aebb3c273ac402a31b97a5e.png"
+    },
+    {
+      "name": "sticker-studio-desk-10",
+      "file": "remote-9b002f19d69a206b704540bc458b61d7a30c9b1ca93ad023d5564035ffac6536.png"
+    },
+    {
+      "name": "sticker-studio-desk-11",
+      "file": "remote-7c377466753d5c5062e60edec0258ac78c512df423add89b2dd359035592d8ef.png"
+    },
+    {
+      "name": "sticker-studio-desk-12",
+      "file": "remote-c6b7de9724d8ca47f900238d8cb34c2ac7346a12c8cea91c176b30f8a39d628d.png"
+    },
+    {
+      "name": "sticker-city-break-1",
+      "file": "remote-e9b2b406070c40ec04f03ef3e5b8f6ce3cdef642e9fe25d4570af3514827f3fa.png"
+    },
+    {
+      "name": "sticker-city-break-2",
+      "file": "remote-dc48a6fec5186ac7acd66423046bb81ebdbb7e4a571fae4e941c225ec6559f41.png"
+    },
+    {
+      "name": "sticker-city-break-3",
+      "file": "remote-9a613229a07f66effc8a32d950b9c02cdf063e7a67d9b011caf642e24166fc6c.png"
+    },
+    {
+      "name": "sticker-city-break-4",
+      "file": "remote-25f830e2bb1967f9560de8d313f69b5c24acd2ebad13f801a39fac1128266c02.png"
+    },
+    {
+      "name": "sticker-city-break-5",
+      "file": "remote-b999f0b2942b436eb0caac2940737ee4626b19e375ae134b185264cdf4aa836e.png"
+    },
+    {
+      "name": "sticker-city-break-6",
+      "file": "remote-7443f24893ed19d3af50d459ce00da32d830fa416efa0efb5e41ce293f78998e.png"
+    },
+    {
+      "name": "sticker-city-break-7",
+      "file": "remote-9016e69ab73e264a4583f0f701186f890d6cb997fdd638c1ff5d8dc5a37a8986.png"
+    },
+    {
+      "name": "sticker-city-break-8",
+      "file": "remote-1be89a2424b05cf6e565b89f298a3498d0ae16c9724374965b20db407736353c.png"
+    },
+    {
+      "name": "sticker-city-break-9",
+      "file": "remote-671fe9fe1255ddb8324504d7b14435899d67192ded70685cc89c203c16fbadf5.png"
+    },
+    {
+      "name": "sticker-city-break-10",
+      "file": "remote-f1be4e3c04f152edd10eb5d44d850d09b8b3166cc27ca76db1aa19e0106a7cbb.png"
+    },
+    {
+      "name": "sticker-city-break-11",
+      "file": "remote-cdcf337be36e1430398611d610344134dc1a4ce8901b566729ad6f36683446a6.png"
+    },
+    {
+      "name": "sticker-city-break-12",
+      "file": "remote-f4b1256cc163f2102984a34edffd8b3e7b9d833288e838d6f3423695a61953a6.png"
+    },
+    {
+      "name": "sticker-night-shift-1",
+      "file": "remote-f42c5484bea4f33f7ba8ee2b5c7e2a51d17a9fcec36f2ba92334f62b7f95eb43.png"
+    },
+    {
+      "name": "sticker-night-shift-2",
+      "file": "remote-7a0c685baf47e2d2d7107ff5c01433a19553bea1115d19332e5b865e2f323a61.png"
+    },
+    {
+      "name": "sticker-night-shift-3",
+      "file": "remote-dbaa3e3571d5baf68ca705bd233bc26a5ab58b8a3cb106f54c08a61d3420a8e2.png"
+    },
+    {
+      "name": "sticker-night-shift-4",
+      "file": "remote-3ee61258ef1bf10ca0eaf4a1804a65788566b47c3b0153043c5a9a4f57cde1db.png"
+    },
+    {
+      "name": "sticker-night-shift-5",
+      "file": "remote-8539f986974efb1e9fa7cfba61e9e9be91756058766f63822ca77347598d2e3f.png"
+    },
+    {
+      "name": "sticker-night-shift-6",
+      "file": "remote-b20f1e08920e8f19582a315f6ca62ef06f26d6a31c0fe8e5ebb05b186cad6e53.png"
+    },
+    {
+      "name": "sticker-night-shift-7",
+      "file": "remote-972a621d1e903152335c62ee1210f54356e3b219f0685d32c4ad01f5276a7778.png"
+    },
+    {
+      "name": "sticker-night-shift-8",
+      "file": "remote-25838694c923a57e5c7912af18893d7eb031da0b1591a1c3e648a3e7807bfd2c.png"
+    },
+    {
+      "name": "sticker-night-shift-9",
+      "file": "remote-c974d1e29b90de607ecdafa7200f3f6c53dc554a45c4c79caf1308f800529c6a.png"
+    },
+    {
+      "name": "sticker-night-shift-10",
+      "file": "remote-9688066f55c78d6dee3f7f486b24b6c378b4af5e214b68fb8f2cd5d68c4ff20a.png"
+    },
+    {
+      "name": "sticker-night-shift-11",
+      "file": "remote-f3d13bb1a9163fb575359cfcd4832c75de605cdf841614fb3b914dcca4a803e8.png"
+    },
+    {
+      "name": "sticker-night-shift-12",
+      "file": "remote-e09f1d2d3327377cff3da41d6e324e17c7a0baf35caacfc99d76de90acd87db1.png"
+    },
+    {
+      "name": "sticker-little-garden-1",
+      "file": "remote-9673da01196b0c84f2574986422478ac3225518405f2efa2935638bd9cf74290.png"
+    },
+    {
+      "name": "sticker-little-garden-2",
+      "file": "remote-c19fc72dec6ca8bcab82fbea019984d840bef775605db4e708312b05f6918933.png"
+    },
+    {
+      "name": "sticker-little-garden-3",
+      "file": "remote-2aaf2b3e1147a19237fd0350d094e8260023a2d3058ee8872f48f716c694bca1.png"
+    },
+    {
+      "name": "sticker-little-garden-4",
+      "file": "remote-7769854974b0fe9d75ccf16943f7f01773c87a1b1f2f84feb16327be46c69ef2.png"
+    },
+    {
+      "name": "sticker-little-garden-5",
+      "file": "remote-4520e1a8ab0d83d7a42d7dddf8529be7d5c3b31bb0f7f4d79a44279748da2d9d.png"
+    },
+    {
+      "name": "sticker-little-garden-6",
+      "file": "remote-b807bb54d0cffcf81ad27d8943fc03f2161e9359c7c24632c45fb24622a4962e.png"
+    },
+    {
+      "name": "sticker-little-garden-7",
+      "file": "remote-5155e159e72a019004966217eaba7849d0ef0be633827d60a47b658d235055a0.png"
+    },
+    {
+      "name": "sticker-little-garden-8",
+      "file": "remote-67e415990e8286c4f033fceb7e3cde45975a4046208f0fefeb7e76ba5902f367.png"
+    },
+    {
+      "name": "sticker-little-garden-9",
+      "file": "remote-4332fe23d9d3c6f0c5a91b26bc835b972301d9b50031a7365c176d3c5afbbf51.png"
+    },
+    {
+      "name": "sticker-little-garden-10",
+      "file": "remote-6179b36bbd40d25863d2dc7e9680a2e6d922f354fdada4fb707c5ebfae845808.png"
+    },
+    {
+      "name": "sticker-little-garden-11",
+      "file": "remote-27f45d4c9640e0f13d72831507d36a35e05db46f5907643da8a6d135217cca4d.png"
+    },
+    {
+      "name": "sticker-little-garden-12",
+      "file": "remote-63623cc3fab1bc2eea182061f9ef935aa566b7ee029e435d986ee12c2fe33bcb.png"
+    },
+    {
+      "name": "sticker-in-season-1",
+      "file": "remote-526f16895dee591111aa502e6a07e3a8cd6262b4189be7f670c82a76e702f4d2.png"
+    },
+    {
+      "name": "sticker-in-season-2",
+      "file": "remote-add5179377b74ccfb6dc4bcf603aeb80fd8de23e1411bb63ce72db1286cea6a8.png"
+    },
+    {
+      "name": "sticker-in-season-3",
+      "file": "remote-e9aa7668a2839b866ee74b7c37a3987121827348f2e47adbd52ded0cf66febc1.png"
+    },
+    {
+      "name": "sticker-in-season-4",
+      "file": "remote-1bf8e3a7dce44a916fdb8977ec52fcf456dd5ed3581db37f5b4fadae00aa882d.png"
+    },
+    {
+      "name": "sticker-in-season-5",
+      "file": "remote-d2909468f97397a84ddf4cd476a49186c6b16f3d140302de5e58da5ae8bd18fd.png"
+    },
+    {
+      "name": "sticker-in-season-6",
+      "file": "remote-428706e3eb27e9c34a4740f7264a75f8bc0be6aac3f7d8999dc3746c7afefef0.png"
+    },
+    {
+      "name": "sticker-in-season-7",
+      "file": "remote-563f6a0c3b5f7bc614689ecb724a169eab3cfc8fff9c866654529d0692b8033e.png"
+    },
+    {
+      "name": "sticker-in-season-8",
+      "file": "remote-59535d7144cd2ef2f60f58f24181656abf3cc11807d4affa30f2db57f231ee72.png"
+    },
+    {
+      "name": "sticker-in-season-9",
+      "file": "remote-a590fa4249e50a3fd9f10e6d808109457a62d9d908f19409fc374d1be486d159.png"
+    },
+    {
+      "name": "sticker-in-season-10",
+      "file": "remote-72de7056826fc7854b311da62d11df2fdbd294b4650efc87d567f7e28000c268.png"
+    },
+    {
+      "name": "sticker-in-season-11",
+      "file": "remote-168df98bd3237324bc40e3bb3808448ba488e1841b441fe120196c380891ace0.png"
+    },
+    {
+      "name": "sticker-in-season-12",
+      "file": "remote-76d51a406647e570a6596b85e37f2947c6221e13cefb09dc850e38392d98856c.png"
+    },
+    {
+      "name": "sticker-love-notes-1",
+      "file": "remote-50dd4109b524203fc9e208e24498f6f468c54f104b4eb41e914dec203e841820.png"
+    },
+    {
+      "name": "sticker-love-notes-2",
+      "file": "remote-9fa9a44ee9e613c8088a39a615e8e84d5e1c3f3a9213c51908e2689f6958389b.png"
+    },
+    {
+      "name": "sticker-love-notes-3",
+      "file": "remote-dbda40341c72b9587912e365703e60acfb08e82b5fa3868ad32cdda8ac1a3102.png"
+    },
+    {
+      "name": "sticker-love-notes-4",
+      "file": "remote-c77ac23723a738b4c2c289dc9c3ea2f36453075edaf1c08a94004ba73d648640.png"
+    },
+    {
+      "name": "sticker-love-notes-5",
+      "file": "remote-f0d4294e5cba25a026c7a909b11525da473b40b4a9c6f4e416a28f3dcf1f2036.png"
+    },
+    {
+      "name": "sticker-love-notes-6",
+      "file": "remote-eda44cc0726ba1912ebb88e088421816d27d4adfa4065100d6b733c02f075580.png"
+    },
+    {
+      "name": "sticker-love-notes-7",
+      "file": "remote-23e7f305882c70e9bc875a4bdb3bf456aae0a84e40e3b2541551fc832268ec2c.png"
+    },
+    {
+      "name": "sticker-love-notes-8",
+      "file": "remote-5b448f2d746dc4096a6bbcbfecb2f194dff65229dcc9e5023a963339844cd9c3.png"
+    },
+    {
+      "name": "sticker-love-notes-9",
+      "file": "remote-fc9c446401c9fb347f4e9f47e6023247208126047d9ec32059d5e14e127fb562.png"
+    },
+    {
+      "name": "sticker-love-notes-10",
+      "file": "remote-05e5126f15a1cb73fe27227100784e353140539aeccdd8d4808f900c0231a671.png"
+    },
+    {
+      "name": "sticker-love-notes-11",
+      "file": "remote-7456e9c29dcf32aa9a54db1ff8a9d7805a03aeda8e33c241241cb3cf09680dba.png"
+    },
+    {
+      "name": "sticker-love-notes-12",
+      "file": "remote-780df133da58745c45b7da2f61e5fadba3c7eeb39ac8372d6703fd01190b47eb.png"
+    },
+    {
+      "name": "contours",
+      "file": "remote-d68b74f6e75bf46e4cb49c5e0174ed999eacfc48b18695f4b1422910b4350487.jpg"
+    },
+    {
+      "name": "editorial-tart",
+      "file": "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21.jpg"
+    },
+    {
+      "name": "editorial-night",
+      "file": "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233.jpg"
+    },
+    {
+      "name": "terrace",
+      "file": "remote-0fa098725e0197b13966fede32ecdb7428bfb36e5879c4d4e0daa086169ec114.jpg"
+    },
+    {
+      "name": "strata",
+      "file": "remote-56d8282c689097311a12bce4e413372b0abb553645beaaad810f5526839ee067.jpg"
+    },
+    {
+      "name": "dune",
+      "file": "remote-e503a4a681f469a0bb20005e003d5a5b8302afa514eb6410122398f7a77acb33.jpg"
+    },
+    {
+      "name": "current",
+      "file": "remote-6c6e9e85b77571314cf6ac83147791134c8934dc83009a3fd3a38127fdf4072a.jpg"
+    },
+    {
+      "name": "editorial-celebration",
+      "file": "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6.jpg"
+    },
+    {
+      "name": "editorial-fashion",
+      "file": "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b.jpg"
+    },
+    {
+      "name": "gallery-coastline",
+      "file": "remote-18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1.jpg"
+    },
+    {
+      "name": "editorial-alpine",
+      "file": "remote-7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614.jpg"
+    }
+  ],
+  "photoFilters": [
+    {
+      "id": "neon",
+      "premium": true
+    },
+    {
+      "id": "fade",
+      "premium": true
+    },
+    {
+      "id": "silver",
+      "premium": true
+    },
+    {
+      "id": "softLight",
+      "premium": true
+    },
+    {
+      "id": "sepia",
+      "premium": true
+    },
+    {
+      "id": "twilight",
+      "premium": true
+    },
+    {
+      "id": "moss",
+      "premium": true
+    },
+    {
+      "id": "cinemaPrint",
+      "premium": true
+    },
+    {
+      "id": "linen",
+      "premium": true
+    },
+    {
+      "id": "chrome",
+      "premium": true
+    },
+    {
+      "id": "coastal",
+      "premium": true
+    },
+    {
+      "id": "porcelain",
+      "premium": true
+    },
+    {
+      "id": "cocoa",
+      "premium": true
+    },
+    {
+      "id": "noir",
+      "premium": true
+    },
+    {
+      "id": "rosewater",
+      "premium": true
+    },
+    {
+      "id": "goldenSkin",
+      "premium": true
+    },
+    {
+      "id": "cleanFlash",
+      "premium": true
+    },
+    {
+      "id": "sunwashed",
+      "premium": true
+    },
+    {
+      "id": "camcorder",
+      "premium": true
+    },
+    {
+      "id": "printMatte",
+      "premium": true
+    },
+    {
+      "id": "blueHour",
+      "premium": true
+    },
+    {
+      "id": "nightRide",
+      "premium": true
+    },
+    {
+      "id": "mutedOlive",
+      "premium": true
+    },
+    {
+      "id": "highKey",
+      "premium": true
+    },
+    {
+      "id": "silverScreen",
+      "premium": true
+    },
+    {
+      "id": "blueInk",
+      "premium": true
+    },
+    {
+      "id": "candy",
+      "premium": true
+    },
+    {
+      "id": "citrus",
+      "premium": true
+    },
+    {
+      "id": "atlantic",
+      "premium": true
+    },
+    {
+      "id": "terracotta",
+      "premium": true
+    },
+    {
+      "id": "duskRose",
+      "premium": true
+    },
+    {
+      "id": "midnightTeal",
+      "premium": true
+    },
+    {
+      "id": "drop-window-light",
+      "premium": true,
+      "preset": {
+        "id": "drop-window-light",
+        "title": "Window Light",
+        "category": "Portrait",
+        "grade": {
+          "saturation": 0.93,
+          "contrast": 0.98,
+          "lift": 0.012,
+          "shadows": [
+            0.004,
+            0.001,
+            0.012
+          ],
+          "highlights": [
+            0.035,
+            0.014,
+            -0.017
+          ]
+        }
+      }
+    }
+  ],
+  "reelFilters": [
+    {
+      "id": "Cinema",
+      "premium": true
+    },
+    {
+      "id": "Cinema Print",
+      "premium": true
+    },
+    {
+      "id": "Chrome",
+      "premium": true
+    },
+    {
+      "id": "Instant",
+      "premium": true
+    },
+    {
+      "id": "Tonal",
+      "premium": true
+    },
+    {
+      "id": "Rosewater",
+      "premium": true
+    },
+    {
+      "id": "Golden Skin",
+      "premium": true
+    },
+    {
+      "id": "Clean Flash",
+      "premium": true
+    },
+    {
+      "id": "Sunwashed",
+      "premium": true
+    },
+    {
+      "id": "Camcorder",
+      "premium": true
+    },
+    {
+      "id": "Print Matte",
+      "premium": true
+    },
+    {
+      "id": "Blue Hour",
+      "premium": true
+    },
+    {
+      "id": "Night Ride",
+      "premium": true
+    },
+    {
+      "id": "Muted Olive",
+      "premium": true
+    },
+    {
+      "id": "High Key",
+      "premium": true
+    },
+    {
+      "id": "Silver Screen",
+      "premium": true
+    },
+    {
+      "id": "Blue Ink",
+      "premium": true
+    },
+    {
+      "id": "Candy",
+      "premium": true
+    },
+    {
+      "id": "Citrus",
+      "premium": true
+    },
+    {
+      "id": "Atlantic",
+      "premium": true
+    },
+    {
+      "id": "Terracotta",
+      "premium": true
+    },
+    {
+      "id": "Dusk Rose",
+      "premium": true
+    },
+    {
+      "id": "Midnight Teal",
+      "premium": true
+    },
+    {
+      "id": "drop-window-light",
+      "premium": true,
+      "preset": {
+        "id": "drop-window-light",
+        "title": "Window Light",
+        "category": "Portrait",
+        "grade": {
+          "saturation": 0.93,
+          "contrast": 0.98,
+          "lift": 0.012,
+          "shadows": [
+            0.004,
+            0.001,
+            0.012
+          ],
+          "highlights": [
+            0.035,
+            0.014,
+            -0.017
+          ]
+        }
+      }
+    }
+  ],
+  "assets": [
+    {
+      "sha256": "2ee52f94c6383dafdd29f471d04c17141563d7fff790d33e16781a751f72b397",
+      "format": "png",
+      "bytes": 60804
+    },
+    {
+      "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "format": "ttf",
+      "bytes": 360440
+    },
+    {
+      "sha256": "edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314",
+      "format": "png",
+      "bytes": 44337
+    },
+    {
+      "sha256": "94e2d0df0425b41d45dbc1197d7768b8240ef70354f288799ea8cf7ce0964995",
+      "format": "png",
+      "bytes": 144915
+    },
+    {
+      "sha256": "4ae1b4ec86bb568638baacebdd42f7cef3057dd74c9946cf91944d75eb9632d9",
+      "format": "png",
+      "bytes": 103390
+    },
+    {
+      "sha256": "28fb2c9ecc53361ae78104e504ee99d3e5a43d77b73fe6828e4e5da16017efd9",
+      "format": "png",
+      "bytes": 153923
+    },
+    {
+      "sha256": "426476eaf0ba85925c3a5c0a94cd2afe4792201e0f06a85f3db2f7b0e46564ec",
+      "format": "png",
+      "bytes": 72736
+    },
+    {
+      "sha256": "e061a742867f05d942e3338e637b1f6ba9def7f4d043c6ab1e87502d0d643670",
+      "format": "png",
+      "bytes": 91506
+    },
+    {
+      "sha256": "b84d44fa5eee21220337e2067c4b447ab60ac7d3bdf1f83ab26a2d8026a426d1",
+      "format": "png",
+      "bytes": 121041
+    },
+    {
+      "sha256": "bfbadf574e5b12747df4586e4e0f7fe4ef8bce14a9327d3cb12aa4a51a338238",
+      "format": "png",
+      "bytes": 108276
+    },
+    {
+      "sha256": "8dfb308bf3277152050a9f39b56243ddfeee1c656a76ea393d496a43ff499c52",
+      "format": "png",
+      "bytes": 118234
+    },
+    {
+      "sha256": "49a35adab99415d38e2386d7a97ccda10e1bc2360ab2c4e43182515b972fa58a",
+      "format": "png",
+      "bytes": 139249
+    },
+    {
+      "sha256": "6413e19fa1387c0d542470511dc88e1219e9814867db56f988c75b7cee941576",
+      "format": "png",
+      "bytes": 151755
+    },
+    {
+      "sha256": "dbf0252b8c748da89c3436e109926979167ce9225c0b999823ef32b5a973bda5",
+      "format": "png",
+      "bytes": 29367
+    },
+    {
+      "sha256": "24a9794f108eb27d8d51ac8fc1898f8cee20e19f1b4e8c063efec5215d28d947",
+      "format": "png",
+      "bytes": 24568
+    },
+    {
+      "sha256": "14eb41f2cb9afa1387e9b925a9458d8fc768be3bd32210e3064fb7f320e123ca",
+      "format": "png",
+      "bytes": 35269
+    },
+    {
+      "sha256": "91d2d16a023e8b2f4bb8de3aeb5c3e6063d5baaacc70a29f58df7133bf215d7b",
+      "format": "png",
+      "bytes": 39645
+    },
+    {
+      "sha256": "68fa9716e5a993f9307637e5db422cd55392b35a4dd9be35242516858139470e",
+      "format": "png",
+      "bytes": 49855
+    },
+    {
+      "sha256": "e911aad0884966bbeb2a3feda131d5b5aa2fb3d70284e97b9cc1e94a75f953c0",
+      "format": "png",
+      "bytes": 35200
+    },
+    {
+      "sha256": "2ff4c5405a79e81d134fa27e563e9a381a8bcae7e46c014f1ac3401f5342c850",
+      "format": "png",
+      "bytes": 30424
+    },
+    {
+      "sha256": "b16c51b1b36c68b87bc05b92841d3cbd25d93919911057bb0eb3648717615cc1",
+      "format": "png",
+      "bytes": 25324
+    },
+    {
+      "sha256": "d3067e96989cb432c525c47c9e79f4facc3c85b1b52651737b698fe4131e9f92",
+      "format": "png",
+      "bytes": 28828
+    },
+    {
+      "sha256": "37b310abbb0914050cb033ffcb99fe25b09c4e47d1d0ef93988f60f6fd849d07",
+      "format": "png",
+      "bytes": 37574
+    },
+    {
+      "sha256": "c7356d6e738b2267ba1c6eb862ed4d46ddea9f5e786e07eb129b0cf9ad4e7516",
+      "format": "png",
+      "bytes": 31501
+    },
+    {
+      "sha256": "29b605a5fe3559f5830192a5d73df0685f7b3961c49a2df1150880444f99f436",
+      "format": "png",
+      "bytes": 38825
+    },
+    {
+      "sha256": "b0919ced1b7ae879f8900af4a71a001491280dbd9a6592eca808ee4801c673dc",
+      "format": "png",
+      "bytes": 27587
+    },
+    {
+      "sha256": "446d640c24e146d03e8382c61ae52862848b11aadf74e7b47d200bc44d2f0223",
+      "format": "png",
+      "bytes": 29831
+    },
+    {
+      "sha256": "3ebbdc0c13ab42cdf9b5ed27f444b17e92a01b08eac76a4c893c2210e86bca73",
+      "format": "png",
+      "bytes": 35858
+    },
+    {
+      "sha256": "16c8580f3d7e81234fb8dc0e2a56853efc2735d851ad26f55fba94d13341753a",
+      "format": "png",
+      "bytes": 31635
+    },
+    {
+      "sha256": "862ea99e063a228682b5b2da59613ddb2e64d7ad0144712125eb34d9cd2fa36d",
+      "format": "png",
+      "bytes": 32318
+    },
+    {
+      "sha256": "00bacc111ae855cf0621d35ba987d519c07fb4103500edc4af2152fa6d27177e",
+      "format": "png",
+      "bytes": 29186
+    },
+    {
+      "sha256": "e597c363b47377aaf24d96bce84ea47c1450b7c31ba6d4152bf344d747f16ba4",
+      "format": "png",
+      "bytes": 40319
+    },
+    {
+      "sha256": "628c91de7db3be2eec0638dc7269a02397b1818c6f2b022798db2a0c9c35e111",
+      "format": "png",
+      "bytes": 37356
+    },
+    {
+      "sha256": "5170256c720af02a4b4a0c971aaf6f10822a988d3034180e0e7725f44b3fe444",
+      "format": "png",
+      "bytes": 46862
+    },
+    {
+      "sha256": "dfe2e8975bab243637c9d05a2453850c99fe4a4b9c762f55fd8b631dfadff954",
+      "format": "png",
+      "bytes": 31178
+    },
+    {
+      "sha256": "a641ba6510d10b00d861406412a3e72eecec2ad78b00dfbe570e441a54a22377",
+      "format": "png",
+      "bytes": 24622
+    },
+    {
+      "sha256": "5527fa6a366ad366a45f84b71432e8a54aa502debea3b53d3926c2823fcdf986",
+      "format": "png",
+      "bytes": 42247
+    },
+    {
+      "sha256": "7923efeea75cd3ebfaf5589064b7ea5fd8c89d68d17555c5083f28483300fc48",
+      "format": "png",
+      "bytes": 47258
+    },
+    {
+      "sha256": "146e39368bbeb95049ca200ba6fca3ded48f0883bc042230d9fa1939b6aec2e7",
+      "format": "png",
+      "bytes": 58387
+    },
+    {
+      "sha256": "c3b9a78c1b6df54884512f64b5b249feda7b071de29160cf4f4e28863cb87e62",
+      "format": "png",
+      "bytes": 44588
+    },
+    {
+      "sha256": "1ad6bb64d9596690fa8074d5abd9175c8e3d6111d44344101bf03f7f763c536a",
+      "format": "png",
+      "bytes": 40925
+    },
+    {
+      "sha256": "8ba252c3390d681b29ffb302cfc28027d8f13e7d5e18617761f60420f2257242",
+      "format": "png",
+      "bytes": 34084
+    },
+    {
+      "sha256": "4af3bc650c55c2f94a95146a7e92d2c5c969324fb4e19badf977f467a497856b",
+      "format": "png",
+      "bytes": 31625
+    },
+    {
+      "sha256": "4acbea40bef64badd9acd7430cc51318ba57381786818e3df338b7cee8f5d855",
+      "format": "png",
+      "bytes": 42403
+    },
+    {
+      "sha256": "358343b871e0feb95ffa66db96cf41b1332469c89fcc5d6d3904055c81e84511",
+      "format": "png",
+      "bytes": 27397
+    },
+    {
+      "sha256": "c0c29c2c4d095cd4cd1a8bafbc8a21ad375db82e6b0f11b6d521a994e8343067",
+      "format": "png",
+      "bytes": 43150
+    },
+    {
+      "sha256": "eaf81d22207a684c48758bb85e11d207df4a4bd4ebae21ce98f6a6a8dc8ed5a0",
+      "format": "png",
+      "bytes": 35242
+    },
+    {
+      "sha256": "afac9f137599084a542bb68f11a7c56af4adc479ff2326b1184a0ea1af38276d",
+      "format": "png",
+      "bytes": 23031
+    },
+    {
+      "sha256": "07c8cbf1f6463251be3faf64079afb48aeef22224dec5f0b7f484d29f6e2084e",
+      "format": "png",
+      "bytes": 31881
+    },
+    {
+      "sha256": "64c3251de0972eedf8b3a5322151c245418d972b460951341892e191252249eb",
+      "format": "png",
+      "bytes": 34436
+    },
+    {
+      "sha256": "128ceb2aee9555fd12ba2790f2f94d8ae89bd641fe6459857b9247bb6326fc77",
+      "format": "png",
+      "bytes": 32020
+    },
+    {
+      "sha256": "e7c26d433340b1706f20c733558da412cbf70b1a95048d51a80eb0ed2c0a02c9",
+      "format": "png",
+      "bytes": 27986
+    },
+    {
+      "sha256": "147e62f6523e7e923add4ed5497bf90982d22e04eb2e65ab916b743de2dbe1d2",
+      "format": "png",
+      "bytes": 36311
+    },
+    {
+      "sha256": "4b01e22089defe553717d49624e673cb5492ecdd9c6a8eddb7e6ba12d400c0da",
+      "format": "png",
+      "bytes": 31507
+    },
+    {
+      "sha256": "99ccf1ae9f0df5a0449441da687cd5337581c029f452db8ed135f14c6a6e0121",
+      "format": "png",
+      "bytes": 25256
+    },
+    {
+      "sha256": "a993e9066855f890c1c89eaa0295e75fbc5a1accb17db41fcb3b05c888fb9b27",
+      "format": "png",
+      "bytes": 25002
+    },
+    {
+      "sha256": "1a6e2d6681865c8834b29576398f82045b170177e4e745d7bce210e80cc98561",
+      "format": "png",
+      "bytes": 29193
+    },
+    {
+      "sha256": "1a62dfdbca5a6a9e90aeacd9a0b3781ff588f4cb96025155fb55829f4020dd0c",
+      "format": "png",
+      "bytes": 34661
+    },
+    {
+      "sha256": "7ba7e3ac3cfe1b22a40dabc9dd9894b328721d031ee6f7dd21b8a95211eedc5e",
+      "format": "png",
+      "bytes": 44163
+    },
+    {
+      "sha256": "c0c46a96b3b4663373cee77bbb7e4b189dc22ce698345bee0222817a7ddf1cda",
+      "format": "png",
+      "bytes": 97300
+    },
+    {
+      "sha256": "467045fcb9d638ccb4ba0e1da22f2e32f2af4ca3bc7e89fe11a4210323014252",
+      "format": "png",
+      "bytes": 101048
+    },
+    {
+      "sha256": "44d654534435ba1ca187bf570fde7d44af102e4cdccdd5b69c76ffacbab52c16",
+      "format": "png",
+      "bytes": 53890
+    },
+    {
+      "sha256": "bde81e044328ca21548beb4f3ad9adccffa925afd826844855aa50d99100a36f",
+      "format": "png",
+      "bytes": 77983
+    },
+    {
+      "sha256": "8cd6b7ed005ba4792b3ef140099412efe9f1db90d073b92a44050bf90a0aebc6",
+      "format": "png",
+      "bytes": 119404
+    },
+    {
+      "sha256": "9cc45d2f5805206d7c405fc3a92b91bf715b206de2c910c6446038cbf6f55a61",
+      "format": "png",
+      "bytes": 133470
+    },
+    {
+      "sha256": "058ae1ab8f65a464063b09a1fbb8fc902bd3b53349606cb304538fa55fa12fb3",
+      "format": "png",
+      "bytes": 129115
+    },
+    {
+      "sha256": "a13905c3cfda8ce7906ee69e741ab0e2b9ed47020f1314f4303796272b493fc0",
+      "format": "png",
+      "bytes": 110200
+    },
+    {
+      "sha256": "b3d84ca3cf445ae374608ca0b1cf0641bdcee420098a0d740380c8dc77526d4c",
+      "format": "png",
+      "bytes": 113470
+    },
+    {
+      "sha256": "2327a1d8709d9ff574571f52f419937ba6df2538c9ab8b6b01a108287cab0338",
+      "format": "png",
+      "bytes": 135191
+    },
+    {
+      "sha256": "6c282f3c3fce7e2ac3f2391032ef078dafd48f1402441a385c47ed23b5fc3555",
+      "format": "png",
+      "bytes": 107572
+    },
+    {
+      "sha256": "a6fd22c5306ff70e3c99288951bfad951a9e385113661eee8976273c0c772616",
+      "format": "png",
+      "bytes": 78771
+    },
+    {
+      "sha256": "6a1fc7dff75140170a74cc337514731bcbf500d5b3416b3e1ee535b86207ae3e",
+      "format": "png",
+      "bytes": 101597
+    },
+    {
+      "sha256": "bc4b66530eff836e6d7917316b69250cdc47a1d820d540b0074d237a2701dcca",
+      "format": "png",
+      "bytes": 116645
+    },
+    {
+      "sha256": "e67eb71a8bc71b23636df772a84423d7c5fe1c381598bf60c04784c0fa56b156",
+      "format": "png",
+      "bytes": 64731
+    },
+    {
+      "sha256": "d465c10bb76a4d03e4f80651c61bffeee371a4606d0b8c567bda4f5cad2f8303",
+      "format": "png",
+      "bytes": 254076
+    },
+    {
+      "sha256": "bc5291b0080d48965e6043200a81f0711f752776f21826da68766f167324abe4",
+      "format": "png",
+      "bytes": 183645
+    },
+    {
+      "sha256": "bfedc596d6b20c7ac0e502804ab27878720bd9ca98f556431973e6b874662f1e",
+      "format": "png",
+      "bytes": 207803
+    },
+    {
+      "sha256": "f4bb78075dd48533e2d90b2ba55e98e11e0c543d8a13d8b28d2870c19db09e29",
+      "format": "png",
+      "bytes": 192314
+    },
+    {
+      "sha256": "66719a30db9341ea38ae5372d7d155131ba99671f87e34021ea0fab03d64d1f3",
+      "format": "png",
+      "bytes": 109589
+    },
+    {
+      "sha256": "69430abff655f413204deadeb8dee3be2d8e78bc46ea9e89c5d136fa229599ce",
+      "format": "png",
+      "bytes": 184861
+    },
+    {
+      "sha256": "c27230a223204d92c923c21a00e64637f5bb2e8cbd2fa797360d650ef9967732",
+      "format": "png",
+      "bytes": 167049
+    },
+    {
+      "sha256": "3d085307f2be9988cef7d7d34a5e05aea7e8b40da3b1be51efb4045d1c089aaa",
+      "format": "png",
+      "bytes": 203992
+    },
+    {
+      "sha256": "e9f11dd3f8ed2786395acc3ab74c70f1b9686600f4331b3286516b1ea94871d2",
+      "format": "png",
+      "bytes": 108293
+    },
+    {
+      "sha256": "ae2ae939473d52bb7f886aef3e17f7d75e422e91577305a1ed88fa33fe9b99f1",
+      "format": "png",
+      "bytes": 121675
+    },
+    {
+      "sha256": "00f724f3b322051b0ec913453697cfe7dc21b768d98a7edcd19da7a128f8a6a6",
+      "format": "png",
+      "bytes": 238454
+    },
+    {
+      "sha256": "a34211c9cf0b8d7e4432ad9a1834066f48108e31ae9b2fc3ae96c6dd7c7c73e3",
+      "format": "png",
+      "bytes": 167517
+    },
+    {
+      "sha256": "2e6a134d90eac6e47fe023a6d692a4590cb432ca86da4396f49a5a55938d59dc",
+      "format": "png",
+      "bytes": 200984
+    },
+    {
+      "sha256": "ec1d4ed4b476a64363e55c386b728825c6b3ed7c97f48f435d7c16f960c82c9a",
+      "format": "png",
+      "bytes": 166978
+    },
+    {
+      "sha256": "7c38787f2eeb9497949da2a3d568fa8ba5519896049a74d25a3578297d5eb656",
+      "format": "png",
+      "bytes": 132313
+    },
+    {
+      "sha256": "043ec5b173e3dab66d576e3876e5e0aa0f6f37e5e55137cdd8f4e13eb47d1fa7",
+      "format": "png",
+      "bytes": 197885
+    },
+    {
+      "sha256": "2096d286269dcf2017c0e90e842a347b8796a3764cb671ede2a9f062babfc769",
+      "format": "png",
+      "bytes": 265991
+    },
+    {
+      "sha256": "bc8ba65bb137b26520f49ee6033496a0c2c8c1d1f3641d9863f62a2bfeab71e0",
+      "format": "png",
+      "bytes": 123419
+    },
+    {
+      "sha256": "e4490c9ff74a3fd73a8f99c760d65b6ed51b8a3e4ad28da137fec050b77e1058",
+      "format": "png",
+      "bytes": 21948
+    },
+    {
+      "sha256": "12d143337d7cf23ab0c08d2afa6e479c2ba51334f179169fc763f0ec15f48c58",
+      "format": "png",
+      "bytes": 33642
+    },
+    {
+      "sha256": "fabe124e007add8f59f1312760b0f634deafe039e81a640f91e9dba3582d7a80",
+      "format": "png",
+      "bytes": 40783
+    },
+    {
+      "sha256": "1d39177c541e5a3253922f88fc8c33aae4e8ad26d13a4f2272f830d168c02289",
+      "format": "png",
+      "bytes": 41614
+    },
+    {
+      "sha256": "a2e406b9447ef8033f3094cf0d6dfa7fc7a1d4a78db9eaf817da81ca71a14b1a",
+      "format": "png",
+      "bytes": 39333
+    },
+    {
+      "sha256": "4e921e6a440d72b6ffa00d2e2b7be6ac813993c13959e267138280cece9cc408",
+      "format": "png",
+      "bytes": 93000
+    },
+    {
+      "sha256": "6e814d0770f50ecaa774805fffc92ebfc69d11922d1ce60830a12e7ab6de604e",
+      "format": "png",
+      "bytes": 109343
+    },
+    {
+      "sha256": "2d30a23a80ab593306848befcdd363e52ef45bf636eb2879a385c51636133f81",
+      "format": "png",
+      "bytes": 85714
+    },
+    {
+      "sha256": "02f7e626aa99a949d881b8eaa7a9c9ca9feffb62a868370a913f4a9e65f0393a",
+      "format": "png",
+      "bytes": 113190
+    },
+    {
+      "sha256": "bae5d04a79d0ec0ca83991b418c374f49891b63749ff848d2aaaf63e92b00007",
+      "format": "png",
+      "bytes": 97581
+    },
+    {
+      "sha256": "f1356f57f37d4d0f97304422592fa3625f4269f7d600d191f21710690540cb95",
+      "format": "png",
+      "bytes": 80496
+    },
+    {
+      "sha256": "6a036e8c64b32cb4d6033e601da03ef2660bef1c27941ae4bcaa8337ff990f16",
+      "format": "png",
+      "bytes": 93425
+    },
+    {
+      "sha256": "76e0ba2b6fa70169f374a040ca62a3b2242a45d92c9bd851bf1da1401f02a595",
+      "format": "png",
+      "bytes": 96308
+    },
+    {
+      "sha256": "10a2c723c147480adf022b0c64a0486faf8dfc0a71f07744dc8fe456f709888a",
+      "format": "png",
+      "bytes": 163320
+    },
+    {
+      "sha256": "5201bf2cb5a47f29fc13baa08e599f1c2dad916c82008c1d90a8415e7d21a3a6",
+      "format": "png",
+      "bytes": 86454
+    },
+    {
+      "sha256": "e4a28866ba997ffaadf433b4f26b6e235b2e0c0146e0a98cb1d468debd0e7ac9",
+      "format": "png",
+      "bytes": 115341
+    },
+    {
+      "sha256": "f5e45730df511e3e07b2efcc53eef160229200fa570fc5b091315ff5106a71af",
+      "format": "png",
+      "bytes": 69466
+    },
+    {
+      "sha256": "f9f6c68ba533d321e2330e6d37abbcf7c03428ad90c692e729db3db44a08ede8",
+      "format": "png",
+      "bytes": 103625
+    },
+    {
+      "sha256": "5ca71d02a99357ec640004a0900d368b45265b94bea71999cb67bc0fafd96f9f",
+      "format": "png",
+      "bytes": 42747
+    },
+    {
+      "sha256": "941f6349d70ba26ebe4d6aa3567eb8e3b460ff7e97a672acf9332b342e88c31a",
+      "format": "png",
+      "bytes": 30711
+    },
+    {
+      "sha256": "cbaaf7c2e53ff4c1ad4100dce96438f947131cf458dcd4472ed3333d6d3269d5",
+      "format": "png",
+      "bytes": 28125
+    },
+    {
+      "sha256": "d3c5f5e2864d3178bf2033074c0cf679b067192fa9b5e1aa136267c7ac95d376",
+      "format": "png",
+      "bytes": 38365
+    },
+    {
+      "sha256": "cc1d1cf934113021204000db8e42574f243ebd668d5490c8242bb4263e79faee",
+      "format": "png",
+      "bytes": 34131
+    },
+    {
+      "sha256": "7ee5292b46edaa06d94bf719b02ffae4c96e95a8ae7f960cb90f24f1ccd99320",
+      "format": "png",
+      "bytes": 26609
+    },
+    {
+      "sha256": "d03898f1c2cc6638aac2d7c1bf14a26d3f3d39703d935eb0b8116be1416a5659",
+      "format": "png",
+      "bytes": 25110
+    },
+    {
+      "sha256": "0acebe0de7e4d5393c8825ee1a233ea8780e52bfec71ab52dd3e0135e8a9fb37",
+      "format": "png",
+      "bytes": 34507
+    },
+    {
+      "sha256": "b21208b7402603f4520ce8e188b369ccafa1b8a183d268d6b70dfcb447d326be",
+      "format": "png",
+      "bytes": 21543
+    },
+    {
+      "sha256": "20c84fde8e98b14987700e37cdacf5056f0f281a9989d2c056d412d00108dcfa",
+      "format": "png",
+      "bytes": 41076
+    },
+    {
+      "sha256": "79938989161be1b37415ae7e7715611c5858e2e38d786d79de751f795116a3ff",
+      "format": "png",
+      "bytes": 34982
+    },
+    {
+      "sha256": "7578704a1f66d8f5bf47c4be398bd3f33c6cbce2c3900703a3eec460994d4946",
+      "format": "png",
+      "bytes": 32185
+    },
+    {
+      "sha256": "c0bca67c099cd4199af0eeeebfae76721d96f84353b0020e9cd76438d6f69909",
+      "format": "png",
+      "bytes": 22608
+    },
+    {
+      "sha256": "ec13a2f40d2e8c632904c9bb670f737b743c4ceeb6fe72bac8e555b9b59ce949",
+      "format": "png",
+      "bytes": 32129
+    },
+    {
+      "sha256": "29cb2c82a59177defefc4feb1731a0b76f45aaa0ae283952f84f2199597999b3",
+      "format": "png",
+      "bytes": 20120
+    },
+    {
+      "sha256": "fee54f83199aaefcd30b7cd61c835c4d0bce21b00a99ec82eb0c30801129aeba",
+      "format": "png",
+      "bytes": 25441
+    },
+    {
+      "sha256": "f04c375910a91e6c6108837b75b5b105225638324c2c922eaf43f1ba7701a626",
+      "format": "png",
+      "bytes": 32882
+    },
+    {
+      "sha256": "33cdf4673e2a909e096dd6301ba50903e0d3507429bb4bc8e219211a825ca2c6",
+      "format": "png",
+      "bytes": 31657
+    },
+    {
+      "sha256": "f1faa6bfe0c2b741110065d53f57d2d142d3ba758e827fc8fe410f230865b72f",
+      "format": "png",
+      "bytes": 26023
+    },
+    {
+      "sha256": "e343973ae02fc0cb537413d0ddaf7bd45f41acf22854898321367567909375d7",
+      "format": "png",
+      "bytes": 26405
+    },
+    {
+      "sha256": "36b2c4951a94dbe7a39b88bcceabcd925eec2b40ca65675f9897acc29980705b",
+      "format": "png",
+      "bytes": 36110
+    },
+    {
+      "sha256": "10a5cfe48753130cf73ec5248d2fdec3199d768124ba3eed52db2c8804e97497",
+      "format": "png",
+      "bytes": 19990
+    },
+    {
+      "sha256": "a065d7c9d54740af0e36614c88f193f82411fcfe595f41076238f89ccd5d1b1c",
+      "format": "png",
+      "bytes": 22045
+    },
+    {
+      "sha256": "7d3522d8a521298bc218f106e92ca58c1241810e4d72dcd24e03cccefbf9ffd8",
+      "format": "png",
+      "bytes": 25692
+    },
+    {
+      "sha256": "9820ef5195047d1d0ccfee5b68f364feac9a7ffc22a431667b9c94e086b53e21",
+      "format": "png",
+      "bytes": 38445
+    },
+    {
+      "sha256": "c9633af782098de1ba209b8fc18a8ba60839a0f606e0257bab0ecfe397f17c5d",
+      "format": "png",
+      "bytes": 24700
+    },
+    {
+      "sha256": "3fa36c09de78704e74c7c02d226b96eca3c152221f513366ff930655970ba9b9",
+      "format": "png",
+      "bytes": 31262
+    },
+    {
+      "sha256": "026f123284db1a4d770e4c82f14012884704179e99ae70ae16d3db8f32a00dfb",
+      "format": "png",
+      "bytes": 32260
+    },
+    {
+      "sha256": "cb1e7efebec3e7e14ee7160559dd33fe8cfee3af6c81e7856da23067d87b24f7",
+      "format": "png",
+      "bytes": 27328
+    },
+    {
+      "sha256": "527a8904f07a9f8fbd87eca60185ea03d20d95342c6e4edc6f439ab57518d42b",
+      "format": "png",
+      "bytes": 25480
+    },
+    {
+      "sha256": "1b5069bbdb3e19eea6d149f7fbfb7a6c4abbf19c047a76b7149a16474d30c739",
+      "format": "png",
+      "bytes": 18094
+    },
+    {
+      "sha256": "c33b52acc157fe010851709a6ba06ee7b9e107f9e421436c97fd4404c25dec3f",
+      "format": "png",
+      "bytes": 21796
+    },
+    {
+      "sha256": "0e256f6c048e438cefd0bccdbd77ac9c58e3a0921aebb3c273ac402a31b97a5e",
+      "format": "png",
+      "bytes": 37231
+    },
+    {
+      "sha256": "9b002f19d69a206b704540bc458b61d7a30c9b1ca93ad023d5564035ffac6536",
+      "format": "png",
+      "bytes": 33396
+    },
+    {
+      "sha256": "7c377466753d5c5062e60edec0258ac78c512df423add89b2dd359035592d8ef",
+      "format": "png",
+      "bytes": 41180
+    },
+    {
+      "sha256": "c6b7de9724d8ca47f900238d8cb34c2ac7346a12c8cea91c176b30f8a39d628d",
+      "format": "png",
+      "bytes": 23903
+    },
+    {
+      "sha256": "e9b2b406070c40ec04f03ef3e5b8f6ce3cdef642e9fe25d4570af3514827f3fa",
+      "format": "png",
+      "bytes": 26034
+    },
+    {
+      "sha256": "dc48a6fec5186ac7acd66423046bb81ebdbb7e4a571fae4e941c225ec6559f41",
+      "format": "png",
+      "bytes": 26363
+    },
+    {
+      "sha256": "9a613229a07f66effc8a32d950b9c02cdf063e7a67d9b011caf642e24166fc6c",
+      "format": "png",
+      "bytes": 27362
+    },
+    {
+      "sha256": "25f830e2bb1967f9560de8d313f69b5c24acd2ebad13f801a39fac1128266c02",
+      "format": "png",
+      "bytes": 29477
+    },
+    {
+      "sha256": "b999f0b2942b436eb0caac2940737ee4626b19e375ae134b185264cdf4aa836e",
+      "format": "png",
+      "bytes": 28958
+    },
+    {
+      "sha256": "7443f24893ed19d3af50d459ce00da32d830fa416efa0efb5e41ce293f78998e",
+      "format": "png",
+      "bytes": 21403
+    },
+    {
+      "sha256": "9016e69ab73e264a4583f0f701186f890d6cb997fdd638c1ff5d8dc5a37a8986",
+      "format": "png",
+      "bytes": 29034
+    },
+    {
+      "sha256": "1be89a2424b05cf6e565b89f298a3498d0ae16c9724374965b20db407736353c",
+      "format": "png",
+      "bytes": 53512
+    },
+    {
+      "sha256": "671fe9fe1255ddb8324504d7b14435899d67192ded70685cc89c203c16fbadf5",
+      "format": "png",
+      "bytes": 44438
+    },
+    {
+      "sha256": "f1be4e3c04f152edd10eb5d44d850d09b8b3166cc27ca76db1aa19e0106a7cbb",
+      "format": "png",
+      "bytes": 37744
+    },
+    {
+      "sha256": "cdcf337be36e1430398611d610344134dc1a4ce8901b566729ad6f36683446a6",
+      "format": "png",
+      "bytes": 24773
+    },
+    {
+      "sha256": "f4b1256cc163f2102984a34edffd8b3e7b9d833288e838d6f3423695a61953a6",
+      "format": "png",
+      "bytes": 35169
+    },
+    {
+      "sha256": "f42c5484bea4f33f7ba8ee2b5c7e2a51d17a9fcec36f2ba92334f62b7f95eb43",
+      "format": "png",
+      "bytes": 35475
+    },
+    {
+      "sha256": "7a0c685baf47e2d2d7107ff5c01433a19553bea1115d19332e5b865e2f323a61",
+      "format": "png",
+      "bytes": 25975
+    },
+    {
+      "sha256": "dbaa3e3571d5baf68ca705bd233bc26a5ab58b8a3cb106f54c08a61d3420a8e2",
+      "format": "png",
+      "bytes": 33076
+    },
+    {
+      "sha256": "3ee61258ef1bf10ca0eaf4a1804a65788566b47c3b0153043c5a9a4f57cde1db",
+      "format": "png",
+      "bytes": 25699
+    },
+    {
+      "sha256": "8539f986974efb1e9fa7cfba61e9e9be91756058766f63822ca77347598d2e3f",
+      "format": "png",
+      "bytes": 37305
+    },
+    {
+      "sha256": "b20f1e08920e8f19582a315f6ca62ef06f26d6a31c0fe8e5ebb05b186cad6e53",
+      "format": "png",
+      "bytes": 24137
+    },
+    {
+      "sha256": "972a621d1e903152335c62ee1210f54356e3b219f0685d32c4ad01f5276a7778",
+      "format": "png",
+      "bytes": 52388
+    },
+    {
+      "sha256": "25838694c923a57e5c7912af18893d7eb031da0b1591a1c3e648a3e7807bfd2c",
+      "format": "png",
+      "bytes": 55306
+    },
+    {
+      "sha256": "c974d1e29b90de607ecdafa7200f3f6c53dc554a45c4c79caf1308f800529c6a",
+      "format": "png",
+      "bytes": 26748
+    },
+    {
+      "sha256": "9688066f55c78d6dee3f7f486b24b6c378b4af5e214b68fb8f2cd5d68c4ff20a",
+      "format": "png",
+      "bytes": 23475
+    },
+    {
+      "sha256": "f3d13bb1a9163fb575359cfcd4832c75de605cdf841614fb3b914dcca4a803e8",
+      "format": "png",
+      "bytes": 25228
+    },
+    {
+      "sha256": "e09f1d2d3327377cff3da41d6e324e17c7a0baf35caacfc99d76de90acd87db1",
+      "format": "png",
+      "bytes": 26298
+    },
+    {
+      "sha256": "9673da01196b0c84f2574986422478ac3225518405f2efa2935638bd9cf74290",
+      "format": "png",
+      "bytes": 39985
+    },
+    {
+      "sha256": "c19fc72dec6ca8bcab82fbea019984d840bef775605db4e708312b05f6918933",
+      "format": "png",
+      "bytes": 24045
+    },
+    {
+      "sha256": "2aaf2b3e1147a19237fd0350d094e8260023a2d3058ee8872f48f716c694bca1",
+      "format": "png",
+      "bytes": 40418
+    },
+    {
+      "sha256": "7769854974b0fe9d75ccf16943f7f01773c87a1b1f2f84feb16327be46c69ef2",
+      "format": "png",
+      "bytes": 33068
+    },
+    {
+      "sha256": "4520e1a8ab0d83d7a42d7dddf8529be7d5c3b31bb0f7f4d79a44279748da2d9d",
+      "format": "png",
+      "bytes": 45111
+    },
+    {
+      "sha256": "b807bb54d0cffcf81ad27d8943fc03f2161e9359c7c24632c45fb24622a4962e",
+      "format": "png",
+      "bytes": 33385
+    },
+    {
+      "sha256": "5155e159e72a019004966217eaba7849d0ef0be633827d60a47b658d235055a0",
+      "format": "png",
+      "bytes": 39470
+    },
+    {
+      "sha256": "67e415990e8286c4f033fceb7e3cde45975a4046208f0fefeb7e76ba5902f367",
+      "format": "png",
+      "bytes": 35925
+    },
+    {
+      "sha256": "4332fe23d9d3c6f0c5a91b26bc835b972301d9b50031a7365c176d3c5afbbf51",
+      "format": "png",
+      "bytes": 26997
+    },
+    {
+      "sha256": "6179b36bbd40d25863d2dc7e9680a2e6d922f354fdada4fb707c5ebfae845808",
+      "format": "png",
+      "bytes": 27051
+    },
+    {
+      "sha256": "27f45d4c9640e0f13d72831507d36a35e05db46f5907643da8a6d135217cca4d",
+      "format": "png",
+      "bytes": 33835
+    },
+    {
+      "sha256": "63623cc3fab1bc2eea182061f9ef935aa566b7ee029e435d986ee12c2fe33bcb",
+      "format": "png",
+      "bytes": 43078
+    },
+    {
+      "sha256": "526f16895dee591111aa502e6a07e3a8cd6262b4189be7f670c82a76e702f4d2",
+      "format": "png",
+      "bytes": 37151
+    },
+    {
+      "sha256": "add5179377b74ccfb6dc4bcf603aeb80fd8de23e1411bb63ce72db1286cea6a8",
+      "format": "png",
+      "bytes": 36928
+    },
+    {
+      "sha256": "e9aa7668a2839b866ee74b7c37a3987121827348f2e47adbd52ded0cf66febc1",
+      "format": "png",
+      "bytes": 40635
+    },
+    {
+      "sha256": "1bf8e3a7dce44a916fdb8977ec52fcf456dd5ed3581db37f5b4fadae00aa882d",
+      "format": "png",
+      "bytes": 27723
+    },
+    {
+      "sha256": "d2909468f97397a84ddf4cd476a49186c6b16f3d140302de5e58da5ae8bd18fd",
+      "format": "png",
+      "bytes": 26871
+    },
+    {
+      "sha256": "428706e3eb27e9c34a4740f7264a75f8bc0be6aac3f7d8999dc3746c7afefef0",
+      "format": "png",
+      "bytes": 27506
+    },
+    {
+      "sha256": "563f6a0c3b5f7bc614689ecb724a169eab3cfc8fff9c866654529d0692b8033e",
+      "format": "png",
+      "bytes": 36434
+    },
+    {
+      "sha256": "59535d7144cd2ef2f60f58f24181656abf3cc11807d4affa30f2db57f231ee72",
+      "format": "png",
+      "bytes": 36847
+    },
+    {
+      "sha256": "a590fa4249e50a3fd9f10e6d808109457a62d9d908f19409fc374d1be486d159",
+      "format": "png",
+      "bytes": 26971
+    },
+    {
+      "sha256": "72de7056826fc7854b311da62d11df2fdbd294b4650efc87d567f7e28000c268",
+      "format": "png",
+      "bytes": 30668
+    },
+    {
+      "sha256": "168df98bd3237324bc40e3bb3808448ba488e1841b441fe120196c380891ace0",
+      "format": "png",
+      "bytes": 48661
+    },
+    {
+      "sha256": "76d51a406647e570a6596b85e37f2947c6221e13cefb09dc850e38392d98856c",
+      "format": "png",
+      "bytes": 27606
+    },
+    {
+      "sha256": "50dd4109b524203fc9e208e24498f6f468c54f104b4eb41e914dec203e841820",
+      "format": "png",
+      "bytes": 18806
+    },
+    {
+      "sha256": "9fa9a44ee9e613c8088a39a615e8e84d5e1c3f3a9213c51908e2689f6958389b",
+      "format": "png",
+      "bytes": 33406
+    },
+    {
+      "sha256": "dbda40341c72b9587912e365703e60acfb08e82b5fa3868ad32cdda8ac1a3102",
+      "format": "png",
+      "bytes": 32897
+    },
+    {
+      "sha256": "c77ac23723a738b4c2c289dc9c3ea2f36453075edaf1c08a94004ba73d648640",
+      "format": "png",
+      "bytes": 35217
+    },
+    {
+      "sha256": "f0d4294e5cba25a026c7a909b11525da473b40b4a9c6f4e416a28f3dcf1f2036",
+      "format": "png",
+      "bytes": 32503
+    },
+    {
+      "sha256": "eda44cc0726ba1912ebb88e088421816d27d4adfa4065100d6b733c02f075580",
+      "format": "png",
+      "bytes": 44562
+    },
+    {
+      "sha256": "23e7f305882c70e9bc875a4bdb3bf456aae0a84e40e3b2541551fc832268ec2c",
+      "format": "png",
+      "bytes": 22184
+    },
+    {
+      "sha256": "5b448f2d746dc4096a6bbcbfecb2f194dff65229dcc9e5023a963339844cd9c3",
+      "format": "png",
+      "bytes": 30360
+    },
+    {
+      "sha256": "fc9c446401c9fb347f4e9f47e6023247208126047d9ec32059d5e14e127fb562",
+      "format": "png",
+      "bytes": 31757
+    },
+    {
+      "sha256": "05e5126f15a1cb73fe27227100784e353140539aeccdd8d4808f900c0231a671",
+      "format": "png",
+      "bytes": 28043
+    },
+    {
+      "sha256": "7456e9c29dcf32aa9a54db1ff8a9d7805a03aeda8e33c241241cb3cf09680dba",
+      "format": "png",
+      "bytes": 37654
+    },
+    {
+      "sha256": "780df133da58745c45b7da2f61e5fadba3c7eeb39ac8372d6703fd01190b47eb",
+      "format": "png",
+      "bytes": 40888
+    },
+    {
+      "sha256": "ce5ac77142a65cab2248a1a2ebb740b1d4d9c20b52488877d3ff664d1356104a",
+      "format": "ttf",
+      "bytes": 146980
+    },
+    {
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "format": "ttf",
+      "bytes": 90988
+    },
+    {
+      "sha256": "95837e182baeeada83368f7748db28357f0a1b75c6b84ff7065b5edf933c8e18",
+      "format": "ttf",
+      "bytes": 99356
+    },
+    {
+      "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616",
+      "format": "ttf",
+      "bytes": 76580
+    },
+    {
+      "sha256": "5b6c0d5334a7bf77dea52b975c5a0c408878c0f7115ed5b6fb151f634b7bf701",
+      "format": "ttf",
+      "bytes": 329380
+    },
+    {
+      "sha256": "550f5e34ee0a828d7941b1fe9bc58b34e5260d3f33a61532e6d0a0114e79a5cf",
+      "format": "ttf",
+      "bytes": 162104
+    },
+    {
+      "sha256": "b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0",
+      "format": "ttf",
+      "bytes": 1195560
+    },
+    {
+      "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682",
+      "format": "ttf",
+      "bytes": 408496
+    },
+    {
+      "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6",
+      "format": "ttf",
+      "bytes": 300724
+    },
+    {
+      "sha256": "d68b74f6e75bf46e4cb49c5e0174ed999eacfc48b18695f4b1422910b4350487",
+      "format": "jpg",
+      "bytes": 896902
+    },
+    {
+      "sha256": "817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
+      "format": "jpg",
+      "bytes": 106023
+    },
+    {
+      "sha256": "51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
+      "format": "jpg",
+      "bytes": 162897
+    },
+    {
+      "sha256": "0fa098725e0197b13966fede32ecdb7428bfb36e5879c4d4e0daa086169ec114",
+      "format": "jpg",
+      "bytes": 852764
+    },
+    {
+      "sha256": "56d8282c689097311a12bce4e413372b0abb553645beaaad810f5526839ee067",
+      "format": "jpg",
+      "bytes": 880720
+    },
+    {
+      "sha256": "e503a4a681f469a0bb20005e003d5a5b8302afa514eb6410122398f7a77acb33",
+      "format": "jpg",
+      "bytes": 920595
+    },
+    {
+      "sha256": "6c6e9e85b77571314cf6ac83147791134c8934dc83009a3fd3a38127fdf4072a",
+      "format": "jpg",
+      "bytes": 881130
+    },
+    {
+      "sha256": "a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6",
+      "format": "jpg",
+      "bytes": 188497
+    },
+    {
+      "sha256": "3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
+      "format": "jpg",
+      "bytes": 107073
+    },
+    {
+      "sha256": "18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1",
+      "format": "jpg",
+      "bytes": 140774
+    },
+    {
+      "sha256": "7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614",
+      "format": "jpg",
+      "bytes": 205557
+    }
+  ]
+}
