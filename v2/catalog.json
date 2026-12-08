@@ -1396,7 +1396,7 @@
       "id": "art:sticker-weekend-objects-1",
       "asset": "sticker-weekend-objects-1",
       "pack": "Weekend Objects",
-      "premium": true
+      "premium": false
     },
     {
       "title": "Ivory Snapshot",
@@ -2317,7 +2317,7 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 1,
+  "revision": 2,
   "aliases": [
     {
       "name": "sticker-weekend-3",
@@ -3182,6 +3182,30 @@
   ],
   "photoFilters": [
     {
+      "id": "drop-cafe-light",
+      "premium": false,
+      "preset": {
+        "id": "drop-cafe-light",
+        "title": "Cafe Light",
+        "category": "Portrait",
+        "grade": {
+          "saturation": 0.9,
+          "contrast": 1.03,
+          "lift": 0.01,
+          "shadows": [
+            0.01,
+            0.006,
+            -0.008
+          ],
+          "highlights": [
+            0.053,
+            0.021,
+            -0.033
+          ]
+        }
+      }
+    },
+    {
       "id": "neon",
       "premium": true
     },
@@ -3335,6 +3359,30 @@
     }
   ],
   "reelFilters": [
+    {
+      "id": "drop-cafe-light",
+      "premium": false,
+      "preset": {
+        "id": "drop-cafe-light",
+        "title": "Cafe Light",
+        "category": "Portrait",
+        "grade": {
+          "saturation": 0.9,
+          "contrast": 1.03,
+          "lift": 0.01,
+          "shadows": [
+            0.01,
+            0.006,
+            -0.008
+          ],
+          "highlights": [
+            0.053,
+            0.021,
+            -0.033
+          ]
+        }
+      }
+    },
     {
       "id": "Cinema",
       "premium": true
