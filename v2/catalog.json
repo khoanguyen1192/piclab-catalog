@@ -348,6 +348,30 @@
         "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
         "editorial-headland"
       ]
+    },
+    {
+      "premium": true,
+      "id": "admin-city-postcards",
+      "title": "City Postcards",
+      "theme": "Travel",
+      "shape": "story",
+      "palette": "mist",
+      "layouts": [
+        "offCenter",
+        "cascade"
+      ],
+      "photos": [
+        "contours",
+        "current",
+        "editorial-fashion",
+        "editorial-night",
+        "strata",
+        "terrace"
+      ],
+      "spacing": "regular",
+      "showsCaption": true,
+      "captionStyle": "editorial",
+      "signature": "A CITY IN FRAMES"
     }
   ],
   "reels": [
@@ -2324,7 +2348,7 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 3,
+  "revision": 4,
   "aliases": [
     {
       "name": "sticker-weekend-3",
