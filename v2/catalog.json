@@ -2314,10 +2314,17 @@
       "asset": "",
       "pack": "Everyday",
       "premium": true
+    },
+    {
+      "premium": false,
+      "title": "City Post Stamp",
+      "id": "art:admin-sticker-city-post-stamp",
+      "asset": "admin-sticker-city-post-stamp",
+      "pack": "Studio drops"
     }
   ],
   "schemaVersion": 2,
-  "revision": 2,
+  "revision": 3,
   "aliases": [
     {
       "name": "sticker-weekend-3",
@@ -3178,6 +3185,10 @@
     {
       "name": "editorial-alpine",
       "file": "remote-7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614.jpg"
+    },
+    {
+      "name": "admin-sticker-city-post-stamp",
+      "file": "remote-24abc9ab352f54a6764d4542b2081500d8e473a7c52ce1705da4e9f98f060f3e.png"
     }
   ],
   "photoFilters": [
@@ -4630,6 +4641,11 @@
       "sha256": "7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614",
       "format": "jpg",
       "bytes": 205557
+    },
+    {
+      "sha256": "24abc9ab352f54a6764d4542b2081500d8e473a7c52ce1705da4e9f98f060f3e",
+      "format": "png",
+      "bytes": 47898
     }
   ]
 }
