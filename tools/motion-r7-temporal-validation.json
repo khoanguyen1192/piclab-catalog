@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "reel-r7-white-gallery-pop-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.6226919889450073,
+    "adjacentFrameMeanAbsoluteError": 3.0166399478912354,
+    "temporalStandardDeviation": 16.90833854675293
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.0542279481887817,
+    "adjacentFrameMeanAbsoluteError": 3.463691234588623,
+    "temporalStandardDeviation": 23.082658767700195
+  },
+  {
+    "id": "reel-r7-calendar12-months-soft-december",
+    "loopSeamMeanAbsoluteError": 1.1998569965362549,
+    "adjacentFrameMeanAbsoluteError": 2.4225263595581055,
+    "temporalStandardDeviation": 13.802614212036133
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.3041054010391235,
+    "adjacentFrameMeanAbsoluteError": 3.722524642944336,
+    "temporalStandardDeviation": 17.753244400024414
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.8828839659690857,
+    "adjacentFrameMeanAbsoluteError": 4.231288909912109,
+    "temporalStandardDeviation": 12.721747398376465
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.0339256525039673,
+    "adjacentFrameMeanAbsoluteError": 4.330286026000977,
+    "temporalStandardDeviation": 28.931650161743164
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.5926470756530762,
+    "adjacentFrameMeanAbsoluteError": 2.386871814727783,
+    "temporalStandardDeviation": 13.551919937133789
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.7266135811805725,
+    "adjacentFrameMeanAbsoluteError": 1.7371159791946411,
+    "temporalStandardDeviation": 9.10661792755127
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-after-hours",
+    "loopSeamMeanAbsoluteError": 0.7211397290229797,
+    "adjacentFrameMeanAbsoluteError": 2.376312732696533,
+    "temporalStandardDeviation": 14.236163139343262
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-love-letters",
+    "loopSeamMeanAbsoluteError": 1.0084149837493896,
+    "adjacentFrameMeanAbsoluteError": 1.6242647171020508,
+    "temporalStandardDeviation": 8.42274284362793
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-off-duty",
+    "loopSeamMeanAbsoluteError": 1.1723651885986328,
+    "adjacentFrameMeanAbsoluteError": 1.400869607925415,
+    "temporalStandardDeviation": 9.185155868530273
+  },
+  {
+    "id": "reel-r7-business-moodboard-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.6766135692596436,
+    "adjacentFrameMeanAbsoluteError": 0.5145272612571716,
+    "temporalStandardDeviation": 3.7014403343200684
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.2298611402511597,
+    "adjacentFrameMeanAbsoluteError": 2.62980580329895,
+    "temporalStandardDeviation": 12.437938690185547
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.379534363746643,
+    "adjacentFrameMeanAbsoluteError": 0.7171372771263123,
+    "temporalStandardDeviation": 3.7713873386383057
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.6905432939529419,
+    "adjacentFrameMeanAbsoluteError": 3.472090721130371,
+    "temporalStandardDeviation": 20.272546768188477
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.6760008335113525,
+    "adjacentFrameMeanAbsoluteError": 3.930934429168701,
+    "temporalStandardDeviation": 32.08734130859375
+  },
+  {
+    "id": "reel-r7-calendar12-months-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.0527981519699097,
+    "adjacentFrameMeanAbsoluteError": 1.3314706087112427,
+    "temporalStandardDeviation": 9.09186840057373
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-collected-moments",
+    "loopSeamMeanAbsoluteError": 0.9656046032905579,
+    "adjacentFrameMeanAbsoluteError": 1.9393221139907837,
+    "temporalStandardDeviation": 10.056665420532227
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.288623332977295,
+    "adjacentFrameMeanAbsoluteError": 0.9848496913909912,
+    "temporalStandardDeviation": 6.736721515655518
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 1.032475471496582,
+    "adjacentFrameMeanAbsoluteError": 5.931931018829346,
+    "temporalStandardDeviation": 35.029624938964844
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-new-collection",
+    "loopSeamMeanAbsoluteError": 1.0397058725357056,
+    "adjacentFrameMeanAbsoluteError": 0.9437286853790283,
+    "temporalStandardDeviation": 6.688910484313965
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.6595792770385742,
+    "adjacentFrameMeanAbsoluteError": 0.8068130016326904,
+    "temporalStandardDeviation": 6.069433689117432
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.0090889930725098,
+    "adjacentFrameMeanAbsoluteError": 2.005354404449463,
+    "temporalStandardDeviation": 13.022518157958984
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-soft-december",
+    "loopSeamMeanAbsoluteError": 1.1977533102035522,
+    "adjacentFrameMeanAbsoluteError": 2.5374419689178467,
+    "temporalStandardDeviation": 12.806034088134766
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.2367238998413086,
+    "adjacentFrameMeanAbsoluteError": 2.954810380935669,
+    "temporalStandardDeviation": 15.897726058959961
+  },
+  {
+    "id": "reel-r7-business-moodboard-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.63813316822052,
+    "adjacentFrameMeanAbsoluteError": 1.867103099822998,
+    "temporalStandardDeviation": 4.056230068206787
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.0938929319381714,
+    "adjacentFrameMeanAbsoluteError": 1.4575995206832886,
+    "temporalStandardDeviation": 7.883990287780762
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.5322099924087524,
+    "adjacentFrameMeanAbsoluteError": 3.802870750427246,
+    "temporalStandardDeviation": 19.861604690551758
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-after-hours",
+    "loopSeamMeanAbsoluteError": 0.7331699132919312,
+    "adjacentFrameMeanAbsoluteError": 3.6448781490325928,
+    "temporalStandardDeviation": 13.774200439453125
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-love-letters",
+    "loopSeamMeanAbsoluteError": 1.0107229948043823,
+    "adjacentFrameMeanAbsoluteError": 5.702972412109375,
+    "temporalStandardDeviation": 37.21263122558594
+  },
+  {
+    "id": "reel-r7-calendar12-months-off-duty",
+    "loopSeamMeanAbsoluteError": 1.0015931129455566,
+    "adjacentFrameMeanAbsoluteError": 1.4080307483673096,
+    "temporalStandardDeviation": 10.611759185791016
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-city-geometry",
+    "loopSeamMeanAbsoluteError": 1.0050245523452759,
+    "adjacentFrameMeanAbsoluteError": 0.9778698086738586,
+    "temporalStandardDeviation": 7.568597316741943
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.705718994140625,
+    "adjacentFrameMeanAbsoluteError": 4.91487979888916,
+    "temporalStandardDeviation": 24.5267391204834
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.5167688131332397,
+    "adjacentFrameMeanAbsoluteError": 2.673259973526001,
+    "temporalStandardDeviation": 21.45547103881836
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.547426462173462,
+    "adjacentFrameMeanAbsoluteError": 0.9552839994430542,
+    "temporalStandardDeviation": 4.556275367736816
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.6724672913551331,
+    "adjacentFrameMeanAbsoluteError": 0.8629188537597656,
+    "temporalStandardDeviation": 5.7022929191589355
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.7238357663154602,
+    "adjacentFrameMeanAbsoluteError": 1.4534541368484497,
+    "temporalStandardDeviation": 10.54454231262207
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.108823537826538,
+    "adjacentFrameMeanAbsoluteError": 1.3192085027694702,
+    "temporalStandardDeviation": 6.007735252380371
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.049325942993164,
+    "adjacentFrameMeanAbsoluteError": 1.6227253675460815,
+    "temporalStandardDeviation": 9.323224067687988
+  },
+  {
+    "id": "reel-r7-business-moodboard-less-but-better",
+    "loopSeamMeanAbsoluteError": 0.693790853023529,
+    "adjacentFrameMeanAbsoluteError": 0.31016236543655396,
+    "temporalStandardDeviation": 1.8430966138839722
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.8029820322990417,
+    "adjacentFrameMeanAbsoluteError": 3.2090651988983154,
+    "temporalStandardDeviation": 17.7814998626709
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9372140765190125,
+    "adjacentFrameMeanAbsoluteError": 1.1775153875350952,
+    "temporalStandardDeviation": 7.883777618408203
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 0.8829452395439148,
+    "adjacentFrameMeanAbsoluteError": 3.213560104370117,
+    "temporalStandardDeviation": 15.35229778289795
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-soft-december",
+    "loopSeamMeanAbsoluteError": 0.8664011359214783,
+    "adjacentFrameMeanAbsoluteError": 5.568648338317871,
+    "temporalStandardDeviation": 27.781461715698242
+  },
+  {
+    "id": "reel-r7-calendar12-months-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.2720383405685425,
+    "adjacentFrameMeanAbsoluteError": 1.6124980449676514,
+    "temporalStandardDeviation": 11.324858665466309
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.6753472089767456,
+    "adjacentFrameMeanAbsoluteError": 3.7632901668548584,
+    "temporalStandardDeviation": 9.55630874633789
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.2480800151824951,
+    "adjacentFrameMeanAbsoluteError": 2.822793483734131,
+    "temporalStandardDeviation": 14.938586235046387
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.5705678462982178,
+    "adjacentFrameMeanAbsoluteError": 4.087370872497559,
+    "temporalStandardDeviation": 29.614768981933594
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.8634191155433655,
+    "adjacentFrameMeanAbsoluteError": 1.5828940868377686,
+    "temporalStandardDeviation": 5.86016845703125
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-after-hours",
+    "loopSeamMeanAbsoluteError": 0.7522059082984924,
+    "adjacentFrameMeanAbsoluteError": 1.7738360166549683,
+    "temporalStandardDeviation": 8.948143005371094
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-love-letters",
+    "loopSeamMeanAbsoluteError": 0.8016135692596436,
+    "adjacentFrameMeanAbsoluteError": 2.3575384616851807,
+    "temporalStandardDeviation": 15.289145469665527
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-off-duty",
+    "loopSeamMeanAbsoluteError": 1.0941789150238037,
+    "adjacentFrameMeanAbsoluteError": 1.2328100204467773,
+    "temporalStandardDeviation": 8.172319412231445
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.9178921580314636,
+    "adjacentFrameMeanAbsoluteError": 0.8954334855079651,
+    "temporalStandardDeviation": 7.7629594802856445
+  },
+  {
+    "id": "reel-r7-business-moodboard-paper-hearts",
+    "loopSeamMeanAbsoluteError": 0.8100898861885071,
+    "adjacentFrameMeanAbsoluteError": 1.7022427320480347,
+    "temporalStandardDeviation": 9.518721580505371
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.2896854877471924,
+    "adjacentFrameMeanAbsoluteError": 0.46382302045822144,
+    "temporalStandardDeviation": 3.7054994106292725
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.4152573347091675,
+    "adjacentFrameMeanAbsoluteError": 1.2847012281417847,
+    "temporalStandardDeviation": 5.151568412780762
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.5484477281570435,
+    "adjacentFrameMeanAbsoluteError": 3.3035383224487305,
+    "temporalStandardDeviation": 20.515989303588867
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 0.8398079872131348,
+    "adjacentFrameMeanAbsoluteError": 4.27644681930542,
+    "temporalStandardDeviation": 27.650300979614258
+  },
+  {
+    "id": "reel-r7-calendar12-months-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.1645629405975342,
+    "adjacentFrameMeanAbsoluteError": 1.7728393077850342,
+    "temporalStandardDeviation": 12.642143249511719
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.0117851495742798,
+    "adjacentFrameMeanAbsoluteError": 0.41036632657051086,
+    "temporalStandardDeviation": 3.0114004611968994
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 1.3540849685668945,
+    "adjacentFrameMeanAbsoluteError": 4.36569356918335,
+    "temporalStandardDeviation": 33.97174835205078
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9100081920623779,
+    "adjacentFrameMeanAbsoluteError": 4.551076889038086,
+    "temporalStandardDeviation": 43.19407653808594
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-slow-mornings",
+    "loopSeamMeanAbsoluteError": 1.058026909828186,
+    "adjacentFrameMeanAbsoluteError": 0.569195032119751,
+    "temporalStandardDeviation": 3.91385817527771
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 0.8405841588973999,
+    "adjacentFrameMeanAbsoluteError": 1.0928561687469482,
+    "temporalStandardDeviation": 6.312614440917969
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-soft-december",
+    "loopSeamMeanAbsoluteError": 0.889399528503418,
+    "adjacentFrameMeanAbsoluteError": 2.824039936065674,
+    "temporalStandardDeviation": 17.487445831298828
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.420608639717102,
+    "adjacentFrameMeanAbsoluteError": 1.6736165285110474,
+    "temporalStandardDeviation": 10.076992988586426
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.6736723780632019,
+    "adjacentFrameMeanAbsoluteError": 2.913536548614502,
+    "temporalStandardDeviation": 9.9313383102417
+  },
+  {
+    "id": "reel-r7-business-moodboard-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 0.7311887145042419,
+    "adjacentFrameMeanAbsoluteError": 1.1371222734451294,
+    "temporalStandardDeviation": 6.215098857879639
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.149999976158142,
+    "adjacentFrameMeanAbsoluteError": 2.065323829650879,
+    "temporalStandardDeviation": 10.526620864868164
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.8242442607879639,
+    "adjacentFrameMeanAbsoluteError": 2.7711167335510254,
+    "temporalStandardDeviation": 7.992964744567871
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-love-letters",
+    "loopSeamMeanAbsoluteError": 0.8178717494010925,
+    "adjacentFrameMeanAbsoluteError": 4.5166521072387695,
+    "temporalStandardDeviation": 24.44576644897461
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-off-duty",
+    "loopSeamMeanAbsoluteError": 0.8700571656227112,
+    "adjacentFrameMeanAbsoluteError": 4.231238842010498,
+    "temporalStandardDeviation": 34.55588912963867
+  },
+  {
+    "id": "reel-r7-calendar12-months-city-geometry",
+    "loopSeamMeanAbsoluteError": 1.026776909828186,
+    "adjacentFrameMeanAbsoluteError": 1.0947242975234985,
+    "temporalStandardDeviation": 8.49752426147461
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.1245301961898804,
+    "adjacentFrameMeanAbsoluteError": 3.8815643787384033,
+    "temporalStandardDeviation": 19.427003860473633
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.5485702753067017,
+    "adjacentFrameMeanAbsoluteError": 1.0191808938980103,
+    "temporalStandardDeviation": 7.298558235168457
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.4166462421417236,
+    "adjacentFrameMeanAbsoluteError": 3.6896538734436035,
+    "temporalStandardDeviation": 25.696834564208984
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 1.195547342300415,
+    "adjacentFrameMeanAbsoluteError": 0.35124218463897705,
+    "temporalStandardDeviation": 2.266901969909668
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.7002246975898743,
+    "adjacentFrameMeanAbsoluteError": 0.9590833187103271,
+    "temporalStandardDeviation": 6.928186893463135
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 0.9542279243469238,
+    "adjacentFrameMeanAbsoluteError": 2.5338025093078613,
+    "temporalStandardDeviation": 15.38552474975586
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.0773080587387085,
+    "adjacentFrameMeanAbsoluteError": 1.786411166191101,
+    "temporalStandardDeviation": 10.81698989868164
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.027430534362793,
+    "adjacentFrameMeanAbsoluteError": 0.46709558367729187,
+    "temporalStandardDeviation": 4.382660388946533
+  },
+  {
+    "id": "reel-r7-business-moodboard-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.7223447561264038,
+    "adjacentFrameMeanAbsoluteError": 1.834132432937622,
+    "temporalStandardDeviation": 13.832390785217285
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9238970875740051,
+    "adjacentFrameMeanAbsoluteError": 0.8648974895477295,
+    "temporalStandardDeviation": 5.898542881011963
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.9537172913551331,
+    "adjacentFrameMeanAbsoluteError": 0.5126530528068542,
+    "temporalStandardDeviation": 2.612262010574341
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-soft-december",
+    "loopSeamMeanAbsoluteError": 0.7261233925819397,
+    "adjacentFrameMeanAbsoluteError": 4.11228609085083,
+    "temporalStandardDeviation": 18.801002502441406
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-golden-weekend",
+    "loopSeamMeanAbsoluteError": 0.938766360282898,
+    "adjacentFrameMeanAbsoluteError": 4.661965847015381,
+    "temporalStandardDeviation": 27.784229278564453
+  },
+  {
+    "id": "reel-r7-calendar12-months-signal-soul",
+    "loopSeamMeanAbsoluteError": 1.1059436798095703,
+    "adjacentFrameMeanAbsoluteError": 1.047610878944397,
+    "temporalStandardDeviation": 4.993410110473633
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.0533701181411743,
+    "adjacentFrameMeanAbsoluteError": 2.0340027809143066,
+    "temporalStandardDeviation": 11.120391845703125
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.8623161315917969,
+    "adjacentFrameMeanAbsoluteError": 4.593926429748535,
+    "temporalStandardDeviation": 26.311912536621094
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.8476715683937073,
+    "adjacentFrameMeanAbsoluteError": 4.91777229309082,
+    "temporalStandardDeviation": 30.970245361328125
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-after-hours",
+    "loopSeamMeanAbsoluteError": 1.2100286483764648,
+    "adjacentFrameMeanAbsoluteError": 1.343833088874817,
+    "temporalStandardDeviation": 4.878990173339844
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-love-letters",
+    "loopSeamMeanAbsoluteError": 0.6707924604415894,
+    "adjacentFrameMeanAbsoluteError": 1.2046010494232178,
+    "temporalStandardDeviation": 8.813423156738281
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-off-duty",
+    "loopSeamMeanAbsoluteError": 0.8348243236541748,
+    "adjacentFrameMeanAbsoluteError": 1.869537353515625,
+    "temporalStandardDeviation": 12.747076988220215
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.9116625785827637,
+    "adjacentFrameMeanAbsoluteError": 0.6809148788452148,
+    "temporalStandardDeviation": 4.324051380157471
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-paper-hearts",
+    "loopSeamMeanAbsoluteError": 0.9395629167556763,
+    "adjacentFrameMeanAbsoluteError": 3.0775697231292725,
+    "temporalStandardDeviation": 16.49583625793457
+  },
+  {
+    "id": "reel-r7-business-moodboard-the-long-way",
+    "loopSeamMeanAbsoluteError": 0.7035947442054749,
+    "adjacentFrameMeanAbsoluteError": 0.17050595581531525,
+    "temporalStandardDeviation": 1.4702954292297363
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.3728758096694946,
+    "adjacentFrameMeanAbsoluteError": 1.2515798807144165,
+    "temporalStandardDeviation": 4.7527756690979
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 1.0695465803146362,
+    "adjacentFrameMeanAbsoluteError": 0.54145348072052,
+    "temporalStandardDeviation": 3.0713632106781006
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 0.7128676176071167,
+    "adjacentFrameMeanAbsoluteError": 3.6356468200683594,
+    "temporalStandardDeviation": 18.623004913330078
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-collected-moments",
+    "loopSeamMeanAbsoluteError": 0.6883170008659363,
+    "adjacentFrameMeanAbsoluteError": 3.4853124618530273,
+    "temporalStandardDeviation": 26.173721313476562
+  },
+  {
+    "id": "reel-r7-calendar12-months-less-but-better",
+    "loopSeamMeanAbsoluteError": 0.9995506405830383,
+    "adjacentFrameMeanAbsoluteError": 1.072994351387024,
+    "temporalStandardDeviation": 8.393513679504395
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 1.1274101734161377,
+    "adjacentFrameMeanAbsoluteError": 3.1933186054229736,
+    "temporalStandardDeviation": 25.284887313842773
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-new-collection",
+    "loopSeamMeanAbsoluteError": 1.1811479330062866,
+    "adjacentFrameMeanAbsoluteError": 1.7632488012313843,
+    "temporalStandardDeviation": 12.330760955810547
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.9851511716842651,
+    "adjacentFrameMeanAbsoluteError": 3.3075597286224365,
+    "temporalStandardDeviation": 28.156282424926758
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.498161792755127,
+    "adjacentFrameMeanAbsoluteError": 1.012592077255249,
+    "temporalStandardDeviation": 4.740392684936523
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-soft-december",
+    "loopSeamMeanAbsoluteError": 0.8017769455909729,
+    "adjacentFrameMeanAbsoluteError": 1.8259657621383667,
+    "temporalStandardDeviation": 9.967873573303223
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.0899714231491089,
+    "adjacentFrameMeanAbsoluteError": 2.5053257942199707,
+    "temporalStandardDeviation": 15.94170093536377
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.8404411673545837,
+    "adjacentFrameMeanAbsoluteError": 2.302119016647339,
+    "temporalStandardDeviation": 5.964994430541992
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.121895432472229,
+    "adjacentFrameMeanAbsoluteError": 1.6901828050613403,
+    "temporalStandardDeviation": 10.553130149841309
+  },
+  {
+    "id": "reel-r7-business-moodboard-sunday-table",
+    "loopSeamMeanAbsoluteError": 0.8526347875595093,
+    "adjacentFrameMeanAbsoluteError": 1.651355266571045,
+    "temporalStandardDeviation": 9.865440368652344
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 1.0387051105499268,
+    "adjacentFrameMeanAbsoluteError": 1.8744243383407593,
+    "temporalStandardDeviation": 7.775384426116943
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-after-hours",
+    "loopSeamMeanAbsoluteError": 1.1196486949920654,
+    "adjacentFrameMeanAbsoluteError": 0.6636046767234802,
+    "temporalStandardDeviation": 3.871299982070923
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-off-duty",
+    "loopSeamMeanAbsoluteError": 0.7234272956848145,
+    "adjacentFrameMeanAbsoluteError": 3.5913660526275635,
+    "temporalStandardDeviation": 22.817317962646484
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.8034926652908325,
+    "adjacentFrameMeanAbsoluteError": 3.3629064559936523,
+    "temporalStandardDeviation": 27.632694244384766
+  },
+  {
+    "id": "reel-r7-calendar12-months-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.266074299812317,
+    "adjacentFrameMeanAbsoluteError": 1.6053338050842285,
+    "temporalStandardDeviation": 11.522150993347168
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.4027574062347412,
+    "adjacentFrameMeanAbsoluteError": 0.5183130502700806,
+    "temporalStandardDeviation": 4.125292778015137
+  },
+  {
+    "id": "reel-r7-cutout-kinetic-pop-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.7361111640930176,
+    "adjacentFrameMeanAbsoluteError": 1.7302707433700562,
+    "temporalStandardDeviation": 9.5115385055542
+  },
+  {
+    "id": "reel-r7-imessage-notes-stack-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 1.1370915174484253,
+    "adjacentFrameMeanAbsoluteError": 4.251060962677002,
+    "temporalStandardDeviation": 34.24650192260742
+  },
+  {
+    "id": "reel-r7-digital-core-o-s-studio-studies",
+    "loopSeamMeanAbsoluteError": 1.0171773433685303,
+    "adjacentFrameMeanAbsoluteError": 0.9293038845062256,
+    "temporalStandardDeviation": 6.726551055908203
+  },
+  {
+    "id": "reel-r7-scrapbook-paperclip-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 0.7711396813392639,
+    "adjacentFrameMeanAbsoluteError": 1.7209912538528442,
+    "temporalStandardDeviation": 8.688268661499023
+  },
+  {
+    "id": "reel-r7-minimal-vertical-slits-collected-moments",
+    "loopSeamMeanAbsoluteError": 0.8968750238418579,
+    "adjacentFrameMeanAbsoluteError": 2.492746353149414,
+    "temporalStandardDeviation": 15.635011672973633
+  },
+  {
+    "id": "reel-r7-asymmetric-grid-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.0654003620147705,
+    "adjacentFrameMeanAbsoluteError": 0.593579113483429,
+    "temporalStandardDeviation": 3.332267999649048
+  },
+  {
+    "id": "reel-r7-giant-editorial-type-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 1.1106208562850952,
+    "adjacentFrameMeanAbsoluteError": 2.586696147918701,
+    "temporalStandardDeviation": 21.92355728149414
+  },
+  {
+    "id": "reel-r7-business-moodboard-new-collection",
+    "loopSeamMeanAbsoluteError": 0.7126837968826294,
+    "adjacentFrameMeanAbsoluteError": 0.4948699176311493,
+    "temporalStandardDeviation": 4.179656028747559
+  },
+  {
+    "id": "reel-r7-window-pane-triptych-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.7591503262519836,
+    "adjacentFrameMeanAbsoluteError": 0.17544589936733246,
+    "temporalStandardDeviation": 1.0690486431121826
+  },
+  {
+    "id": "reel-r7-curved-spiral-text-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.3827205896377563,
+    "adjacentFrameMeanAbsoluteError": 1.2415372133255005,
+    "temporalStandardDeviation": 4.579237937927246
+  },
+  {
+    "id": "reel-r7-white-gallery-pop-golden-weekend",
+    "loopSeamMeanAbsoluteError": 0.8189542293548584,
+    "adjacentFrameMeanAbsoluteError": 3.796689510345459,
+    "temporalStandardDeviation": 18.40909194946289
+  },
+  {
+    "id": "reel-r7-black-cinema-tile-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.5480391979217529,
+    "adjacentFrameMeanAbsoluteError": 2.6743526458740234,
+    "temporalStandardDeviation": 16.848743438720703
+  },
+  {
+    "id": "reel-r7-calendar12-months-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.0060253143310547,
+    "adjacentFrameMeanAbsoluteError": 1.193434476852417,
+    "temporalStandardDeviation": 8.416719436645508
+  },
+  {
+    "id": "reel-r7-holiday-script-glow-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.5106209516525269,
+    "adjacentFrameMeanAbsoluteError": 3.590541362762451,
+    "temporalStandardDeviation": 20.236648559570312
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 1.2002246379852295,
+    "adjacentFrameMeanAbsoluteError": 3.4882798194885254,
+    "temporalStandardDeviation": 13.798124313354492
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-after-hours",
+    "loopSeamMeanAbsoluteError": 1.0631943941116333,
+    "adjacentFrameMeanAbsoluteError": 4.402823448181152,
+    "temporalStandardDeviation": 18.863069534301758
+  },
+  {
+    "id": "story-r7-digital-core-o-s-love-letters",
+    "loopSeamMeanAbsoluteError": 1.3979166746139526,
+    "adjacentFrameMeanAbsoluteError": 2.11079478263855,
+    "temporalStandardDeviation": 8.693222999572754
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-off-duty",
+    "loopSeamMeanAbsoluteError": 0.7786968946456909,
+    "adjacentFrameMeanAbsoluteError": 1.460997462272644,
+    "temporalStandardDeviation": 9.568805694580078
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.7096609473228455,
+    "adjacentFrameMeanAbsoluteError": 1.385254144668579,
+    "temporalStandardDeviation": 10.57484245300293
+  },
+  {
+    "id": "story-r7-asymmetric-grid-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.1115400791168213,
+    "adjacentFrameMeanAbsoluteError": 2.582902669906616,
+    "temporalStandardDeviation": 15.661065101623535
+  },
+  {
+    "id": "story-r7-giant-editorial-type-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.3083945512771606,
+    "adjacentFrameMeanAbsoluteError": 0.6577973961830139,
+    "temporalStandardDeviation": 6.495601654052734
+  },
+  {
+    "id": "story-r7-business-moodboard-your-own-pace",
+    "loopSeamMeanAbsoluteError": 0.9195261597633362,
+    "adjacentFrameMeanAbsoluteError": 0.4917972683906555,
+    "temporalStandardDeviation": 2.2810823917388916
+  },
+  {
+    "id": "story-r7-window-pane-triptych-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 1.206229567527771,
+    "adjacentFrameMeanAbsoluteError": 1.0387781858444214,
+    "temporalStandardDeviation": 5.914279460906982
+  },
+  {
+    "id": "story-r7-curved-spiral-text-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.9167892336845398,
+    "adjacentFrameMeanAbsoluteError": 1.1606732606887817,
+    "temporalStandardDeviation": 7.8609514236450195
+  },
+  {
+    "id": "story-r7-white-gallery-pop-collected-moments",
+    "loopSeamMeanAbsoluteError": 0.6916871070861816,
+    "adjacentFrameMeanAbsoluteError": 3.191584587097168,
+    "temporalStandardDeviation": 17.277978897094727
+  },
+  {
+    "id": "story-r7-black-cinema-tile-less-but-better",
+    "loopSeamMeanAbsoluteError": 0.757536768913269,
+    "adjacentFrameMeanAbsoluteError": 2.98055362701416,
+    "temporalStandardDeviation": 23.60965919494629
+  },
+  {
+    "id": "story-r7-calendar12-months-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.9930146932601929,
+    "adjacentFrameMeanAbsoluteError": 1.9024596214294434,
+    "temporalStandardDeviation": 13.304964065551758
+  },
+  {
+    "id": "story-r7-holiday-script-glow-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9577614665031433,
+    "adjacentFrameMeanAbsoluteError": 1.0661028623580933,
+    "temporalStandardDeviation": 7.969785213470459
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-slow-mornings",
+    "loopSeamMeanAbsoluteError": 1.1977124214172363,
+    "adjacentFrameMeanAbsoluteError": 0.987791121006012,
+    "temporalStandardDeviation": 7.124487400054932
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.3428512811660767,
+    "adjacentFrameMeanAbsoluteError": 4.10342264175415,
+    "temporalStandardDeviation": 28.117897033691406
+  },
+  {
+    "id": "story-r7-digital-core-o-s-soft-december",
+    "loopSeamMeanAbsoluteError": 1.5220792293548584,
+    "adjacentFrameMeanAbsoluteError": 3.1280882358551025,
+    "temporalStandardDeviation": 14.535004615783691
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-golden-weekend",
+    "loopSeamMeanAbsoluteError": 0.9409518241882324,
+    "adjacentFrameMeanAbsoluteError": 2.020179510116577,
+    "temporalStandardDeviation": 11.407780647277832
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.7584967613220215,
+    "adjacentFrameMeanAbsoluteError": 2.1912007331848145,
+    "temporalStandardDeviation": 14.325814247131348
+  },
+  {
+    "id": "story-r7-asymmetric-grid-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.0676674842834473,
+    "adjacentFrameMeanAbsoluteError": 1.3494548797607422,
+    "temporalStandardDeviation": 7.370750904083252
+  },
+  {
+    "id": "story-r7-giant-editorial-type-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.4885417222976685,
+    "adjacentFrameMeanAbsoluteError": 2.780662775039673,
+    "temporalStandardDeviation": 17.017602920532227
+  },
+  {
+    "id": "story-r7-business-moodboard-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.5961397290229797,
+    "adjacentFrameMeanAbsoluteError": 1.1330465078353882,
+    "temporalStandardDeviation": 4.487627029418945
+  },
+  {
+    "id": "story-r7-window-pane-triptych-after-hours",
+    "loopSeamMeanAbsoluteError": 1.046160101890564,
+    "adjacentFrameMeanAbsoluteError": 2.271211862564087,
+    "temporalStandardDeviation": 8.058121681213379
+  },
+  {
+    "id": "story-r7-curved-spiral-text-love-letters",
+    "loopSeamMeanAbsoluteError": 1.3162785768508911,
+    "adjacentFrameMeanAbsoluteError": 1.6291553974151611,
+    "temporalStandardDeviation": 6.746903896331787
+  },
+  {
+    "id": "story-r7-white-gallery-pop-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.6685457229614258,
+    "adjacentFrameMeanAbsoluteError": 3.1262893676757812,
+    "temporalStandardDeviation": 18.896081924438477
+  },
+  {
+    "id": "story-r7-black-cinema-tile-paper-hearts",
+    "loopSeamMeanAbsoluteError": 0.8858047127723694,
+    "adjacentFrameMeanAbsoluteError": 5.293421268463135,
+    "temporalStandardDeviation": 32.9326171875
+  },
+  {
+    "id": "story-r7-calendar12-months-the-long-way",
+    "loopSeamMeanAbsoluteError": 1.005596399307251,
+    "adjacentFrameMeanAbsoluteError": 0.9248377680778503,
+    "temporalStandardDeviation": 7.973219394683838
+  },
+  {
+    "id": "story-r7-holiday-script-glow-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.404983639717102,
+    "adjacentFrameMeanAbsoluteError": 1.0412495136260986,
+    "temporalStandardDeviation": 5.822565078735352
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 1.2779616117477417,
+    "adjacentFrameMeanAbsoluteError": 1.0254467725753784,
+    "temporalStandardDeviation": 7.079894065856934
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.9522467255592346,
+    "adjacentFrameMeanAbsoluteError": 4.725990295410156,
+    "temporalStandardDeviation": 38.24705505371094
+  },
+  {
+    "id": "story-r7-digital-core-o-s-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.2089461088180542,
+    "adjacentFrameMeanAbsoluteError": 1.1397018432617188,
+    "temporalStandardDeviation": 3.261279582977295
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-collected-moments",
+    "loopSeamMeanAbsoluteError": 0.8120710849761963,
+    "adjacentFrameMeanAbsoluteError": 1.3245192766189575,
+    "temporalStandardDeviation": 7.8441972732543945
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-less-but-better",
+    "loopSeamMeanAbsoluteError": 0.8252042531967163,
+    "adjacentFrameMeanAbsoluteError": 1.6814686059951782,
+    "temporalStandardDeviation": 11.416701316833496
+  },
+  {
+    "id": "story-r7-asymmetric-grid-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 1.0055351257324219,
+    "adjacentFrameMeanAbsoluteError": 2.4972875118255615,
+    "temporalStandardDeviation": 16.877044677734375
+  },
+  {
+    "id": "story-r7-giant-editorial-type-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9678512811660767,
+    "adjacentFrameMeanAbsoluteError": 0.9737635850906372,
+    "temporalStandardDeviation": 8.06497859954834
+  },
+  {
+    "id": "story-r7-business-moodboard-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.5209558606147766,
+    "adjacentFrameMeanAbsoluteError": 0.12328603863716125,
+    "temporalStandardDeviation": 0.8653985857963562
+  },
+  {
+    "id": "story-r7-window-pane-triptych-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.6085784435272217,
+    "adjacentFrameMeanAbsoluteError": 1.8199588060379028,
+    "temporalStandardDeviation": 8.782440185546875
+  },
+  {
+    "id": "story-r7-curved-spiral-text-soft-december",
+    "loopSeamMeanAbsoluteError": 1.1886845827102661,
+    "adjacentFrameMeanAbsoluteError": 2.758122205734253,
+    "temporalStandardDeviation": 11.676697731018066
+  },
+  {
+    "id": "story-r7-white-gallery-pop-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.48067811131477356,
+    "adjacentFrameMeanAbsoluteError": 2.8440728187561035,
+    "temporalStandardDeviation": 13.360365867614746
+  },
+  {
+    "id": "story-r7-black-cinema-tile-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 0.7306168079376221,
+    "adjacentFrameMeanAbsoluteError": 3.8322854042053223,
+    "temporalStandardDeviation": 25.32395362854004
+  },
+  {
+    "id": "story-r7-calendar12-months-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.0310049057006836,
+    "adjacentFrameMeanAbsoluteError": 1.4142875671386719,
+    "temporalStandardDeviation": 10.612886428833008
+  },
+  {
+    "id": "story-r7-holiday-script-glow-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.8496323823928833,
+    "adjacentFrameMeanAbsoluteError": 2.5421667098999023,
+    "temporalStandardDeviation": 9.32553768157959
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-after-hours",
+    "loopSeamMeanAbsoluteError": 1.3539011478424072,
+    "adjacentFrameMeanAbsoluteError": 1.6057043075561523,
+    "temporalStandardDeviation": 9.657856941223145
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-love-letters",
+    "loopSeamMeanAbsoluteError": 1.4391340017318726,
+    "adjacentFrameMeanAbsoluteError": 6.072643756866455,
+    "temporalStandardDeviation": 41.39686965942383
+  },
+  {
+    "id": "story-r7-digital-core-o-s-off-duty",
+    "loopSeamMeanAbsoluteError": 1.3553104400634766,
+    "adjacentFrameMeanAbsoluteError": 1.2924220561981201,
+    "temporalStandardDeviation": 7.742897033691406
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.7284313440322876,
+    "adjacentFrameMeanAbsoluteError": 0.9888405799865723,
+    "temporalStandardDeviation": 7.1390581130981445
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-paper-hearts",
+    "loopSeamMeanAbsoluteError": 0.9388071894645691,
+    "adjacentFrameMeanAbsoluteError": 2.2798523902893066,
+    "temporalStandardDeviation": 14.630598068237305
+  },
+  {
+    "id": "story-r7-asymmetric-grid-the-long-way",
+    "loopSeamMeanAbsoluteError": 0.9695261716842651,
+    "adjacentFrameMeanAbsoluteError": 0.36868441104888916,
+    "temporalStandardDeviation": 3.023587226867676
+  },
+  {
+    "id": "story-r7-giant-editorial-type-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.3934640884399414,
+    "adjacentFrameMeanAbsoluteError": 1.1018974781036377,
+    "temporalStandardDeviation": 8.635168075561523
+  },
+  {
+    "id": "story-r7-business-moodboard-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.6771242022514343,
+    "adjacentFrameMeanAbsoluteError": 0.2954760491847992,
+    "temporalStandardDeviation": 1.900970458984375
+  },
+  {
+    "id": "story-r7-window-pane-triptych-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.9100285768508911,
+    "adjacentFrameMeanAbsoluteError": 0.6131176352500916,
+    "temporalStandardDeviation": 5.484071254730225
+  },
+  {
+    "id": "story-r7-curved-spiral-text-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.106270432472229,
+    "adjacentFrameMeanAbsoluteError": 2.1507279872894287,
+    "temporalStandardDeviation": 4.420527935028076
+  },
+  {
+    "id": "story-r7-white-gallery-pop-less-but-better",
+    "loopSeamMeanAbsoluteError": 0.6754697561264038,
+    "adjacentFrameMeanAbsoluteError": 2.8368570804595947,
+    "temporalStandardDeviation": 15.738245964050293
+  },
+  {
+    "id": "story-r7-black-cinema-tile-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.7404412031173706,
+    "adjacentFrameMeanAbsoluteError": 5.767475605010986,
+    "temporalStandardDeviation": 31.72096824645996
+  },
+  {
+    "id": "story-r7-calendar12-months-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9377859234809875,
+    "adjacentFrameMeanAbsoluteError": 1.0469472408294678,
+    "temporalStandardDeviation": 8.695723533630371
+  },
+  {
+    "id": "story-r7-holiday-script-glow-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.9410130977630615,
+    "adjacentFrameMeanAbsoluteError": 0.36214154958724976,
+    "temporalStandardDeviation": 2.566396474838257
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.4704043865203857,
+    "adjacentFrameMeanAbsoluteError": 1.6830816268920898,
+    "temporalStandardDeviation": 8.10850715637207
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-soft-december",
+    "loopSeamMeanAbsoluteError": 1.231842279434204,
+    "adjacentFrameMeanAbsoluteError": 5.681699275970459,
+    "temporalStandardDeviation": 30.546857833862305
+  },
+  {
+    "id": "story-r7-digital-core-o-s-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.3801674842834473,
+    "adjacentFrameMeanAbsoluteError": 2.5522396564483643,
+    "temporalStandardDeviation": 13.152665138244629
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.6289828419685364,
+    "adjacentFrameMeanAbsoluteError": 1.8488242626190186,
+    "temporalStandardDeviation": 8.448582649230957
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 0.7834559082984924,
+    "adjacentFrameMeanAbsoluteError": 2.0207908153533936,
+    "temporalStandardDeviation": 14.019424438476562
+  },
+  {
+    "id": "story-r7-asymmetric-grid-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.1403186321258545,
+    "adjacentFrameMeanAbsoluteError": 2.1334455013275146,
+    "temporalStandardDeviation": 13.349815368652344
+  },
+  {
+    "id": "story-r7-giant-editorial-type-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.825551450252533,
+    "adjacentFrameMeanAbsoluteError": 2.0618972778320312,
+    "temporalStandardDeviation": 10.12324047088623
+  },
+  {
+    "id": "story-r7-business-moodboard-after-hours",
+    "loopSeamMeanAbsoluteError": 0.7158496975898743,
+    "adjacentFrameMeanAbsoluteError": 0.7926142811775208,
+    "temporalStandardDeviation": 3.023332118988037
+  },
+  {
+    "id": "story-r7-window-pane-triptych-love-letters",
+    "loopSeamMeanAbsoluteError": 1.0848448276519775,
+    "adjacentFrameMeanAbsoluteError": 2.1612508296966553,
+    "temporalStandardDeviation": 9.424079895019531
+  },
+  {
+    "id": "story-r7-curved-spiral-text-off-duty",
+    "loopSeamMeanAbsoluteError": 1.2416870594024658,
+    "adjacentFrameMeanAbsoluteError": 1.7869876623153687,
+    "temporalStandardDeviation": 8.67492961883545
+  },
+  {
+    "id": "story-r7-white-gallery-pop-paper-hearts",
+    "loopSeamMeanAbsoluteError": 0.6543505191802979,
+    "adjacentFrameMeanAbsoluteError": 4.126889705657959,
+    "temporalStandardDeviation": 21.041471481323242
+  },
+  {
+    "id": "story-r7-black-cinema-tile-the-long-way",
+    "loopSeamMeanAbsoluteError": 0.9321691393852234,
+    "adjacentFrameMeanAbsoluteError": 2.2371344566345215,
+    "temporalStandardDeviation": 19.25697135925293
+  },
+  {
+    "id": "story-r7-calendar12-months-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.1169730424880981,
+    "adjacentFrameMeanAbsoluteError": 1.2596805095672607,
+    "temporalStandardDeviation": 8.773734092712402
+  },
+  {
+    "id": "story-r7-holiday-script-glow-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 1.0074142217636108,
+    "adjacentFrameMeanAbsoluteError": 0.4074303209781647,
+    "temporalStandardDeviation": 3.036144971847534
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-studio-studies",
+    "loopSeamMeanAbsoluteError": 1.2683823108673096,
+    "adjacentFrameMeanAbsoluteError": 1.810045599937439,
+    "temporalStandardDeviation": 12.699447631835938
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.1356004476547241,
+    "adjacentFrameMeanAbsoluteError": 4.402868270874023,
+    "temporalStandardDeviation": 28.185495376586914
+  },
+  {
+    "id": "story-r7-digital-core-o-s-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.2703839540481567,
+    "adjacentFrameMeanAbsoluteError": 1.848130702972412,
+    "temporalStandardDeviation": 10.214559555053711
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-less-but-better",
+    "loopSeamMeanAbsoluteError": 0.7306985259056091,
+    "adjacentFrameMeanAbsoluteError": 0.8755111694335938,
+    "temporalStandardDeviation": 5.717641830444336
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.7761233448982239,
+    "adjacentFrameMeanAbsoluteError": 2.3430161476135254,
+    "temporalStandardDeviation": 16.665300369262695
+  },
+  {
+    "id": "story-r7-asymmetric-grid-new-collection",
+    "loopSeamMeanAbsoluteError": 0.9890931248664856,
+    "adjacentFrameMeanAbsoluteError": 0.6709346175193787,
+    "temporalStandardDeviation": 5.301531791687012
+  },
+  {
+    "id": "story-r7-giant-editorial-type-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.9023079872131348,
+    "adjacentFrameMeanAbsoluteError": 0.43937188386917114,
+    "temporalStandardDeviation": 4.150427341461182
+  },
+  {
+    "id": "story-r7-business-moodboard-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.006883144378662,
+    "adjacentFrameMeanAbsoluteError": 0.649322509765625,
+    "temporalStandardDeviation": 3.4626283645629883
+  },
+  {
+    "id": "story-r7-window-pane-triptych-soft-december",
+    "loopSeamMeanAbsoluteError": 1.232393741607666,
+    "adjacentFrameMeanAbsoluteError": 3.259202003479004,
+    "temporalStandardDeviation": 11.866975784301758
+  },
+  {
+    "id": "story-r7-curved-spiral-text-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.4355800151824951,
+    "adjacentFrameMeanAbsoluteError": 3.999765157699585,
+    "temporalStandardDeviation": 17.608078002929688
+  },
+  {
+    "id": "story-r7-white-gallery-pop-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 0.6783905029296875,
+    "adjacentFrameMeanAbsoluteError": 3.234569787979126,
+    "temporalStandardDeviation": 17.276012420654297
+  },
+  {
+    "id": "story-r7-black-cinema-tile-sunday-table",
+    "loopSeamMeanAbsoluteError": 1.016339898109436,
+    "adjacentFrameMeanAbsoluteError": 3.7712481021881104,
+    "temporalStandardDeviation": 26.851133346557617
+  },
+  {
+    "id": "story-r7-calendar12-months-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 1.0388480424880981,
+    "adjacentFrameMeanAbsoluteError": 1.0599868297576904,
+    "temporalStandardDeviation": 6.848525524139404
+  },
+  {
+    "id": "story-r7-holiday-script-glow-after-hours",
+    "loopSeamMeanAbsoluteError": 1.1529003381729126,
+    "adjacentFrameMeanAbsoluteError": 0.5720335245132446,
+    "temporalStandardDeviation": 5.043564796447754
+  },
+  {
+    "id": "story-r7-cutout-kinetic-pop-love-letters",
+    "loopSeamMeanAbsoluteError": 1.584436297416687,
+    "adjacentFrameMeanAbsoluteError": 1.9933277368545532,
+    "temporalStandardDeviation": 11.285721778869629
+  },
+  {
+    "id": "story-r7-imessage-notes-stack-off-duty",
+    "loopSeamMeanAbsoluteError": 1.2498570680618286,
+    "adjacentFrameMeanAbsoluteError": 5.019798278808594,
+    "temporalStandardDeviation": 39.91872024536133
+  },
+  {
+    "id": "story-r7-digital-core-o-s-city-geometry",
+    "loopSeamMeanAbsoluteError": 1.1376429796218872,
+    "adjacentFrameMeanAbsoluteError": 0.8672773838043213,
+    "temporalStandardDeviation": 5.769732475280762
+  },
+  {
+    "id": "story-r7-scrapbook-paperclip-paper-hearts",
+    "loopSeamMeanAbsoluteError": 0.796854555606842,
+    "adjacentFrameMeanAbsoluteError": 1.95560622215271,
+    "temporalStandardDeviation": 11.900127410888672
+  },
+  {
+    "id": "story-r7-minimal-vertical-slits-the-long-way",
+    "loopSeamMeanAbsoluteError": 0.8166666626930237,
+    "adjacentFrameMeanAbsoluteError": 1.6430596113204956,
+    "temporalStandardDeviation": 11.017969131469727
+  },
+  {
+    "id": "story-r7-asymmetric-grid-your-own-pace",
+    "loopSeamMeanAbsoluteError": 1.2115604877471924,
+    "adjacentFrameMeanAbsoluteError": 0.9040026664733887,
+    "temporalStandardDeviation": 4.735065460205078
+  },
+  {
+    "id": "carousel-r7-giant-editorial-type-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.9848447442054749,
+    "adjacentFrameMeanAbsoluteError": 0.4674732983112335,
+    "temporalStandardDeviation": 4.291409015655518
+  },
+  {
+    "id": "carousel-r7-business-moodboard-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.672589898109436,
+    "adjacentFrameMeanAbsoluteError": 0.4383854568004608,
+    "temporalStandardDeviation": 3.9223785400390625
+  },
+  {
+    "id": "carousel-r7-window-pane-triptych-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.2270424365997314,
+    "adjacentFrameMeanAbsoluteError": 2.2535338401794434,
+    "temporalStandardDeviation": 6.655986309051514
+  },
+  {
+    "id": "carousel-r7-curved-spiral-text-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.0076184272766113,
+    "adjacentFrameMeanAbsoluteError": 2.0656325817108154,
+    "temporalStandardDeviation": 10.120415687561035
+  },
+  {
+    "id": "carousel-r7-white-gallery-pop-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.6287990212440491,
+    "adjacentFrameMeanAbsoluteError": 4.066806316375732,
+    "temporalStandardDeviation": 20.66217613220215
+  },
+  {
+    "id": "carousel-r7-black-cinema-tile-new-collection",
+    "loopSeamMeanAbsoluteError": 0.6830269694328308,
+    "adjacentFrameMeanAbsoluteError": 3.772043466567993,
+    "temporalStandardDeviation": 34.96440124511719
+  },
+  {
+    "id": "carousel-r7-calendar12-months-slow-mornings",
+    "loopSeamMeanAbsoluteError": 1.0524917840957642,
+    "adjacentFrameMeanAbsoluteError": 1.3282605409622192,
+    "temporalStandardDeviation": 10.457383155822754
+  },
+  {
+    "id": "carousel-r7-holiday-script-glow-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.3894404172897339,
+    "adjacentFrameMeanAbsoluteError": 1.0834883451461792,
+    "temporalStandardDeviation": 4.522718906402588
+  },
+  {
+    "id": "carousel-r7-cutout-kinetic-pop-soft-december",
+    "loopSeamMeanAbsoluteError": 1.551143765449524,
+    "adjacentFrameMeanAbsoluteError": 3.636375665664673,
+    "temporalStandardDeviation": 16.757251739501953
+  },
+  {
+    "id": "carousel-r7-imessage-notes-stack-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.330780267715454,
+    "adjacentFrameMeanAbsoluteError": 5.274580955505371,
+    "temporalStandardDeviation": 33.384429931640625
+  },
+  {
+    "id": "carousel-r7-digital-core-o-s-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.877573549747467,
+    "adjacentFrameMeanAbsoluteError": 2.7481043338775635,
+    "temporalStandardDeviation": 5.361998081207275
+  },
+  {
+    "id": "carousel-r7-scrapbook-paperclip-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 0.775653600692749,
+    "adjacentFrameMeanAbsoluteError": 1.5181211233139038,
+    "temporalStandardDeviation": 8.72700309753418
+  },
+  {
+    "id": "carousel-r7-minimal-vertical-slits-sunday-table",
+    "loopSeamMeanAbsoluteError": 0.874285101890564,
+    "adjacentFrameMeanAbsoluteError": 2.226111888885498,
+    "temporalStandardDeviation": 16.129587173461914
+  },
+  {
+    "id": "carousel-r7-asymmetric-grid-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.8683210611343384,
+    "adjacentFrameMeanAbsoluteError": 1.2558280229568481,
+    "temporalStandardDeviation": 6.537978172302246
+  },
+  {
+    "id": "carousel-r7-giant-editorial-type-after-hours",
+    "loopSeamMeanAbsoluteError": 1.0460784435272217,
+    "adjacentFrameMeanAbsoluteError": 0.5524774193763733,
+    "temporalStandardDeviation": 5.683919906616211
+  },
+  {
+    "id": "carousel-r7-business-moodboard-love-letters",
+    "loopSeamMeanAbsoluteError": 0.7702614665031433,
+    "adjacentFrameMeanAbsoluteError": 0.9594109654426575,
+    "temporalStandardDeviation": 5.029374599456787
+  },
+  {
+    "id": "carousel-r7-window-pane-triptych-off-duty",
+    "loopSeamMeanAbsoluteError": 0.9783700704574585,
+    "adjacentFrameMeanAbsoluteError": 1.6180098056793213,
+    "temporalStandardDeviation": 7.88525915145874
+  },
+  {
+    "id": "carousel-r7-curved-spiral-text-city-geometry",
+    "loopSeamMeanAbsoluteError": 0.986846387386322,
+    "adjacentFrameMeanAbsoluteError": 1.0930348634719849,
+    "temporalStandardDeviation": 7.254432678222656
+  },
+  {
+    "id": "carousel-r7-white-gallery-pop-the-long-way",
+    "loopSeamMeanAbsoluteError": 0.7397263050079346,
+    "adjacentFrameMeanAbsoluteError": 2.5228495597839355,
+    "temporalStandardDeviation": 13.519804000854492
+  },
+  {
+    "id": "carousel-r7-black-cinema-tile-your-own-pace",
+    "loopSeamMeanAbsoluteError": 0.9439542293548584,
+    "adjacentFrameMeanAbsoluteError": 3.1916632652282715,
+    "temporalStandardDeviation": 21.4989013671875
+  },
+  {
+    "id": "carousel-r7-calendar12-months-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.9277982115745544,
+    "adjacentFrameMeanAbsoluteError": 1.0638856887817383,
+    "temporalStandardDeviation": 8.359598159790039
+  },
+  {
+    "id": "carousel-r7-holiday-script-glow-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.9596813917160034,
+    "adjacentFrameMeanAbsoluteError": 1.0666275024414062,
+    "temporalStandardDeviation": 7.961061477661133
+  },
+  {
+    "id": "carousel-r7-cutout-kinetic-pop-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.3896855115890503,
+    "adjacentFrameMeanAbsoluteError": 3.014068126678467,
+    "temporalStandardDeviation": 10.005107879638672
+  },
+  {
+    "id": "carousel-r7-imessage-notes-stack-collected-moments",
+    "loopSeamMeanAbsoluteError": 0.99626225233078,
+    "adjacentFrameMeanAbsoluteError": 4.093246936798096,
+    "temporalStandardDeviation": 30.904184341430664
+  },
+  {
+    "id": "carousel-r7-digital-core-o-s-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.2447712421417236,
+    "adjacentFrameMeanAbsoluteError": 0.34927794337272644,
+    "temporalStandardDeviation": 2.0988094806671143
+  },
+  {
+    "id": "carousel-r7-scrapbook-paperclip-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 0.7655228972434998,
+    "adjacentFrameMeanAbsoluteError": 2.2408254146575928,
+    "temporalStandardDeviation": 14.523566246032715
+  },
+  {
+    "id": "carousel-r7-minimal-vertical-slits-new-collection",
+    "loopSeamMeanAbsoluteError": 0.7551879286766052,
+    "adjacentFrameMeanAbsoluteError": 1.595046877861023,
+    "temporalStandardDeviation": 11.88435173034668
+  },
+  {
+    "id": "carousel-r7-asymmetric-grid-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.8836601376533508,
+    "adjacentFrameMeanAbsoluteError": 0.80890291929245,
+    "temporalStandardDeviation": 5.457266330718994
+  },
+  {
+    "id": "carousel-r7-giant-editorial-type-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.272508144378662,
+    "adjacentFrameMeanAbsoluteError": 0.9798674583435059,
+    "temporalStandardDeviation": 5.643988609313965
+  },
+  {
+    "id": "carousel-r7-business-moodboard-soft-december",
+    "loopSeamMeanAbsoluteError": 0.8469566702842712,
+    "adjacentFrameMeanAbsoluteError": 1.7949665784835815,
+    "temporalStandardDeviation": 7.910065174102783
+  },
+  {
+    "id": "carousel-r7-window-pane-triptych-golden-weekend",
+    "loopSeamMeanAbsoluteError": 1.4836806058883667,
+    "adjacentFrameMeanAbsoluteError": 2.477114677429199,
+    "temporalStandardDeviation": 13.870705604553223
+  },
+  {
+    "id": "carousel-r7-curved-spiral-text-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.6541053652763367,
+    "adjacentFrameMeanAbsoluteError": 3.994748592376709,
+    "temporalStandardDeviation": 7.72771692276001
+  },
+  {
+    "id": "carousel-r7-white-gallery-pop-sunday-table",
+    "loopSeamMeanAbsoluteError": 0.8652369379997253,
+    "adjacentFrameMeanAbsoluteError": 3.366699457168579,
+    "temporalStandardDeviation": 18.1350040435791
+  },
+  {
+    "id": "carousel-r7-black-cinema-tile-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.5912989974021912,
+    "adjacentFrameMeanAbsoluteError": 5.0774827003479,
+    "temporalStandardDeviation": 31.902545928955078
+  },
+  {
+    "id": "carousel-r7-calendar12-months-after-hours",
+    "loopSeamMeanAbsoluteError": 1.0548202991485596,
+    "adjacentFrameMeanAbsoluteError": 1.7944226264953613,
+    "temporalStandardDeviation": 7.837445259094238
+  },
+  {
+    "id": "carousel-r7-holiday-script-glow-love-letters",
+    "loopSeamMeanAbsoluteError": 1.3599673509597778,
+    "adjacentFrameMeanAbsoluteError": 1.545396089553833,
+    "temporalStandardDeviation": 7.5097479820251465
+  },
+  {
+    "id": "carousel-r7-cutout-kinetic-pop-off-duty",
+    "loopSeamMeanAbsoluteError": 1.341707468032837,
+    "adjacentFrameMeanAbsoluteError": 2.354193687438965,
+    "temporalStandardDeviation": 13.665945053100586
+  },
+  {
+    "id": "carousel-r7-imessage-notes-stack-city-geometry",
+    "loopSeamMeanAbsoluteError": 1.0783088207244873,
+    "adjacentFrameMeanAbsoluteError": 4.037654399871826,
+    "temporalStandardDeviation": 32.54281234741211
+  },
+  {
+    "id": "carousel-r7-digital-core-o-s-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.5409109592437744,
+    "adjacentFrameMeanAbsoluteError": 2.562544584274292,
+    "temporalStandardDeviation": 14.563562393188477
+  },
+  {
+    "id": "carousel-r7-scrapbook-paperclip-the-long-way",
+    "loopSeamMeanAbsoluteError": 0.7340481877326965,
+    "adjacentFrameMeanAbsoluteError": 0.7270456552505493,
+    "temporalStandardDeviation": 5.37667989730835
+  },
+  {
+    "id": "carousel-r7-minimal-vertical-slits-your-own-pace",
+    "loopSeamMeanAbsoluteError": 0.876266360282898,
+    "adjacentFrameMeanAbsoluteError": 1.7981560230255127,
+    "temporalStandardDeviation": 12.13519287109375
+  },
+  {
+    "id": "carousel-r7-asymmetric-grid-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.8625612854957581,
+    "adjacentFrameMeanAbsoluteError": 0.568168044090271,
+    "temporalStandardDeviation": 3.594480276107788
+  },
+  {
+    "id": "carousel-r7-giant-editorial-type-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.9459763169288635,
+    "adjacentFrameMeanAbsoluteError": 0.9386290907859802,
+    "temporalStandardDeviation": 7.647968292236328
+  },
+  {
+    "id": "carousel-r7-business-moodboard-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 0.7716094851493835,
+    "adjacentFrameMeanAbsoluteError": 1.0964714288711548,
+    "temporalStandardDeviation": 3.3101208209991455
+  },
+  {
+    "id": "carousel-r7-window-pane-triptych-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.460089921951294,
+    "adjacentFrameMeanAbsoluteError": 1.4079041481018066,
+    "temporalStandardDeviation": 7.513218879699707
+  },
+  {
+    "id": "carousel-r7-curved-spiral-text-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.0715277194976807,
+    "adjacentFrameMeanAbsoluteError": 0.5548663139343262,
+    "temporalStandardDeviation": 3.07723331451416
+  },
+  {
+    "id": "carousel-r7-white-gallery-pop-new-collection",
+    "loopSeamMeanAbsoluteError": 0.5572712421417236,
+    "adjacentFrameMeanAbsoluteError": 3.1887145042419434,
+    "temporalStandardDeviation": 22.056556701660156
+  },
+  {
+    "id": "carousel-r7-black-cinema-tile-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.6861519813537598,
+    "adjacentFrameMeanAbsoluteError": 2.950735330581665,
+    "temporalStandardDeviation": 24.46061134338379
+  },
+  {
+    "id": "carousel-r7-calendar12-months-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.2406657934188843,
+    "adjacentFrameMeanAbsoluteError": 1.416918396949768,
+    "temporalStandardDeviation": 10.45012378692627
+  },
+  {
+    "id": "carousel-r7-holiday-script-glow-soft-december",
+    "loopSeamMeanAbsoluteError": 1.2183823585510254,
+    "adjacentFrameMeanAbsoluteError": 2.6138393878936768,
+    "temporalStandardDeviation": 11.65039348602295
+  },
+  {
+    "id": "carousel-r7-cutout-kinetic-pop-golden-weekend",
+    "loopSeamMeanAbsoluteError": 2.0483455657958984,
+    "adjacentFrameMeanAbsoluteError": 4.826744556427002,
+    "temporalStandardDeviation": 23.286884307861328
+  },
+  {
+    "id": "carousel-r7-imessage-notes-stack-signal-soul",
+    "loopSeamMeanAbsoluteError": 0.5505310297012329,
+    "adjacentFrameMeanAbsoluteError": 2.830507755279541,
+    "temporalStandardDeviation": 18.662710189819336
+  },
+  {
+    "id": "carousel-r7-digital-core-o-s-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 1.2195465564727783,
+    "adjacentFrameMeanAbsoluteError": 1.5666946172714233,
+    "temporalStandardDeviation": 8.326767921447754
+  },
+  {
+    "id": "carousel-r7-scrapbook-paperclip-sunday-table",
+    "loopSeamMeanAbsoluteError": 0.8709967136383057,
+    "adjacentFrameMeanAbsoluteError": 1.7133636474609375,
+    "temporalStandardDeviation": 11.630867958068848
+  },
+  {
+    "id": "carousel-r7-minimal-vertical-slits-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.6990604400634766,
+    "adjacentFrameMeanAbsoluteError": 1.857300043106079,
+    "temporalStandardDeviation": 13.762260437011719
+  },
+  {
+    "id": "carousel-r7-asymmetric-grid-after-hours",
+    "loopSeamMeanAbsoluteError": 0.958700954914093,
+    "adjacentFrameMeanAbsoluteError": 1.5492008924484253,
+    "temporalStandardDeviation": 5.2293596267700195
+  },
+  {
+    "id": "carousel-r7-giant-editorial-type-love-letters",
+    "loopSeamMeanAbsoluteError": 1.2733455896377563,
+    "adjacentFrameMeanAbsoluteError": 1.3633627891540527,
+    "temporalStandardDeviation": 7.833118915557861
+  },
+  {
+    "id": "carousel-r7-business-moodboard-off-duty",
+    "loopSeamMeanAbsoluteError": 0.7170343399047852,
+    "adjacentFrameMeanAbsoluteError": 0.8798438310623169,
+    "temporalStandardDeviation": 5.449979782104492
+  },
+  {
+    "id": "carousel-r7-window-pane-triptych-city-geometry",
+    "loopSeamMeanAbsoluteError": 1.0179738998413086,
+    "adjacentFrameMeanAbsoluteError": 1.475482702255249,
+    "temporalStandardDeviation": 6.5484209060668945
+  },
+  {
+    "id": "carousel-r7-curved-spiral-text-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.1504288911819458,
+    "adjacentFrameMeanAbsoluteError": 4.1031928062438965,
+    "temporalStandardDeviation": 19.099082946777344
+  },
+  {
+    "id": "collage-r7-white-gallery-pop-your-own-pace",
+    "loopSeamMeanAbsoluteError": 0.7448529601097107,
+    "adjacentFrameMeanAbsoluteError": 2.947983503341675,
+    "temporalStandardDeviation": 14.76626968383789
+  },
+  {
+    "id": "collage-r7-black-cinema-tile-saltwater-diary",
+    "loopSeamMeanAbsoluteError": 0.7869689464569092,
+    "adjacentFrameMeanAbsoluteError": 3.947223424911499,
+    "temporalStandardDeviation": 31.22249984741211
+  },
+  {
+    "id": "collage-r7-calendar12-months-studio-studies",
+    "loopSeamMeanAbsoluteError": 0.8576388955116272,
+    "adjacentFrameMeanAbsoluteError": 1.2838839292526245,
+    "temporalStandardDeviation": 10.87338638305664
+  },
+  {
+    "id": "collage-r7-holiday-script-glow-everyday-rituals",
+    "loopSeamMeanAbsoluteError": 1.1048815250396729,
+    "adjacentFrameMeanAbsoluteError": 1.8596752882003784,
+    "temporalStandardDeviation": 4.018038749694824
+  },
+  {
+    "id": "collage-r7-cutout-kinetic-pop-collected-moments",
+    "loopSeamMeanAbsoluteError": 1.2825572490692139,
+    "adjacentFrameMeanAbsoluteError": 2.7234535217285156,
+    "temporalStandardDeviation": 14.571050643920898
+  },
+  {
+    "id": "collage-r7-imessage-notes-stack-less-but-better",
+    "loopSeamMeanAbsoluteError": 1.1939338445663452,
+    "adjacentFrameMeanAbsoluteError": 3.440977096557617,
+    "temporalStandardDeviation": 27.973264694213867
+  },
+  {
+    "id": "collage-r7-digital-core-o-s-poetry-in-motion",
+    "loopSeamMeanAbsoluteError": 1.3227328062057495,
+    "adjacentFrameMeanAbsoluteError": 2.6961443424224854,
+    "temporalStandardDeviation": 21.48067855834961
+  },
+  {
+    "id": "collage-r7-scrapbook-paperclip-new-collection",
+    "loopSeamMeanAbsoluteError": 0.7434844970703125,
+    "adjacentFrameMeanAbsoluteError": 1.0759295225143433,
+    "temporalStandardDeviation": 7.307400703430176
+  },
+  {
+    "id": "collage-r7-minimal-vertical-slits-slow-mornings",
+    "loopSeamMeanAbsoluteError": 0.766850471496582,
+    "adjacentFrameMeanAbsoluteError": 2.430555820465088,
+    "temporalStandardDeviation": 16.926345825195312
+  },
+  {
+    "id": "collage-r7-asymmetric-grid-a-year-in-bloom",
+    "loopSeamMeanAbsoluteError": 1.2616013288497925,
+    "adjacentFrameMeanAbsoluteError": 0.9668450355529785,
+    "temporalStandardDeviation": 5.8950700759887695
+  },
+  {
+    "id": "collage-r7-giant-editorial-type-soft-december",
+    "loopSeamMeanAbsoluteError": 1.2069035768508911,
+    "adjacentFrameMeanAbsoluteError": 2.109487533569336,
+    "temporalStandardDeviation": 10.715973854064941
+  },
+  {
+    "id": "collage-r7-business-moodboard-golden-weekend",
+    "loopSeamMeanAbsoluteError": 0.9847018122673035,
+    "adjacentFrameMeanAbsoluteError": 1.893578290939331,
+    "temporalStandardDeviation": 9.91808032989502
+  },
+  {
+    "id": "collage-r7-window-pane-triptych-signal-soul",
+    "loopSeamMeanAbsoluteError": 1.1734068393707275,
+    "adjacentFrameMeanAbsoluteError": 2.2136356830596924,
+    "temporalStandardDeviation": 7.384696006774902
+  },
+  {
+    "id": "collage-r7-curved-spiral-text-dinner-at-eight",
+    "loopSeamMeanAbsoluteError": 0.9863970875740051,
+    "adjacentFrameMeanAbsoluteError": 2.1832361221313477,
+    "temporalStandardDeviation": 10.231751441955566
+  },
+  {
+    "id": "collage-r7-white-gallery-pop-midnight-wishes",
+    "loopSeamMeanAbsoluteError": 0.5784721970558167,
+    "adjacentFrameMeanAbsoluteError": 4.16861629486084,
+    "temporalStandardDeviation": 22.223146438598633
+  },
+  {
+    "id": "collage-r7-black-cinema-tile-after-hours",
+    "loopSeamMeanAbsoluteError": 0.7854779362678528,
+    "adjacentFrameMeanAbsoluteError": 4.3104777336120605,
+    "temporalStandardDeviation": 17.33404541015625
+  },
+  {
+    "id": "collage-r7-calendar12-months-love-letters",
+    "loopSeamMeanAbsoluteError": 1.1104779243469238,
+    "adjacentFrameMeanAbsoluteError": 2.0117576122283936,
+    "temporalStandardDeviation": 12.1403169631958
+  },
+  {
+    "id": "collage-r7-holiday-script-glow-off-duty",
+    "loopSeamMeanAbsoluteError": 1.2276960611343384,
+    "adjacentFrameMeanAbsoluteError": 1.6377099752426147,
+    "temporalStandardDeviation": 9.361331939697266
+  },
+  {
+    "id": "collage-r7-cutout-kinetic-pop-city-geometry",
+    "loopSeamMeanAbsoluteError": 1.2954248189926147,
+    "adjacentFrameMeanAbsoluteError": 1.7277644872665405,
+    "temporalStandardDeviation": 12.297143936157227
+  },
+  {
+    "id": "collage-r7-imessage-notes-stack-paper-hearts",
+    "loopSeamMeanAbsoluteError": 1.1640522480010986,
+    "adjacentFrameMeanAbsoluteError": 5.6248016357421875,
+    "temporalStandardDeviation": 34.93647384643555
+  }
+]

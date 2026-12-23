@@ -1,0 +1,2858 @@
+{
+  "baselineCommit": "80fe380",
+  "revision": 7,
+  "templates": 400,
+  "newTemplates": 300,
+  "free": 16,
+  "pro": 384,
+  "featuredPro": 6,
+  "manifestBytes": 342776,
+  "newKinds": {
+    "reel": 130,
+    "story": 90,
+    "carousel": 60,
+    "collage": 20
+  },
+  "newCategories": {
+    "Food & Cafe": 14,
+    "2026 Recap": 36,
+    "Trends": 7,
+    "Cut Out": 29,
+    "Holidays": 14,
+    "Digital Core": 28,
+    "Minimal": 27,
+    "Grids": 28,
+    "Aesthetic Fonts": 27,
+    "Business": 35,
+    "Travel": 14,
+    "Cinematic": 7,
+    "Love": 7,
+    "Winter": 7,
+    "Lifestyle": 13,
+    "Fashion": 7
+  },
+  "newVideoBytes": 42352937,
+  "newPosterBytes": 13174348,
+  "newAssetBytes": 55527285,
+  "v3Bytes": 94558440,
+  "videoByteStats": {
+    "min": 42168,
+    "median": 138756.5,
+    "max": 224399,
+    "mean": 141176.45666666667,
+    "within140to220KB": 137
+  },
+  "validated": {
+    "originalAssetsByteIdentical": 200,
+    "legacyTemplatesPreserved": 100,
+    "legacyCompositionEnumsNormalized": 16,
+    "optionalNullKeysAdded": 188,
+    "mp4FullDecodes": 400,
+    "jpegFullDecodes": 400,
+    "newEncodingChecks": 300,
+    "newUniqueVideos": 300,
+    "newUniquePosters": 300
+  },
+  "assets": [
+    {
+      "id": "reel-recap-2026",
+      "videoBytes": 272880,
+      "posterBytes": 70641,
+      "videoSHA256": "d1ee41cb1f5f15f864bb9c364f4b23eecc72b137774639741dbe2a5bd823ce6b",
+      "posterSHA256": "2cd22f88219f7b023622198c1bcc8a5ea5a57c4433231f151e2fbb76420a68dd"
+    },
+    {
+      "id": "reel-film-strip-35mm",
+      "videoBytes": 257769,
+      "posterBytes": 71753,
+      "videoSHA256": "d72adea1557a1d80d309c9b9e57d8627b678e07af78c59d7e628a8b2031c32a1",
+      "posterSHA256": "aa54dba25124c5d023ef59dbafe4d689cbd09771498c887d62defbabc8bdd3ca"
+    },
+    {
+      "id": "reel-depth-fashion",
+      "videoBytes": 256926,
+      "posterBytes": 70394,
+      "videoSHA256": "23393ab8387edda376c1cb7a3dbf28f4f8f6e1082f3716f33766807c51cebf25",
+      "posterSHA256": "fdccf04f9e2dd46b9d31427f7b068194fa51ecd368e23df9008a45a6c3738ebe"
+    },
+    {
+      "id": "reel-summer-vacay",
+      "videoBytes": 256593,
+      "posterBytes": 81075,
+      "videoSHA256": "71e802f1527b2c39b2fa8db09f249cc3017f26410cd93bfb5863c52474eab8dc",
+      "posterSHA256": "f7eff2bd078e80b624887f8d3338015c5edf98f8222260d0dfc207408eeee47a"
+    },
+    {
+      "id": "reel-paris-diary",
+      "videoBytes": 253652,
+      "posterBytes": 77710,
+      "videoSHA256": "cf8145633cf21e8de446dddda86d294bc775a2f8c0906c2360b84587512a56c1",
+      "posterSHA256": "9e57ee27a1a261863d504bc55adbaa4b0079aa689957bbfb2a57c5ec1d7697c9"
+    },
+    {
+      "id": "reel-runway-cutout",
+      "videoBytes": 242618,
+      "posterBytes": 30406,
+      "videoSHA256": "1391815da248e942f824a666859029d972e98343d8696881dec48f7536a3a826",
+      "posterSHA256": "2d01df7d71ac1f79ef6e574fc6680aa115c54f1458f0b51ba065b0cea1eebfde"
+    },
+    {
+      "id": "reel-tokyo-nights",
+      "videoBytes": 221296,
+      "posterBytes": 96967,
+      "videoSHA256": "d92ae6c0a6e91a2d3fa8d3b3ce87aa56e2cfe348b2fc4ab9a91fa6ca67037c30",
+      "posterSHA256": "8759d5da7f8763b32425deaf1d2c2ec7853bc7b4e94d0212f890651ed8e4b566"
+    },
+    {
+      "id": "reel-golden-couple",
+      "videoBytes": 254677,
+      "posterBytes": 21921,
+      "videoSHA256": "9af3e4aa10109eb7b3beb491d5af5efa0472430eb84584852b84da1c724e79d5",
+      "posterSHA256": "41251ece1d2ee834b8ff16e9f33d9fc48ab7de154894f84eca4fdb99c45631fa"
+    },
+    {
+      "id": "reel-party-flash",
+      "videoBytes": 276080,
+      "posterBytes": 47689,
+      "videoSHA256": "2c77c9545e61416790b6d056afc41de58ce225a1f8d1e6ca1eef61d1592e9d94",
+      "posterSHA256": "1f75a99350ecf66d786ce7720cbc77cad76e6a9e170d4b2b0ec5aac1a54ca35c"
+    },
+    {
+      "id": "reel-sunday-cafe",
+      "videoBytes": 258299,
+      "posterBytes": 73898,
+      "videoSHA256": "a760b9aa5f17c5e2732eb04727c1393f303698caae2e3b25b4322389d5da68c4",
+      "posterSHA256": "41fb5de42ce272afce2c77054d1b363a6f628fccc35b552c10eeba8b676f6956"
+    },
+    {
+      "id": "reel-roadtrip-pov",
+      "videoBytes": 257867,
+      "posterBytes": 64666,
+      "videoSHA256": "2a7f19885c50bcd4788ba948f08c10659267978c1edeb0f422a0ac1235bcbf5b",
+      "posterSHA256": "5257c283ec500c58b27aa57aa5bad1d5a996b9e6f84b11937896c44397ae8107"
+    },
+    {
+      "id": "reel-street-icons",
+      "videoBytes": 246879,
+      "posterBytes": 76756,
+      "videoSHA256": "606544ae9fbbf7e9174082b9a63f2423c31916c9ba58b5b935eb5b0d0a56ea50",
+      "posterSHA256": "cce1f1ac504f99eb516c8b8787b039683d7ea04fe0c35cb9905f695cefe49458"
+    },
+    {
+      "id": "reel-matcha-morning",
+      "videoBytes": 257086,
+      "posterBytes": 85719,
+      "videoSHA256": "dbd529374e6eff3ef6c6883e922aa70aa18df3ed3feb57deab4703553d9c31db",
+      "posterSHA256": "55f76ff46e52fc7e41b135ed9bb67ad267dccf501495a7cb9a183f2b182e3ce5"
+    },
+    {
+      "id": "reel-poolside-heat",
+      "videoBytes": 254942,
+      "posterBytes": 64933,
+      "videoSHA256": "64fee83969862873cab2b58942ac22a0d49e320a2d72dd9dc032578a8165a2f0",
+      "posterSHA256": "b6daa1e03203395c9126aa407f91cda17bf25e9582681d65c01d41b7a589e630"
+    },
+    {
+      "id": "story-polaroid-2026",
+      "videoBytes": 251839,
+      "posterBytes": 49007,
+      "videoSHA256": "a0972677bd23140bdcc69761e2d71b257e622af9a0e49be31b5101ff5fb62879",
+      "posterSHA256": "e19048c285dea27fbbce32da5d598c2a034e8449cde9b5c2ae2c9d653e161c74"
+    },
+    {
+      "id": "story-torn-scrapbook",
+      "videoBytes": 251320,
+      "posterBytes": 67964,
+      "videoSHA256": "0f1f754cff14529f92a152c7f120921623c7033d8baad5bdabd9160dfc5274ce",
+      "posterSHA256": "bec7b2fe53b271dcc3c5ff1b4f4555efc3a2e9d2b7503f7c78530cef79430bfa"
+    },
+    {
+      "id": "story-coastal-polaroid",
+      "videoBytes": 245446,
+      "posterBytes": 60151,
+      "videoSHA256": "97f2e1dde7c96407185be1ab00cb739b9e9d4143c49b5aae4364a5ccc64cff1f",
+      "posterSHA256": "785f5cbe9e0ca427faa918b0ea8badf7885817b5056a06f6bc09f50ab1b4356f"
+    },
+    {
+      "id": "story-sunset-depth",
+      "videoBytes": 258685,
+      "posterBytes": 80293,
+      "videoSHA256": "5475a824c200dd616917f7f717634168b6fcd6dbce88621e1f3b05d612ead1ce",
+      "posterSHA256": "f6b65f92665c327f010fccb9feab30a0af736a1ff1555f76436077ea9faf442c"
+    },
+    {
+      "id": "story-girlfriends-polaroid",
+      "videoBytes": 254149,
+      "posterBytes": 62866,
+      "videoSHA256": "88f46fcc16a7f534ed1674ece49aa163910ece22a4d92e0fb040a062b9774541",
+      "posterSHA256": "aac0d6db624336f43ab7f3ff5b3e8d2a41fdc600693985355f3c3c333ee42295"
+    },
+    {
+      "id": "story-summer-scrapbook",
+      "videoBytes": 257308,
+      "posterBytes": 77124,
+      "videoSHA256": "dffb9a47750fd301a631b2ee4b71c842408a8a48843c942a0a394af874c9e343",
+      "posterSHA256": "4b75b09c28d47ea7e8cf59316db4f96708023530cfe49651259622b69b34469d"
+    },
+    {
+      "id": "story-euro-polaroid",
+      "videoBytes": 247047,
+      "posterBytes": 58601,
+      "videoSHA256": "297c84613a82bd312ce9e2e549f45ef44c5b67da8b88f487c04dab5b0d648157",
+      "posterSHA256": "ae46d28887be1ef2243c9919feb51aba0d25a23250d05a86c46962fae9d85346"
+    },
+    {
+      "id": "story-cozy-scrapbook",
+      "videoBytes": 245156,
+      "posterBytes": 76271,
+      "videoSHA256": "0ed88ae31000ba6f7f07a8cae6bddf3097a5f00fd1e56141f4eea51799cbd921",
+      "posterSHA256": "307446f356b764615819c38b3651f541970f17fa20a2993b537b55eb7b9e03c3"
+    },
+    {
+      "id": "story-neon-depth",
+      "videoBytes": 245669,
+      "posterBytes": 39684,
+      "videoSHA256": "ee1f22c89a40f735203aaf881690724e03e9c9caa87a03185abc0bd4b7466ea0",
+      "posterSHA256": "74c438192529b1454e86d9e52bafb380099e8e5e5ea956653c27985a12d99a79"
+    },
+    {
+      "id": "story-brunch-polaroid",
+      "videoBytes": 253068,
+      "posterBytes": 57864,
+      "videoSHA256": "4b7f929db6d565f412e0972cf1b6dae25c25be3f3633d85673a2bdc0adb49c03",
+      "posterSHA256": "a0d0cb0b67b7e2f3c5d6f460bdafcd0e944ccf5efdc6ef4e05c55622c5486622"
+    },
+    {
+      "id": "story-fashion-scrapbook",
+      "videoBytes": 249103,
+      "posterBytes": 56324,
+      "videoSHA256": "d571bf6621e492f6761f5784f69abbef511aa4b47b062c44a358fb61ef368ef0",
+      "posterSHA256": "03e6b34834526abe579c31824e97212373aa04e340526777fe7f569de9840cbb"
+    },
+    {
+      "id": "story-beach-depth",
+      "videoBytes": 265040,
+      "posterBytes": 27975,
+      "videoSHA256": "87f52ee5f6f5a4100148c70c131233091bdcd1d613b4565b07cf932806367888",
+      "posterSHA256": "eb40b1354acf01e95e75f56b1a4533dde71585a8e1272ecada2738c73357630c"
+    },
+    {
+      "id": "carousel-postage-2026",
+      "videoBytes": 258669,
+      "posterBytes": 92238,
+      "videoSHA256": "80d62cd6fb9a6d6f4b1f8f0076ad6c9307410ec2b423b454a0819baad09eb490",
+      "posterSHA256": "087a00fd7f2433b7f532bef7b63dc529a99b755c9e6e19558c9c4ed8e9a3724e"
+    },
+    {
+      "id": "collage-bloom-postage",
+      "videoBytes": 261026,
+      "posterBytes": 109064,
+      "videoSHA256": "69f02405376d14041432210f4a026a886c8b9601efbaedf7a34b5dbb3e2f20f5",
+      "posterSHA256": "35240be58cb9ad1f586ca32d1e60c9b6f82576e968551042a451214be13a022a"
+    },
+    {
+      "id": "carousel-weekend-scrap",
+      "videoBytes": 250947,
+      "posterBytes": 58967,
+      "videoSHA256": "3109e9c1cc1f787930ad447c06982a9644ac87631949c609d36a5861e493a7af",
+      "posterSHA256": "2e3a9054ba1aee4011705ba5f34594c6edc912545d46ce7bfe8b73ff434aae3e"
+    },
+    {
+      "id": "carousel-summer-postage",
+      "videoBytes": 257688,
+      "posterBytes": 112776,
+      "videoSHA256": "8ecd3a939b2cbc78ebabcd0dd73be747c3913a1c3a09cbb765d0f9dfefe7d0d0",
+      "posterSHA256": "50ff5a126f8e91f191e254249f01051271c9b39b761802582e1cfc3aeaa05177"
+    },
+    {
+      "id": "collage-euro-postage",
+      "videoBytes": 254303,
+      "posterBytes": 93565,
+      "videoSHA256": "fde40c7e30824fe6f116be5946df3e23aee183aa8d70e51fa71c56ac1ab7ab34",
+      "posterSHA256": "3802b81a763d15e1cd6ebf024462e0322cd47421dd7621e153dc025071be6ecd"
+    },
+    {
+      "id": "carousel-cafe-postage",
+      "videoBytes": 256205,
+      "posterBytes": 100271,
+      "videoSHA256": "6d881326c244b4d64cd77fc66c302dd4aff2338d1c3735fafd32db583f782932",
+      "posterSHA256": "f749b5d9a676862a5f4b5b6fe009ba335773f1c5a8518ead69f9348c8416cbb3"
+    },
+    {
+      "id": "collage-night-postage",
+      "videoBytes": 262624,
+      "posterBytes": 76636,
+      "videoSHA256": "848576555696aaa11e27cf165473207a079b89b5930c871d29ac60b1791f9a44",
+      "posterSHA256": "71a0095327e3bb32fcdce1709aec3e73afed5ebee29373adc8548360feecd549"
+    },
+    {
+      "id": "carousel-fashion-film",
+      "videoBytes": 255578,
+      "posterBytes": 59731,
+      "videoSHA256": "d5f5d5b97e154dd72db8542aae01dea775b27c34b3088dc2ac94895a4e0ebb38",
+      "posterSHA256": "e5adf72f4b8814f0aa2245a16f6c5c42e8fafba212b237c35bb3895995c0935e"
+    },
+    {
+      "id": "collage-cozy-polaroid",
+      "videoBytes": 252751,
+      "posterBytes": 56559,
+      "videoSHA256": "6cc56e40cf485fbdf9ebdd6e9f1e1c7cc04b16f1da3e7f639673d1dcd15579d0",
+      "posterSHA256": "36bffffaabb7c8d5176022024dc02efcb315dc26cc77d99decefdb7995244a11"
+    },
+    {
+      "id": "carousel-year-recap",
+      "videoBytes": 265948,
+      "posterBytes": 103987,
+      "videoSHA256": "42009a866d6714312bc0367c86f42cc2803b0f2222430c3d4e8e5ba5e2bee013",
+      "posterSHA256": "a0eb720dfe560be78a84b5f4c1bfc3460eace5232b17d67d11854f20e00ed548"
+    },
+    {
+      "id": "reel-three-stops-away",
+      "videoBytes": 258527,
+      "posterBytes": 81767,
+      "videoSHA256": "821c25664153819a985ad8f8b73ead1f8735069ec8d2a4a7461cd5d35b2b40ca",
+      "posterSHA256": "e2b971cb1dc90b629022899f9a17253e3ed4bdbdf8c6b368fbdb1f51760811a4"
+    },
+    {
+      "id": "reel-coastal-coordinates",
+      "videoBytes": 274083,
+      "posterBytes": 95704,
+      "videoSHA256": "57960bc891c56fae42445e3c8306e9ea18b52f6c45511f5e2b71e86cfa84e191",
+      "posterSHA256": "0514ea529ed5a592d7c82a34577a5b412f38cb013d04bf53451bba9af74b84a1"
+    },
+    {
+      "id": "reel-passport-pages",
+      "videoBytes": 252143,
+      "posterBytes": 93541,
+      "videoSHA256": "f81f144cbabb297d061f0f4e2ce17a386c7e947387f1f1b8e7e57ad21406b05a",
+      "posterSHA256": "875c056464e12412e2aaab351540778840ac7e1316ad446d38f4a2e1b1d15f39"
+    },
+    {
+      "id": "reel-the-scenic-route",
+      "videoBytes": 246806,
+      "posterBytes": 85293,
+      "videoSHA256": "a0d9d1b642bd7dbf9448168c73dc4e5240d61b70e4b2f839d7bcf34283992198",
+      "posterSHA256": "46ff805072ad4a9b751b629466c851184d5859eb863358387c30fab42bfb8d52"
+    },
+    {
+      "id": "reel-window-seat-club",
+      "videoBytes": 251033,
+      "posterBytes": 83448,
+      "videoSHA256": "a26c8395adabbd21bdf9bb7b128153076e79e9d114ac91378b08fb05649d092e",
+      "posterSHA256": "92aae4622fb8987297a5fd569a35b4307e4372c2d1f4cb69b82dd1176fa57714"
+    },
+    {
+      "id": "reel-letters-from-europe",
+      "videoBytes": 255914,
+      "posterBytes": 49219,
+      "videoSHA256": "d6f45bc516098a0345186b687ab7d916695f3d067abdb4fcc7a2f35691bf7cba",
+      "posterSHA256": "8fea89c8d051e47b9f0a4fb2c6de52eb97a8a137cec38221da0e05bfffa8274e"
+    },
+    {
+      "id": "reel-the-cover-story",
+      "videoBytes": 255265,
+      "posterBytes": 68554,
+      "videoSHA256": "975c17b08db1af68b7082cfddfd59bb08b18c2b2491ce34d02813f7574cf454c",
+      "posterSHA256": "2f3c490abf53fca7aa3953380f9c6a844f3919988d450ec764c6051f3109edd2"
+    },
+    {
+      "id": "reel-off-duty-energy",
+      "videoBytes": 258397,
+      "posterBytes": 70023,
+      "videoSHA256": "a89a656422be6ab476be4742db8c81255a54ebdfbfffddbdc099cb9d21be336f",
+      "posterSHA256": "4b8f8f7e75a8361cf280529a09ae388766e35f289da885b817e000d00e78b2f2"
+    },
+    {
+      "id": "reel-street-casting",
+      "videoBytes": 249797,
+      "posterBytes": 64755,
+      "videoSHA256": "36db87cbbfaecb793986a083a92f199f28f6a73a229c0ac1888fdb875f65ac01",
+      "posterSHA256": "c0dc314fa8ca7d7b1c7e10d7a79a9d83709c6a4afd40ed4b60be9d88375afbcb"
+    },
+    {
+      "id": "reel-front-row-notes",
+      "videoBytes": 245180,
+      "posterBytes": 48490,
+      "videoSHA256": "3fd551c651cc7937e4333d01ef3eb705c8aae7023d7c449331fce45f10a2ba8d",
+      "posterSHA256": "09c790c9c4ce5ad162aace1da70617a7c96547df94f12bd19a57c9f984526344"
+    },
+    {
+      "id": "reel-wardrobe-rotation",
+      "videoBytes": 258984,
+      "posterBytes": 87258,
+      "videoSHA256": "e6ec3373bd65359552b929dcab3fda89771be3c4b6d4b7a30387a9ffc912e3b6",
+      "posterSHA256": "4e3f193ac6b6192574df1f59608e52e618814b08eaaa1a16505ac740f46ed443"
+    },
+    {
+      "id": "reel-model-behavior",
+      "videoBytes": 248915,
+      "posterBytes": 59558,
+      "videoSHA256": "236a24279cd008eb2ecb32a1cd5b4abd69af8738998ca0ba427a8f1301d139fe",
+      "posterSHA256": "78899238a335d75511237c66deff66182261b150a07fc5973e391ce65dde47b9"
+    },
+    {
+      "id": "reel-little-paper-joys",
+      "videoBytes": 274321,
+      "posterBytes": 50466,
+      "videoSHA256": "f699b0809b0933c19c2e82c69cedbd05fa40f6920062f96f17d87e0691017f66",
+      "posterSHA256": "5723cdffc892378770df76e6e76f305e1504018b8d298f898e3b961861f1f383"
+    },
+    {
+      "id": "reel-soft-morning-light",
+      "videoBytes": 253719,
+      "posterBytes": 85411,
+      "videoSHA256": "282727315e7c9c70aa64097c9918928d790e34a17cb31812b7cca83bf85ea3e3",
+      "posterSHA256": "a2957d82ea6f07117e02ffcd76a2a180fd49776d206068644fa2e8e9306a061a"
+    },
+    {
+      "id": "reel-the-slow-chapter",
+      "videoBytes": 276433,
+      "posterBytes": 78373,
+      "videoSHA256": "a90046ebe4e53f8cf525926306760b9d52e754e149f4b0dc103796e31ff73521",
+      "posterSHA256": "042478c5d3cf798d818972443777a5cddf0335126509aae2cad0dcf54949c0bf"
+    },
+    {
+      "id": "reel-homebody-hours",
+      "videoBytes": 252454,
+      "posterBytes": 82766,
+      "videoSHA256": "6d878b5b660ac18cec942fd7730b98f98ed27aea5611972a0da790fe084c6d7c",
+      "posterSHA256": "1ff41a0c74f3267c1a00063ef6fa1d54fb126c4636b4606a483c18d24eccec05"
+    },
+    {
+      "id": "reel-rainy-day-ritual",
+      "videoBytes": 243415,
+      "posterBytes": 70898,
+      "videoSHA256": "3488ad43fba3706c24d1d12d85056510a54abdd012d23379dbdc530bb4c231d0",
+      "posterSHA256": "aa53566e9aea7e140a489264ef5f84b19f9223319b292dc4ec1e8e1e8b3531f7"
+    },
+    {
+      "id": "reel-notes-to-myself",
+      "videoBytes": 274000,
+      "posterBytes": 51219,
+      "videoSHA256": "b3c8483bb754f42de9a727893b95931b433ea6e666c4873d5f4eabf0fd05d82e",
+      "posterSHA256": "71c76ad2e9f88721eb5a3bea46bd011c31e0c089e75d747cc5d4ecb7b7038e3d"
+    },
+    {
+      "id": "reel-midnight-on-tape",
+      "videoBytes": 251204,
+      "posterBytes": 74120,
+      "videoSHA256": "cad159f66ed8814ef2511b0c65ace1e7fd74b07db37e7358fc9fcef3c3e25bc6",
+      "posterSHA256": "9affe281650fa0fd7705f816d457101bc2bd876b2b28289eb93d9c7a623414a5"
+    },
+    {
+      "id": "reel-neon-afterparty",
+      "videoBytes": 253195,
+      "posterBytes": 74254,
+      "videoSHA256": "f4ee347eb8381f28094c7440f7319fc1c91cd6c09714e0205d03b83f77d69254",
+      "posterSHA256": "771ec27964d422cab8429a69469423118636f5ac9b0ec236b1de6fa2bbd737fb"
+    },
+    {
+      "id": "reel-last-train-home",
+      "videoBytes": 246995,
+      "posterBytes": 73401,
+      "videoSHA256": "33340c7023d0d47aae38fca3b06bf4cbed7375778f1013d6fa31d5727cd8a102",
+      "posterSHA256": "aa23d43049418be4a7b7f79e2b287f82ac8d9ba5f48ace21e7a99f24beac1261"
+    },
+    {
+      "id": "reel-city-lights-club",
+      "videoBytes": 246214,
+      "posterBytes": 59150,
+      "videoSHA256": "5d4b5705d0e8c70e99f4532e33f49eefae7dc6f6f2ed15d49998d1a6afe4dcee",
+      "posterSHA256": "237b322783d6a857f3d232f42b01be9fa20e275902cf9eacddf8883f864dc2d7"
+    },
+    {
+      "id": "reel-flashback-friday",
+      "videoBytes": 251187,
+      "posterBytes": 80532,
+      "videoSHA256": "78b874caaddee7925168c325ccb9deb385ca027880ad98acb6e76a17c8158189",
+      "posterSHA256": "21ad345bf38df52e9118f30a2c538feb28d2e14031230b99ac2542e73f98b468"
+    },
+    {
+      "id": "reel-blue-hour-diaries",
+      "videoBytes": 250900,
+      "posterBytes": 68947,
+      "videoSHA256": "993c0b70c398df82b8f80c2fa45cabc9803bc28aa3f3d33595391809444b12c9",
+      "posterSHA256": "89931524989cd37e70cd75850a4532d618fd49b96dd56b789f552e714deaf81f"
+    },
+    {
+      "id": "reel-brunch-in-frames",
+      "videoBytes": 262316,
+      "posterBytes": 79026,
+      "videoSHA256": "5090341d67c59dc3651dc8af9216b83fb04fcd349f55a455320f274d1d530bfb",
+      "posterSHA256": "d19f7100b5b9412312bbed4b325e26d9ccc0ec41361a0f66cf916ac1dbe8e658"
+    },
+    {
+      "id": "reel-cafe-receipt",
+      "videoBytes": 261042,
+      "posterBytes": 81138,
+      "videoSHA256": "61c1521e2a1caf8764e80d2abd90322e76c642b48c7824be597a2b7cccf0bc66",
+      "posterSHA256": "d5d3cca2560f91e6a0e5b853e3690902f272310957bb1ab93305a600d488bc88"
+    },
+    {
+      "id": "reel-sweet-little-things",
+      "videoBytes": 277269,
+      "posterBytes": 71861,
+      "videoSHA256": "60be09bbc402ddef3262397538f33b24116fc597132b7a32e6765e93301a5c2d",
+      "posterSHA256": "9d8266f19933c86a87e95ccd2f091880ac52b782c91ede85fef7f69ab797f1ca"
+    },
+    {
+      "id": "reel-first-sip-stories",
+      "videoBytes": 195544,
+      "posterBytes": 50695,
+      "videoSHA256": "26b3af240246be6ea45da2cfb41a102b2dfbf587a6b42efe08d8a6d87e90209d",
+      "posterSHA256": "d88f91523a4968c36a61d6be3e01d992677b1be84152b4e2ebf19827dfe3fc19"
+    },
+    {
+      "id": "story-dinner-roll",
+      "videoBytes": 259540,
+      "posterBytes": 52410,
+      "videoSHA256": "7a26ea5da92a7de75e0f0b113d7a9d4f1e58312acc0fde20dc0ed71963548870",
+      "posterSHA256": "05ffd28ac0568a4eea23fc8bbbf4fddc89a3bc842754262368a1bea45b2e85b6"
+    },
+    {
+      "id": "story-market-to-table",
+      "videoBytes": 257434,
+      "posterBytes": 41221,
+      "videoSHA256": "d91d140251d0eda4eaa59a2d433349da3738c92e8641dbceac124631dfeff518",
+      "posterSHA256": "bed31c337f72b5f291c4e10b3fe99c05077cabbc311de6967b4fa56b87d95450"
+    },
+    {
+      "id": "story-poolside-triptych",
+      "videoBytes": 253947,
+      "posterBytes": 85827,
+      "videoSHA256": "03d52baf264cb711ec1decaf7619c48b535e66d17fa25ebbc2b9b45c58b27ebc",
+      "posterSHA256": "6184342a506bf83a21c8ccb97d106b64cd7a089069c1f56cbe6ee913fc12a1ea"
+    },
+    {
+      "id": "story-sunblock-season",
+      "videoBytes": 253453,
+      "posterBytes": 79441,
+      "videoSHA256": "57f8be9e83abf44a722694776d39f45d88d75406947efb3a590686e7269bb30d",
+      "posterSHA256": "66d03f15e1f49b616c56c9afc6ab4d81ecdfad5cdf43a80d9c028949120284b9"
+    },
+    {
+      "id": "story-saltwater-social",
+      "videoBytes": 257703,
+      "posterBytes": 102139,
+      "videoSHA256": "7e1dc8803eed167f4ff0161e7e0bb053611ec1c9aa78798e531f6541e9724e88",
+      "posterSHA256": "2608f815793d4c6b78c17b02a0af1c0b727ff85e0b6f611de036804553c213c5"
+    },
+    {
+      "id": "story-golden-weekend",
+      "videoBytes": 259812,
+      "posterBytes": 67555,
+      "videoSHA256": "b626c38ece28037b98fbfe043689463d8a63dbf64e34ff0a59ff73fa2926f8fb",
+      "posterSHA256": "5fb25e74fc41709c808116dc90d8d69a583cb6d0ef883206d0319f9dd614ef5f"
+    },
+    {
+      "id": "story-heatwave-postcards",
+      "videoBytes": 260158,
+      "posterBytes": 106770,
+      "videoSHA256": "c4d7212d332e406a966b9911221168574e3b4eb0b2369f76572bf47cf6fe045e",
+      "posterSHA256": "bc7a55c2550c61fa8898ab7d971e8d18feb7684e08c131ddbf7a381602e26079"
+    },
+    {
+      "id": "story-summer-on-repeat",
+      "videoBytes": 246818,
+      "posterBytes": 81073,
+      "videoSHA256": "f86cb66c9a8107ba2ce54b084f2cab3551069799e68a2ce581cd8fe3673986c4",
+      "posterSHA256": "f54acae2e41a48b5f6d0026abe7b84f35a85f2467863bc5e36b207140a1c3a61"
+    },
+    {
+      "id": "story-us-on-film",
+      "videoBytes": 255834,
+      "posterBytes": 61543,
+      "videoSHA256": "cacfe1fa6ede98d8df6d3a49ddf8aafdc2ae5c0802a6c272d1d19ef8f2f12e57",
+      "posterSHA256": "744e893acdb9ffce2f58e5c7624eed5fdccd6358b0e66dda658dca230b3dd241"
+    },
+    {
+      "id": "story-meet-me-at-sunset",
+      "videoBytes": 259633,
+      "posterBytes": 73985,
+      "videoSHA256": "abccb7a7a06d3cdd00634951ef6000f7b5f46a44a91d3453edda500c425f27c2",
+      "posterSHA256": "2aecdf8f53a8069dae5668b35350be4d68cfb59d34512636696873d928ee6acc"
+    },
+    {
+      "id": "story-two-of-a-kind",
+      "videoBytes": 234083,
+      "posterBytes": 71409,
+      "videoSHA256": "50ea1a38b3aab81f3585171e1dd64a9b62009fc225476c8b6bcdbe90637b3658",
+      "posterSHA256": "c8eb3f78d186513e17b3b9718c7c92b0d576dbff70b3053117252ecadd14a29f"
+    },
+    {
+      "id": "story-our-tiny-universe",
+      "videoBytes": 256191,
+      "posterBytes": 52704,
+      "videoSHA256": "d76a55aa9c1c71510e17403e7ef1cd33267a1d415da9839324be6fa843623b31",
+      "posterSHA256": "6661c2dbffeb266ac7564b9f1ea52511ee0e55a828205812dba1518d0bf43ab7"
+    },
+    {
+      "id": "story-love-letter-club",
+      "videoBytes": 258866,
+      "posterBytes": 59023,
+      "videoSHA256": "e5a253780028756a34227bb30954c7898356bf62e78f764f000bc63e92e36945",
+      "posterSHA256": "9ae1b3807e00db6126958bee3a38f0bd8406467424b5b8d2478291c4f12541ef"
+    },
+    {
+      "id": "story-camera-roll-confetti",
+      "videoBytes": 256361,
+      "posterBytes": 42573,
+      "videoSHA256": "90b7b7cc359db69d915571e6abd23a1eaea35e6584cbc07198325121d899bf80",
+      "posterSHA256": "65140438521501aae27be05cabb490b3a0c8cc5535ecfc12653ddae8654b2f94"
+    },
+    {
+      "id": "story-one-second-forever",
+      "videoBytes": 258208,
+      "posterBytes": 81374,
+      "videoSHA256": "a50064588b4437a21a8f27c47822a973a4b8a26fb942fd609a1ac311d17fd29d",
+      "posterSHA256": "51a8ebfbbf3cbd0ae9d55ba0637ae41e22c9ca70da67cefdac5d18047e573146"
+    },
+    {
+      "id": "story-the-monthly-edit",
+      "videoBytes": 254425,
+      "posterBytes": 68324,
+      "videoSHA256": "6b843ab95a925dc6446713a9fc5e69222556519a1fbe5803e9723a0e61926dc5",
+      "posterSHA256": "c694b745c5abf82644d5f2294c6dc6bd54f9ad1c839f9ef81ccd97e148f89dd0"
+    },
+    {
+      "id": "story-life-lately-archive",
+      "videoBytes": 254899,
+      "posterBytes": 68983,
+      "videoSHA256": "7f002b5411c086602bded8c9334bae07d03fe727fe7f53cc98987191a8e67d09",
+      "posterSHA256": "03cbb9f7bebcfd20f3e7886b4922df52e3bb69cf15b28307ba2e26c0aea05cbe"
+    },
+    {
+      "id": "story-december-keepsakes",
+      "videoBytes": 245355,
+      "posterBytes": 50547,
+      "videoSHA256": "4c017eb624aa29a9664ef5b25435dd6c0a1222ca85c5b2fe7a48a24e34592c47",
+      "posterSHA256": "b30170353a0dcb5aa76fcab6a3a6ef46dc540a6f204c370895e19ccfc5027d37"
+    },
+    {
+      "id": "story-flash-forward",
+      "videoBytes": 258242,
+      "posterBytes": 35628,
+      "videoSHA256": "f010a0b54c6bb76397dadf429ff9182f3addb8a6d46be9594a5168263e636d2e",
+      "posterSHA256": "40e141d0a5addab70818f3f242e2b0bb53aff736f689e1dbeeb050d261329d9c"
+    },
+    {
+      "id": "story-main-character-cuts",
+      "videoBytes": 262449,
+      "posterBytes": 77491,
+      "videoSHA256": "40b8765278c26d48187967d1eea5bb98bc576e4850b721932c8f21b2fe26aa56",
+      "posterSHA256": "6fbaec9759cb537676b268a59b4a9c73ccba8833666509e28f10cec0fa7106c2"
+    },
+    {
+      "id": "carousel-four-moods-today",
+      "videoBytes": 261742,
+      "posterBytes": 70976,
+      "videoSHA256": "d568a808d7779079be7e89538ad29c806c1f6a7d777b5cd5ff4f459f34bfb688",
+      "posterSHA256": "32b9dd2b669211c071435575305b4209e4e8ce613a987ddefccbe017d35d31ce"
+    },
+    {
+      "id": "carousel-pov-your-best-era",
+      "videoBytes": 264096,
+      "posterBytes": 74217,
+      "videoSHA256": "bf14f15a82c5fb0bb545e1b6ecabdbe03c5ef98a3b1b53eb47ec2e3e82977f95",
+      "posterSHA256": "b514615b835b63f717e1433fd617b15cd823cf8c096b997acbeb45971dcb5d95"
+    },
+    {
+      "id": "carousel-digital-daydream",
+      "videoBytes": 239651,
+      "posterBytes": 80075,
+      "videoSHA256": "ddf81c1245c5db12ca7c3df2e78f877074ecc4379ec7608fd17a67a3ace2a64b",
+      "posterSHA256": "1d1126e31c6159d4875d1752460e9b25d7c886bccad97cc8f755b8a38ee4da49"
+    },
+    {
+      "id": "carousel-move-with-me",
+      "videoBytes": 253370,
+      "posterBytes": 38501,
+      "videoSHA256": "4eb9948d0e1deccf6217f0276e209113cf2524c46ecb61873429319e8407bed2",
+      "posterSHA256": "a9f63603cff02da249e5ae048ceefd39b5d4206581a0201eab4f9a40b5bdba76"
+    },
+    {
+      "id": "carousel-morning-momentum",
+      "videoBytes": 253871,
+      "posterBytes": 65001,
+      "videoSHA256": "eb908b00d96b89ed171d931e1c77008962bc74b0e2f75a9c9037eef6e332bdbd",
+      "posterSHA256": "63bb1b78fb59ae2602b83d7eec078eacfeaf7836c9f9af5d5483e02300173642"
+    },
+    {
+      "id": "carousel-reset-and-recharge",
+      "videoBytes": 227454,
+      "posterBytes": 50958,
+      "videoSHA256": "6041a3596571c0c65da014010009ff24e21b5d0e64b4884b09bd9ce236f032e1",
+      "posterSHA256": "9f7993f38f3212e4c1ed4d3137ac33ca20843e4e3779050ea8e59774ca9f06af"
+    },
+    {
+      "id": "carousel-daily-motion-club",
+      "videoBytes": 261530,
+      "posterBytes": 33814,
+      "videoSHA256": "51d898b656b05de4ca8a4c93412f973e9db454aa2e46e899d076e00e9f88e2dc",
+      "posterSHA256": "190a3b3b34b14615050312725acb90d11c110d2a3b0fadf2f99cd2cc667b7e68"
+    },
+    {
+      "id": "carousel-quiet-geometry",
+      "videoBytes": 256144,
+      "posterBytes": 78937,
+      "videoSHA256": "409140ceafc6921f5e3922f3929cabc62b95ad36d7cf774fe00e0f5737b27007",
+      "posterSHA256": "23b4cac243f07048000b9ce05a265e907700fa284cd1c28a279f7458ea00e580"
+    },
+    {
+      "id": "carousel-less-but-lovely",
+      "videoBytes": 277976,
+      "posterBytes": 86406,
+      "videoSHA256": "9487442553658c50d5aaf0b617471f262fc9e1d2942a9a7b3b410efb9525842f",
+      "posterSHA256": "12d5ec75b5c27abe04f0176fbb3df2798442044dec7ce4f928c49e37f3f54bdb"
+    },
+    {
+      "id": "carousel-negative-space-notes",
+      "videoBytes": 254702,
+      "posterBytes": 62209,
+      "videoSHA256": "bbba5d24e51fc1c0d0283cf12ed80d2addf228b56a40e9725de4d40eacf7ca8f",
+      "posterSHA256": "c3620fb4c6d0959e5098bed3f6976d828b13f4dc25b46cb9bee452ccebab4c69"
+    },
+    {
+      "id": "carousel-stillness-in-motion",
+      "videoBytes": 258038,
+      "posterBytes": 101184,
+      "videoSHA256": "c5cd63a153ab75393d910b1d646d676c13c5a62dff40c8d01a0515b6ef910d2c",
+      "posterSHA256": "8e6147c99f4ff0be2aedf8e9b615512d0fd9ded6847b074855df688f1319e156"
+    },
+    {
+      "id": "carousel-simple-pleasures",
+      "videoBytes": 254270,
+      "posterBytes": 71100,
+      "videoSHA256": "301ef99d6c2c490d87123a43e4942ec3cdf7f4c54e0a55b08eac93dbee1fd21b",
+      "posterSHA256": "2190f2e0fdd034155b05f95f81a55e0ac3d050fb80be52368e5d64596286a052"
+    },
+    {
+      "id": "carousel-chrome-and-couture",
+      "videoBytes": 262202,
+      "posterBytes": 63021,
+      "videoSHA256": "9336908726b09d98a457d6bf1b0381b3a35fddede7b58d2f39b59921bd4556fd",
+      "posterSHA256": "89b0276cfd0e93a3aa46c89073ec6225f06b46990ab8ac4a6a41369d86e86ddb"
+    },
+    {
+      "id": "carousel-personal-uniform",
+      "videoBytes": 256043,
+      "posterBytes": 68950,
+      "videoSHA256": "b839b1c60574f09cc76af30ea8aeb7359d983fae8b709b29e3d0cfefca807a76",
+      "posterSHA256": "5ffaf929a1ca11b704a825bfe2f42f26f31438da17491cc4a27eab878252a313"
+    },
+    {
+      "id": "carousel-the-detail-issue",
+      "videoBytes": 262692,
+      "posterBytes": 89736,
+      "videoSHA256": "b9c8bbaa498dad8a04052a2102e852d49c45f498ce41aaa78250b7fe5829c776",
+      "posterSHA256": "c51c376bc3c6e07078b8331f2644033b784d82a1ea00a0b512a656ccfbad04d1"
+    },
+    {
+      "id": "carousel-monochrome-edit",
+      "videoBytes": 194432,
+      "posterBytes": 48394,
+      "videoSHA256": "ce3d3cb66024aabcaca74810d5616a737fd86fc39e831f089cfdf9b833691986",
+      "posterSHA256": "e98aa4d56f1ffad8498fc2ee1cfc082cef0b5beb2523e8b83f08905691b9a11d"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-slow-mornings",
+      "videoBytes": 78184,
+      "posterBytes": 31391,
+      "videoSHA256": "b2b145c0a89f2fbe3141a488732cb2ff60f914798eaf4af26f785bed553d8da3",
+      "posterSHA256": "05ba98d3bdfa3b76a912721c43ca839c66a0382aad54d46cfbc585165458b133"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-a-year-in-bloom",
+      "videoBytes": 187835,
+      "posterBytes": 43556,
+      "videoSHA256": "d407c9f2c8ce2834772d4db827143be82659bec3eb9ea5e136c1fcb1ece0806a",
+      "posterSHA256": "a161c5a7bdf51d5984b3af80f8a9da830a8a62a556f391687aac9928db4dc916"
+    },
+    {
+      "id": "reel-r7-calendar12-months-soft-december",
+      "videoBytes": 171252,
+      "posterBytes": 47365,
+      "videoSHA256": "d2cf5b020dc71386e4bc7ebb9659320a00449639d55d8e54aee208465bc5a670",
+      "posterSHA256": "2f7c4d56e61bc611daf4653df92f78dea2974560f7aeb73da961e658659a03be"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-golden-weekend",
+      "videoBytes": 220095,
+      "posterBytes": 39551,
+      "videoSHA256": "611eda00d579e8f45bf799a3d0fdf28db49bd412367cd8a70216933474a84f6e",
+      "posterSHA256": "8cde984d6b37ac3f8d0d0736c851afdcfb9a79d6d8b2af7bfc71f7f01dc5fda6"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-signal-soul",
+      "videoBytes": 218685,
+      "posterBytes": 41477,
+      "videoSHA256": "8d060d07ad02af826e07666a4e326a9faca22de4269ed0ada040226f7113fad9",
+      "posterSHA256": "984056fcc30b939a7c11d6741bb22f5bfdf68dbd415b457786d654036953c31b"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-dinner-at-eight",
+      "videoBytes": 140127,
+      "posterBytes": 41972,
+      "videoSHA256": "ce202c4631b2320c1abc75c630f2f37921afc46aeac7f227e993c9bc07105f1d",
+      "posterSHA256": "2dbdd5d64c2315caa063c662c7a615ae2420221fd6ba3c0b6a326a95bd5a7010"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-sunday-table",
+      "videoBytes": 154414,
+      "posterBytes": 49874,
+      "videoSHA256": "b7b7b591a2e5d593e615c3caa95a689c6f936e46a5acde5860b64da11e609cd1",
+      "posterSHA256": "657b6451f9d4edb5095fc10f774db5cb83e172947c05c1b793cf6cd92bc80170"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-midnight-wishes",
+      "videoBytes": 111837,
+      "posterBytes": 41408,
+      "videoSHA256": "57c6ec988fc2b1aecd7794253b4939063a72cc0e119ec4d3b5a47bbe21b70b7a",
+      "posterSHA256": "e72643eff0284d3daedf66f4aa1709b1001a47944b62cfe29dfe4b6f66894ed3"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-after-hours",
+      "videoBytes": 112247,
+      "posterBytes": 31437,
+      "videoSHA256": "84839cc14ac3f293c0db6745c111906ccac7e5741b57e205c5c476c4c3eb3c71",
+      "posterSHA256": "125662ee2542d917cb76edfa76e4539ceecd244b8b24f223ad2c5573a42a0314"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-love-letters",
+      "videoBytes": 204365,
+      "posterBytes": 46847,
+      "videoSHA256": "555c87aaf1cd73046dec69028742a57510b2ff5cd79e9ea6e7b0871f25cdebd3",
+      "posterSHA256": "bc6895d8ea3f5532f08acfa80f8609d5a6ea6bc2fcc31d4542fb9c6c8ecfeee9"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-off-duty",
+      "videoBytes": 101945,
+      "posterBytes": 38455,
+      "videoSHA256": "0df3359b173c42e8830395d894258513aa8dfe277f0ac1683c19a687eeac1949",
+      "posterSHA256": "994e8d1e5e4fd47b802cc989157bb8cd7760cc25b76638aa3e3e9ca6e54455c0"
+    },
+    {
+      "id": "reel-r7-business-moodboard-city-geometry",
+      "videoBytes": 58907,
+      "posterBytes": 42819,
+      "videoSHA256": "118a36d04df18a5c6ace3af17d3823ad518e407e7feaf16841e82bfdb2441859",
+      "posterSHA256": "1ca2106f46e9620edc6b178b900edb7941f54374da3deb90299d2e9c7c3f5d69"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-paper-hearts",
+      "videoBytes": 212963,
+      "posterBytes": 60501,
+      "videoSHA256": "7aaf0cad72a1c06c7f8341ea423e7359179fff8a5ff10c968b78fa32f79b15f1",
+      "posterSHA256": "86f901fbc8b1b20560f6fcd3ba5780c90371b781900231f791fb02c6960422f5"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-the-long-way",
+      "videoBytes": 153640,
+      "posterBytes": 64976,
+      "videoSHA256": "b367f333a626c2a2bd683dc06874e970162779617bae919c2348015951bc1086",
+      "posterSHA256": "719e98ec9b8f95553b9a295965aef1c6de1dfe27c6673de8434dfece5e64c1f1"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-saltwater-diary",
+      "videoBytes": 99948,
+      "posterBytes": 40354,
+      "videoSHA256": "7c5443e584dd95dcff2b3c67cb276a2c8b64e068c562115d51bc960a4d9c29a6",
+      "posterSHA256": "c0625484bfe696280322db46bee9928b780c716d157d0a1c061b6bd3a798904b"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-studio-studies",
+      "videoBytes": 84600,
+      "posterBytes": 35328,
+      "videoSHA256": "f87f83b758e574391518e1912f386ff57ba97f5f950ccecee592dcf2590fd04d",
+      "posterSHA256": "bfc9fefa273a054921f282df4f1f057beca32864867397170ff582b864c3816e"
+    },
+    {
+      "id": "reel-r7-calendar12-months-everyday-rituals",
+      "videoBytes": 129729,
+      "posterBytes": 51325,
+      "videoSHA256": "4bf910d7ccb2bf46144cd5e3d9a8bf40d623b234fb28ed3369db56494fee5666",
+      "posterSHA256": "94cea672a4485de04bf265539df4cd92f9f166357685130f0926d81678e7810a"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-collected-moments",
+      "videoBytes": 118116,
+      "posterBytes": 25327,
+      "videoSHA256": "4c3c185ccc35c3ad54a76355c04066eb604ad693965fa594496115a7b05391ca",
+      "posterSHA256": "91ec8bdcaf1148e2036a79ffea2f6d4ef687a7fe5e8a64ffd8d91dd3b23afba3"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-less-but-better",
+      "videoBytes": 166863,
+      "posterBytes": 58312,
+      "videoSHA256": "a709801afb46115c0cb96cb388da5570410eccbe14e5d04e9d5f6ec0ed6a5602",
+      "posterSHA256": "5d94f1fb1d3878fd83d066b6d9a0c2ee688c4679f22e8c6fc99f5521b4ee9584"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-poetry-in-motion",
+      "videoBytes": 200681,
+      "posterBytes": 41344,
+      "videoSHA256": "c4d56ce14f7ef3fbe7371cd5f89c4e3117b5408c77abdd54350b6514001fa28d",
+      "posterSHA256": "999ad88c58e3b060a530ba26e38a6e1040f6256a378712ac9c0823777f9e86e1"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-new-collection",
+      "videoBytes": 119634,
+      "posterBytes": 47200,
+      "videoSHA256": "9a55c206798f21c0f4e2caa12bfac5f03d7a090a25c905609e22fb9f7a4ceb79",
+      "posterSHA256": "36be06e2b3b0f967ce53a78ee7474e4b0129289f513955f8e89439f043f3c070"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-slow-mornings",
+      "videoBytes": 83574,
+      "posterBytes": 38735,
+      "videoSHA256": "9422e651a4296bd406dc5c62774ae00e9bc0e8677977357d826a3172f31dffbe",
+      "posterSHA256": "fbeb6906ed69d0509a0eea8d2e7898e3cbd8794cbcada30d6b3315eb4aacb1b6"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-a-year-in-bloom",
+      "videoBytes": 138035,
+      "posterBytes": 45805,
+      "videoSHA256": "cf5f6f397f006aebd7b091198d0fd08754b47b22871e0dcbbd0f028b3c7fac5b",
+      "posterSHA256": "7f307e9394038915036f3ba12c0e639b49852163969f50979bfd7a6f0f0820fa"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-soft-december",
+      "videoBytes": 168294,
+      "posterBytes": 49795,
+      "videoSHA256": "8d15f3b1f680b3314f570cf80692b791eaedbb84344b4ef6d6e9f734c1b378b0",
+      "posterSHA256": "5a298e6c6baf5b68281f1b98fb27bde3aebd8af534a021a55d71b3817cf43d15"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-golden-weekend",
+      "videoBytes": 189474,
+      "posterBytes": 39374,
+      "videoSHA256": "ff005ba00e323c781303c06ae0e09d1294ea26926a97f8058e34e5bb72800a43",
+      "posterSHA256": "130efe6ee0dd10af25fe284462378a162e64f34ea08638fa88915eb81b681713"
+    },
+    {
+      "id": "reel-r7-business-moodboard-signal-soul",
+      "videoBytes": 165641,
+      "posterBytes": 41567,
+      "videoSHA256": "0d801875a58658c7d61f511a42b308ac7cd777b651157e878713bbc0bcb885b9",
+      "posterSHA256": "512f411bef6ee707cf04aadec9d48a735b2807be8f85798f21597d7db0ebe828"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-dinner-at-eight",
+      "videoBytes": 94084,
+      "posterBytes": 41159,
+      "videoSHA256": "950aa7deb1f772ac465ee41a028f9e3aad70450bab905ec84c7fc76447be52b9",
+      "posterSHA256": "88f359ef95fa8c00fcec7987c2e4b545981cb3864d3e0cecd8e8457af5c5fd9c"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-sunday-table",
+      "videoBytes": 200030,
+      "posterBytes": 41174,
+      "videoSHA256": "99683cee1ef177fccc62d082597def8cdee1e51c0b56be1e90388b2de99d932e",
+      "posterSHA256": "723a5328ecbb5e1ca9e6b413d61a242d68c226658ba351ac61c6d32065314f34"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-after-hours",
+      "videoBytes": 111445,
+      "posterBytes": 29730,
+      "videoSHA256": "d5d93d9457598aa8c75317994deedcbe5bb66d80484a777aaae46144b5e2af37",
+      "posterSHA256": "d6e046c9d85759b390a75c00a9ec896f9aea88a8064deffff3df9d1b04be35c6"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-love-letters",
+      "videoBytes": 172020,
+      "posterBytes": 30402,
+      "videoSHA256": "412d3d5cf275538fed39b4b0829275c3c4b16f8b9b4f7164cbb7611107cfd314",
+      "posterSHA256": "231aa0f833f81f125422f5bb4d20ad0671482f79af548896fe9f8e2f4a335921"
+    },
+    {
+      "id": "reel-r7-calendar12-months-off-duty",
+      "videoBytes": 118561,
+      "posterBytes": 48776,
+      "videoSHA256": "ee1f0d0da6effd8f1d0a742eda2b2351e8653dab5af5aa00bc06e3c1547cc307",
+      "posterSHA256": "16a991cf54b2c081569db61111367cc5329bb1b793bf44debbe7a8028ba4a510"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-city-geometry",
+      "videoBytes": 101964,
+      "posterBytes": 40815,
+      "videoSHA256": "2669c992ffe19a116e4a54757351a4ccee5c4cfc2ee5e80b98ba7dd34ba899da",
+      "posterSHA256": "ecfb8835af7fb79c1152220aafe8576f2f23bd2e5ab020cab254582566cc1d02"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-paper-hearts",
+      "videoBytes": 220861,
+      "posterBytes": 45295,
+      "videoSHA256": "99f19c6e5aa435437f7a7272be6ffb2bd4e99d15c9f3e67c59201c733795788c",
+      "posterSHA256": "43545df5f9650e38e87670afcf84f4003031d32e53015039c56d663be6446e9a"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-the-long-way",
+      "videoBytes": 198760,
+      "posterBytes": 65754,
+      "videoSHA256": "0be03655543397c7218eac5a08f62a734de9dd82e26253111d8374e134ddcd01",
+      "posterSHA256": "693c753d3cd633e6087bb941c6f08632276a57efd39faa2c72f1f162d7011ca3"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-your-own-pace",
+      "videoBytes": 200104,
+      "posterBytes": 62601,
+      "videoSHA256": "ff1edc9636e4465aadc6ef55897a0f737f6a52fe31edff21a1ea550fd2d75fd1",
+      "posterSHA256": "8ae764c7cdb656a862b7dbb8191183915fd92b28f0ce7a6b8fe525e0f59fdcbf"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-saltwater-diary",
+      "videoBytes": 106201,
+      "posterBytes": 37746,
+      "videoSHA256": "b7ad75fa89d87f5cde439959e7010573eec0f9db0f4f4dee191a267626ed493b",
+      "posterSHA256": "4aeb6b3ed002015c9413e885f06a0ef6f952968b82a2014d46d78db9eef5266e"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-studio-studies",
+      "videoBytes": 85531,
+      "posterBytes": 35981,
+      "videoSHA256": "d58d28e21a78533a763644d909e85d3003551578d02886bd56dccbfd1da46188",
+      "posterSHA256": "3db5eb368d3d5ea95810bb5fbe397815b85f1b9e8b67e5645c33e727c6cd982e"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-everyday-rituals",
+      "videoBytes": 158026,
+      "posterBytes": 56143,
+      "videoSHA256": "973044138983194293d30b2795ecf9d2a13783e8734e1280f7c13f31a8e98b21",
+      "posterSHA256": "e565ae0bccb100c0659171033d64d9e18d2d388d2abe429eef1a753ecb4c66cd"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-collected-moments",
+      "videoBytes": 102094,
+      "posterBytes": 27593,
+      "videoSHA256": "5a480baa9489b75a61368680da46dbcf5464f13654a503f63b625e6aef9a1192",
+      "posterSHA256": "4bd3066cfb60987e29fbd0f32bf48de2424f70788aa217d49dd62346aa6c41d4"
+    },
+    {
+      "id": "reel-r7-business-moodboard-less-but-better",
+      "videoBytes": 106010,
+      "posterBytes": 46536,
+      "videoSHA256": "78c770c205a64b59442765197b382c8a5f8a6d7d6b43f35f07c574a320bbe600",
+      "posterSHA256": "62e39c2bcf43ac9e002a8fc6c8eb46c528bee6e18e74b7895b91c05085fdce06"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-poetry-in-motion",
+      "videoBytes": 166736,
+      "posterBytes": 43867,
+      "videoSHA256": "f39944c49b93c36d9ddba9e49dcc32a13ee86dfeaa740dac01510adcd5694e0f",
+      "posterSHA256": "49494198a5a124462577b2a0179bb4384f0c98167f1809496a3162c4ebe863ab"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-new-collection",
+      "videoBytes": 124622,
+      "posterBytes": 34519,
+      "videoSHA256": "a4c5ff59dc7c0c24f7f854eb84d222120c715ca0a69c93d4e392edcd22a29a60",
+      "posterSHA256": "f066d005d92262332ebda8e9a27c834a7ba98efdc23960a95e1b238682aeb817"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-a-year-in-bloom",
+      "videoBytes": 152358,
+      "posterBytes": 37665,
+      "videoSHA256": "056bbdea6f951886d00e082c01aeb22b5931a333f89a2826601c11df1781a002",
+      "posterSHA256": "7a00cbc9e9e21ad51f1c588c5adebbd0ff0f63230aa9f206a70f9746b6f22690"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-soft-december",
+      "videoBytes": 177790,
+      "posterBytes": 21168,
+      "videoSHA256": "2ebc640c33a2300dcd4a704d77961d331f8d265b8f15173c4252a3c716b86bd0",
+      "posterSHA256": "e93a0237a8369d2c381e24e4c7e98a538be62adc9fcf7236d262d9ffca2fb44a"
+    },
+    {
+      "id": "reel-r7-calendar12-months-golden-weekend",
+      "videoBytes": 143603,
+      "posterBytes": 54610,
+      "videoSHA256": "570c00e3277a833a0f4c38313e685b6b3408081c3349b56f973198ca07205cd1",
+      "posterSHA256": "c9e131aaea62129711ce821b0f094764ec98a9624dd32d870718f9278efb17e0"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-signal-soul",
+      "videoBytes": 220296,
+      "posterBytes": 32490,
+      "videoSHA256": "4b8a6dc6b01d74398029a1e1ab0eecf91f028f9481298948f91f7200c3908e11",
+      "posterSHA256": "c9204d825d5d3a321b42a4d61349859dd8c398b3513e3c52578000164d0cfb5e"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-dinner-at-eight",
+      "videoBytes": 151052,
+      "posterBytes": 38598,
+      "videoSHA256": "ccab9ed7e1785ba71148da00c76e9041e0e46ed966b346049fcb52d98adc38af",
+      "posterSHA256": "e745b33852bca86651733afefd3c431a06e0c0d2f7c1e1df1abf460f30aa09ef"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-sunday-table",
+      "videoBytes": 144536,
+      "posterBytes": 36652,
+      "videoSHA256": "f005a2c0ee5289192d6da1959de3e2c53fd2893e17b232074f39aa65367f8288",
+      "posterSHA256": "146a066c58f5b8b29c8adb87f0a93dab0e021b3124855fb4a011190cfac40110"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-midnight-wishes",
+      "videoBytes": 107119,
+      "posterBytes": 46084,
+      "videoSHA256": "378c5933810ee9a407a0e5d350c4e6141de61e9a1be4b325951878761ee8e01f",
+      "posterSHA256": "c42272d009c97f88f346e0a8f0862765fc12d4d834b887195e84353b1f4cf531"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-after-hours",
+      "videoBytes": 114533,
+      "posterBytes": 41452,
+      "videoSHA256": "3842fb5dc377702a9df94e4037a8c2f3d950064ab46fd0f2892a0b6b45123e78",
+      "posterSHA256": "08b0d02b653a917a7517b228c5e9cb8df9dfac1de1653f40aab0381f7f12c5f6"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-love-letters",
+      "videoBytes": 148444,
+      "posterBytes": 36292,
+      "videoSHA256": "b0de0b0d66c04b77d5f883ca90c683488c4e0e1f96d9d3cadc8474ae7ea3b35e",
+      "posterSHA256": "b0f9e34c9202413823ed42549dfc58064cdeb18776c758f207be660f36d01cfb"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-off-duty",
+      "videoBytes": 126568,
+      "posterBytes": 50549,
+      "videoSHA256": "994f4f69960dd4989335430dbd5a3cd3c43cc44cdd79e6b3a9968247fb18e4c2",
+      "posterSHA256": "d8cbeca1e2021a921ba93bbe234614b6d511e8b4734bb9536dfc70ea23f9131a"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-city-geometry",
+      "videoBytes": 79099,
+      "posterBytes": 39299,
+      "videoSHA256": "ab4d06ef7a20e07cfc3e67934f1b198463c49cd9d144488902ff6ec77e389ed1",
+      "posterSHA256": "d9c4538988d2576064876dd5b2bcb64bfec63e7e8b91f52745c9aaea57e74cb9"
+    },
+    {
+      "id": "reel-r7-business-moodboard-paper-hearts",
+      "videoBytes": 190559,
+      "posterBytes": 43158,
+      "videoSHA256": "9a2310b63ab26ad5007976ba0d597541b7cc6119e944dc60e2ad1584ad3d7122",
+      "posterSHA256": "a22601dc49605e248333bc1c48f4371ae032bc93f0fe7f8fe39af755a8179cae"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-the-long-way",
+      "videoBytes": 140179,
+      "posterBytes": 60265,
+      "videoSHA256": "28648b6b9c9e702b78addefd2dc34a313027613c0b9eb9819c0a9594a6bd4d90",
+      "posterSHA256": "602c21d436482365abcc08ffd67b35fb3c623e42e83b4a2644934991cea0091b"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-your-own-pace",
+      "videoBytes": 221177,
+      "posterBytes": 50552,
+      "videoSHA256": "c0645e44b6c20b39917e5ba91f98219d35f8509bf61f1a5ef83526979663a572",
+      "posterSHA256": "b982baf220efc7198bbb0fafaa8ab0dbf2c91578c4a9f4e41586be30dbc2d684"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-studio-studies",
+      "videoBytes": 86602,
+      "posterBytes": 29350,
+      "videoSHA256": "589c4a1c56587dfe6002656a6ed5416b7fdd9e4d86fd6bcae8a699e4ab2acd10",
+      "posterSHA256": "c4b529dc5f9efd61a140dab8866b2659688bea3d352f592910ad992ccef30f35"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-everyday-rituals",
+      "videoBytes": 162273,
+      "posterBytes": 41562,
+      "videoSHA256": "01f68d1dc259dcb92007046fb474695297cb8a5574213ac2106793836ef9d82e",
+      "posterSHA256": "3a550fcab73b94abd9e15aa45441b09c067db5fbea8ed06217c6ebe061f16055"
+    },
+    {
+      "id": "reel-r7-calendar12-months-collected-moments",
+      "videoBytes": 150207,
+      "posterBytes": 49034,
+      "videoSHA256": "5b1ac7c5315f872833f7fe3d569626221486121ae40d99c9073ecffa42f66374",
+      "posterSHA256": "1e173348204294961873f0000a40f699a145e0e9c59ecf51c10388d9540c4784"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-less-but-better",
+      "videoBytes": 134665,
+      "posterBytes": 47286,
+      "videoSHA256": "68c34214bfb08d6921f9eeb158e1bb1933e3aafbd93ea5813effdea8174e571b",
+      "posterSHA256": "780b6b3b7b1f73d9e70cabfff0cf327904499830afe8d19fe2d6b6764e93d6e3"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-poetry-in-motion",
+      "videoBytes": 217264,
+      "posterBytes": 40728,
+      "videoSHA256": "5d88d87f084cf1cee4401e38bab8d1648208198d2f036156fa9452b7b41dc27b",
+      "posterSHA256": "29fcf1ab4eea24c78dece8582f4f0fec354061db8594e94cb5011045a4714972"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-new-collection",
+      "videoBytes": 131468,
+      "posterBytes": 43761,
+      "videoSHA256": "cc54715202f5531e549709449c5486140707b90f5c053dcb6253cecc9b89fcec",
+      "posterSHA256": "566901386ada5eecd63bca666b4787121c7873053a3ff0d43a1c53af48822361"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-slow-mornings",
+      "videoBytes": 81128,
+      "posterBytes": 51189,
+      "videoSHA256": "c3702a3f36808eedaddf44548305caec1906a4f33733379e5bf85e6022372b47",
+      "posterSHA256": "3e54b24b5c22fc7b1caa82869e124b23671862850039fc43b56df02deafda23a"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-a-year-in-bloom",
+      "videoBytes": 142156,
+      "posterBytes": 47885,
+      "videoSHA256": "94a94c32ac12f4f7770bb298e1996ff1f3d2185b526826bba9aaef6ed21699cd",
+      "posterSHA256": "cf860194d3e3ac2810d14d410145b4c01b22faae5f5e444bb17aa83e5afc3d58"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-soft-december",
+      "videoBytes": 128630,
+      "posterBytes": 33883,
+      "videoSHA256": "64b2a206d880f2cf531b4e1ea443cee44db375c028fa1dd66c13fd435b3beb17",
+      "posterSHA256": "0393645fbf20ce52a9f5d3f2b8ba9d5e560edcc11471db0e71d91d19956afc91"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-golden-weekend",
+      "videoBytes": 176331,
+      "posterBytes": 60103,
+      "videoSHA256": "73b51be99eafd5a78d7f5326a06bc8fbe361bb2c366073f4a45dfda11eadfea4",
+      "posterSHA256": "d3b69698eb3e569fed79871b6b5df9a24ae3f3259239482377f601659676160c"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-signal-soul",
+      "videoBytes": 193828,
+      "posterBytes": 31803,
+      "videoSHA256": "91bf8345263ae794d912a17967c83a793e4a7bcdfc4638fa3de88f267d113101",
+      "posterSHA256": "637c1bb878d561d46f658a9ea05b5cf6e268af11de05287dee161c4401a09bdb"
+    },
+    {
+      "id": "reel-r7-business-moodboard-dinner-at-eight",
+      "videoBytes": 82993,
+      "posterBytes": 38112,
+      "videoSHA256": "8285d31ac5907032c2a1dfdbbcb6dd7a9c441b0eee963e43229ac4b2e4ac6d6c",
+      "posterSHA256": "68c0572157b30e0d36f628750e3fb8abeb913215ddc4958193c9a2b22240519c"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-sunday-table",
+      "videoBytes": 101592,
+      "posterBytes": 49340,
+      "videoSHA256": "460a4dc659fea7c81212301bdf977e340c195fc606db905733b4075b203cdaf3",
+      "posterSHA256": "f6e38d64170ab66428e99d6d4bb983e26d54fe24b9cb5db78cf44d239b51cf07"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-midnight-wishes",
+      "videoBytes": 135075,
+      "posterBytes": 32897,
+      "videoSHA256": "c05358635d0f2b66ff285be6df31597aec4033bc9107fe0f32704d4fb128c5ae",
+      "posterSHA256": "4b39de657e583c5bf56bd278700a9fcecd2e2d9d5ec2b84b6638f7faadefe9da"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-love-letters",
+      "videoBytes": 144351,
+      "posterBytes": 30512,
+      "videoSHA256": "84b5a3821107395085ad15f9abb0b9c9f53b500a86ed3d8ad62ff34c9dcaa8e9",
+      "posterSHA256": "ca2b7e976ce45c17ed3546455e5d6218ce178a337c9e94d85738723e1f94b717"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-off-duty",
+      "videoBytes": 128464,
+      "posterBytes": 23107,
+      "videoSHA256": "3b7743b006b0dc6c6b25f718f8c272b23e35c94d3fcd84938567bac41eb68abc",
+      "posterSHA256": "4158309843685786298f50a5b42f35fa9b1b2f016162afcbc666014d95edd19e"
+    },
+    {
+      "id": "reel-r7-calendar12-months-city-geometry",
+      "videoBytes": 80825,
+      "posterBytes": 45291,
+      "videoSHA256": "180d5c80000ba603850e927e9b9842696256322ca00ee44eb94c863b735f774c",
+      "posterSHA256": "3039070b61e2048064352b92c49678e9081f7f67f2f28c1b49e14482f10d3339"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-paper-hearts",
+      "videoBytes": 219811,
+      "posterBytes": 29337,
+      "videoSHA256": "32cb66e65a362988807a90358c71cc6d185eed7130b08ff6aaa355388149b31d",
+      "posterSHA256": "4095663a60be500aec8bbc4bb1db8e8722d51868e509a1fd33b8ff898e64a163"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-the-long-way",
+      "videoBytes": 156229,
+      "posterBytes": 70998,
+      "videoSHA256": "9ab68dba17d24e0764a3d70224d09abb8193087cb78c88460ee0a225b52eb52d",
+      "posterSHA256": "f0f1245d5301450d78b6c5cb7cdb99dcd990d192718accf55d75cfbd49211910"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-your-own-pace",
+      "videoBytes": 216261,
+      "posterBytes": 46256,
+      "videoSHA256": "8a9cf39c819ebb5f3cb84c220e50108b6e678598306abe3acc3f6af50a7fe3f7",
+      "posterSHA256": "6ba6a7d75615fe97156a1901446952efe23a876c1dc085b174960ddbe7dd1e28"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-saltwater-diary",
+      "videoBytes": 127961,
+      "posterBytes": 60960,
+      "videoSHA256": "871a1b6332b9492954525fd594760908ab80778006de61a378395868cb334fae",
+      "posterSHA256": "f640610db812a61abd38ca178507d7a5335132ab0a33c663662a2da4631647fa"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-studio-studies",
+      "videoBytes": 94728,
+      "posterBytes": 40386,
+      "videoSHA256": "ab48c10084bce43d734338f33d16b9ff3bdaa2d00689d0113809bb4224dc6221",
+      "posterSHA256": "8345be216240477503287c68ae91497ad48d99ecebef1fa85b5e81df15ad98e4"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-everyday-rituals",
+      "videoBytes": 152974,
+      "posterBytes": 44274,
+      "videoSHA256": "8947aed7992514e005968705ae8628d397ebb6770005fe5c8898fff3fcc75cca",
+      "posterSHA256": "b5b8b5d60ac7b905f1414638482105203ca0ea0559913eb5d6ae52f83409ac43"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-collected-moments",
+      "videoBytes": 148835,
+      "posterBytes": 44720,
+      "videoSHA256": "1af5f2acf6975941aa161c8a8ee0170325b9775de03a64592f3f932cc3f184e5",
+      "posterSHA256": "64d12f14dd468b98ee291e02cbb983bd263d48cdb0286129d13f0c00b8881b4b"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-less-but-better",
+      "videoBytes": 97886,
+      "posterBytes": 46333,
+      "videoSHA256": "88e72cf21b9042af770b3f1004bba425cba9dbf2aaab32e114dab3102b50907b",
+      "posterSHA256": "bf3d7d12bf0d27a86b4564d571d6b2e27869cdd5a9de89d3ca9771bba3e52dd6"
+    },
+    {
+      "id": "reel-r7-business-moodboard-poetry-in-motion",
+      "videoBytes": 125161,
+      "posterBytes": 37720,
+      "videoSHA256": "ec8737e72e49840325055f053146433ca2a0f63d4af62e1eb4c601de6d0cab5a",
+      "posterSHA256": "f580973a2f8e2a2d2bb3e44c50239d758d0ef78a9e54e3a6b73c197edb0acbdc"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-new-collection",
+      "videoBytes": 86157,
+      "posterBytes": 42918,
+      "videoSHA256": "4951bbc6b0c043f81433809a5f4000214e9bfda66d3ff1ccf23c6727021584a5",
+      "posterSHA256": "7243d1ade5d13ffd82124b44c66328ab0215733a65ec43365656623f1a7f22d4"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-slow-mornings",
+      "videoBytes": 95855,
+      "posterBytes": 38413,
+      "videoSHA256": "3217a21ce91e01b418500a0f397a0134b59b4e9ba3a23d15440173a48b129785",
+      "posterSHA256": "f5996af1650cc11a2815cba4e0c2459d829f86fbf9fd2b5df7f30247efe59499"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-soft-december",
+      "videoBytes": 146260,
+      "posterBytes": 22955,
+      "videoSHA256": "ed40f6459c54caa4f708e62a3aaddaf773f704a3c03fd9d427f4f28448d6e527",
+      "posterSHA256": "0fae9fa07e8a37db4c70bbd3335d9b29d797fb463f9cb61e8571dcfd6489fc66"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-golden-weekend",
+      "videoBytes": 184640,
+      "posterBytes": 44294,
+      "videoSHA256": "f8b7dea04233d91cd15eb960dc464d64cafc9b9180770f57dd1234fd973164e2",
+      "posterSHA256": "fb4a305da344a65bc8e5c4a6ccdb176d477c4c63a19a21f394e1e7f163f9a2dd"
+    },
+    {
+      "id": "reel-r7-calendar12-months-signal-soul",
+      "videoBytes": 146727,
+      "posterBytes": 54436,
+      "videoSHA256": "84916e369ce728891d42529094cfb0d1466f9812a194a2b2ff4c40c324d70558",
+      "posterSHA256": "ae34018a38a0b7a396422a0e5c6f2b9961f88df6958be79733aaa0a65d8b146f"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-dinner-at-eight",
+      "videoBytes": 128446,
+      "posterBytes": 30285,
+      "videoSHA256": "c204c8e99337e88d7cd63d7229517adba69d8278d611334edcb07dd541e5599a",
+      "posterSHA256": "47d590b24202ff62265dba6f036bc535c09dbc47cc95e1ed1f857860d6434256"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-sunday-table",
+      "videoBytes": 194593,
+      "posterBytes": 54125,
+      "videoSHA256": "930bc1c235e858c8efb147b3bb9d0117b69548fd4919943049c88629874b4f1a",
+      "posterSHA256": "bcbc3e97ce19588f0e01cb7d9c25c365d44e0d3ffd214834ef69bee47a6d3bf5"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-midnight-wishes",
+      "videoBytes": 134400,
+      "posterBytes": 44272,
+      "videoSHA256": "86cbf79d198e43c27c23c87feee7ffe11691a8855614f18e9e3a41665f955df2",
+      "posterSHA256": "677c43221d5aab312d0e8cab2f28e25afcb1c14812f6dc19edbc380fee056601"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-after-hours",
+      "videoBytes": 125188,
+      "posterBytes": 50715,
+      "videoSHA256": "0f13018310a753b43b0bf7c98b77dd7db2b3f5cdad377772c1ccb04f4450295a",
+      "posterSHA256": "8c2b0283f6f04ffe22dd31c75646611440782d43657f1792f59d1e613ba5945a"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-love-letters",
+      "videoBytes": 141544,
+      "posterBytes": 40266,
+      "videoSHA256": "2baee4ca47ff32b2b3abef3ad2e17e4f460c419d35e6ec7d0fb755f0f377709c",
+      "posterSHA256": "b54d7480b9f3ec33ef1187dacf712da1caea9e42b6ba2fd8856311a784246080"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-off-duty",
+      "videoBytes": 112527,
+      "posterBytes": 38240,
+      "videoSHA256": "c746e18d8294b913fc9e69da52e80fd95d2636da55de96917b2be803f4fc40d5",
+      "posterSHA256": "c09f42277b9dc89f43ff5dceea9c0dfe6ce4fabd1e17a3c2f5137511658371ee"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-city-geometry",
+      "videoBytes": 70558,
+      "posterBytes": 47748,
+      "videoSHA256": "63f7cb5e645dc9c134b27ff67843c72fc56fd177932e98502513877e07e27f59",
+      "posterSHA256": "10adc9aca2f5dd2f6d5efb4858e2846c63b34a81b8c002583aed8786b6ec78e1"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-paper-hearts",
+      "videoBytes": 212778,
+      "posterBytes": 31073,
+      "videoSHA256": "bab357512ade067724184404b2692cae81db67f8e8de5ce164fb1e4cd4aa7da3",
+      "posterSHA256": "219f8cb0967093c0d774a357788a46186b99b050e751f0518759f557d6ecbe8c"
+    },
+    {
+      "id": "reel-r7-business-moodboard-the-long-way",
+      "videoBytes": 83111,
+      "posterBytes": 50603,
+      "videoSHA256": "9cdcbf0cb7d33f81fcb0659cd1e55ffc673ee40ff017dbf7b9c3e3bcacafe8b2",
+      "posterSHA256": "0490bdb577b68574f49bdd3c227dc71a94d3f9623a6fbe9dea4784f4df278990"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-your-own-pace",
+      "videoBytes": 183840,
+      "posterBytes": 57274,
+      "videoSHA256": "c66613a1a7deec3f4407a249fdf8760b49915c20b061de4b1dac6ed20b20c7a2",
+      "posterSHA256": "7d7d6a26bcecfda52cc0fc714d4cb458b805757252eb576b8135c13b9c4ac7ae"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-saltwater-diary",
+      "videoBytes": 147210,
+      "posterBytes": 48198,
+      "videoSHA256": "86bdc82f849632fd4ede75aa21c81447ce20dfc55fe27fa999d57be1ef22ff55",
+      "posterSHA256": "f063f110feb809bab61f9c6ef828794df8f2f5a4d7e99d794f02bc04a6539c6d"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-everyday-rituals",
+      "videoBytes": 129385,
+      "posterBytes": 35120,
+      "videoSHA256": "7cda6f24ff6bea3d918859e103866fef9fdbe1c442242ce66ea5e6b6c7560c67",
+      "posterSHA256": "4c3483fa6045352b73fac3a7943350112a0fff491538a6e5080e0fc57981e2a2"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-collected-moments",
+      "videoBytes": 182164,
+      "posterBytes": 47016,
+      "videoSHA256": "c001db62a220f6f8a2ba8f6497934e000f2e74b42845e0985a8276904011e5dc",
+      "posterSHA256": "aedbf3807cfe4f51a5d596b8a66870fe919db51fa686b31c83752f898daed112"
+    },
+    {
+      "id": "reel-r7-calendar12-months-less-but-better",
+      "videoBytes": 121499,
+      "posterBytes": 47846,
+      "videoSHA256": "0357af1c538adda8edfa3653f78aa241dbcc5c81cfd8bf31fc2f72e18d661a78",
+      "posterSHA256": "4c59a25462a1eb60104bb82a6cb268a9f30e5508f0d35f4318b69816458d268f"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-poetry-in-motion",
+      "videoBytes": 177512,
+      "posterBytes": 30922,
+      "videoSHA256": "c573fa59032f82e7ec043b6ffe768da202a9539b57ee73be2e92fe090ce43281",
+      "posterSHA256": "0afa482a128f8891a021d15490c8aca0e1c00e0a4577a24ee17d7bbaab7768d4"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-new-collection",
+      "videoBytes": 143914,
+      "posterBytes": 46560,
+      "videoSHA256": "f03fb416827230ad9ba5390b78cb45e61e0a5fdda9d371cea40754d21db44f90",
+      "posterSHA256": "78749efea63cae52e7232b3ad4ff40e616c18114ea8dd138adf2b462debea6e3"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-slow-mornings",
+      "videoBytes": 105678,
+      "posterBytes": 42970,
+      "videoSHA256": "c1267f265bbe94f834c1e513856a0cdb65bae3d80b008b1c6c753c8e98d20803",
+      "posterSHA256": "01bcd3a6b5a59d3e82e60cd6c7cd92e51e59b898745036e0244278407b5f7ce6"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-a-year-in-bloom",
+      "videoBytes": 175060,
+      "posterBytes": 64722,
+      "videoSHA256": "4f7f8990b80b6877f8faa997c6d56ce933319785c800f45516c6e92278b08ebf",
+      "posterSHA256": "7899383bb32459777a91b9a163954a447c25f953be8eec4cbf3b915f933ca124"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-soft-december",
+      "videoBytes": 167087,
+      "posterBytes": 44696,
+      "videoSHA256": "aacd6d33195ceb5b62e9ede9b2fb4a64bf541f17ea3ffccd3f94c8730c760e1a",
+      "posterSHA256": "ea52becba622d80b5b5f6f80d696a291d5ae41668ceef62c9346d0f77eccb87b"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-golden-weekend",
+      "videoBytes": 148671,
+      "posterBytes": 44813,
+      "videoSHA256": "d0b30d9ec7d25813722028ae4964f468cc5b1e048a72dd13ad36ec6653ba678d",
+      "posterSHA256": "60e3b545f8de3982b7be4477eb168075d2e8300ce317d0617b8707c8dcc40e43"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-signal-soul",
+      "videoBytes": 194080,
+      "posterBytes": 49094,
+      "videoSHA256": "6de6c91427d2f73807fe9d498426a4a26c78a1924974b5f122a1d4e1d3a8d193",
+      "posterSHA256": "248442bcf60ab39844e9adfdd6fe910bf385f5fc2ba1ef42a167c2d4e3c15e2e"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-dinner-at-eight",
+      "videoBytes": 105127,
+      "posterBytes": 31186,
+      "videoSHA256": "090e28c082b2014b8398c3e0d4dbf0230d3c5e01b9db0fa3777c14ecdd544ecb",
+      "posterSHA256": "260464109c53a7f50e6b60288654e08c31aaa7f5fba854402313d3e70a63b1db"
+    },
+    {
+      "id": "reel-r7-business-moodboard-sunday-table",
+      "videoBytes": 84523,
+      "posterBytes": 43705,
+      "videoSHA256": "fc5cdcfa1439ce79e72d55e716fb9b5f1a2ac9a8764a17daf9f64c5d6ed43e1c",
+      "posterSHA256": "5036eaf56bb73cce41e268037e21a9d5b291876164408b23702350aee9296737"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-midnight-wishes",
+      "videoBytes": 106855,
+      "posterBytes": 46836,
+      "videoSHA256": "0ecec0c4d0decf132286e70488dd6fbf254b16346d568ca0b51edae493ca96a7",
+      "posterSHA256": "76faf556d30cd2319052dbf1edfbd05da07570edb604295195afb8e68b04271c"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-after-hours",
+      "videoBytes": 103836,
+      "posterBytes": 42180,
+      "videoSHA256": "379141eb6a110a361ad9a5df9bb33165709f118ffef386c40d0ba093ac15cdd0",
+      "posterSHA256": "c389f822d2b0f39cd2585a324ee4b8987bb7b5c3c23c9e66b4339d4b4fa73728"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-off-duty",
+      "videoBytes": 108006,
+      "posterBytes": 25225,
+      "videoSHA256": "661e91fe016eadd11c6b4ad2c60abc234c158b71c659d0cf74c9620272cdcfb8",
+      "posterSHA256": "1d8bd49ddf679db4f3858ab47fa110f512ca8914183cb8851d3f4c4e879d7eba"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-city-geometry",
+      "videoBytes": 93329,
+      "posterBytes": 30044,
+      "videoSHA256": "7d4f9836d60c28451f0b7c1950c44484f677f0c2d011890e8028e38ee7a7a602",
+      "posterSHA256": "587a29f0b327d6a46415e6bd215ae2dc4ad112f116ba668d692622cf5e1e1f82"
+    },
+    {
+      "id": "reel-r7-calendar12-months-paper-hearts",
+      "videoBytes": 180978,
+      "posterBytes": 56343,
+      "videoSHA256": "5cceee0ae4bdb51fb5f49a93f0fca38730496386e10970041d7abb0dd87dbaad",
+      "posterSHA256": "98a446bd92a98822810d90e316157e5240425af188cc09347f2f71976c0755d1"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-the-long-way",
+      "videoBytes": 133483,
+      "posterBytes": 63959,
+      "videoSHA256": "28617e614f648929578a9d947214e94ab285adda705b93bfb5407b519fe6a2bd",
+      "posterSHA256": "c1e563ec9b986bf789efac4a64347fcca72d2f918ba5604620333fbac91cef14"
+    },
+    {
+      "id": "reel-r7-cutout-kinetic-pop-your-own-pace",
+      "videoBytes": 212704,
+      "posterBytes": 62755,
+      "videoSHA256": "caae6ced6dae1a03cfd60568063b27d952e99a6a480e3f7c0ff60956f2472d7c",
+      "posterSHA256": "31adb3cb86d905346c2a1cb36a842465a8bfe94310eeaa9f60a8ceadd7fbac1d"
+    },
+    {
+      "id": "reel-r7-imessage-notes-stack-saltwater-diary",
+      "videoBytes": 154599,
+      "posterBytes": 65278,
+      "videoSHA256": "672bebe45d3d902b33dab73ec419d3289cb2ce43a2f6a64e191ea54eea891483",
+      "posterSHA256": "cd859d176f686a5e42cb95edf1ed7843b259900c69225e76b00eb4ead47cc3c6"
+    },
+    {
+      "id": "reel-r7-digital-core-o-s-studio-studies",
+      "videoBytes": 115807,
+      "posterBytes": 46427,
+      "videoSHA256": "73b8694739e8e4a1095aa4bfc99ab57d23fe9b293037ee573bd3c8afa695c2c1",
+      "posterSHA256": "383baabef81092dca5ae68bd450eb31efc1b6a7a4afc3c154b9dbb208a8fa1b5"
+    },
+    {
+      "id": "reel-r7-scrapbook-paperclip-everyday-rituals",
+      "videoBytes": 136184,
+      "posterBytes": 46013,
+      "videoSHA256": "393dff056ea2e659bed55b66f919fdbe7616b5a1e37a17ef1164e12abe9244c0",
+      "posterSHA256": "6c0872c071e46ca156e880e56b98aaf557224f3466e1f55e1663e6b4a8248898"
+    },
+    {
+      "id": "reel-r7-minimal-vertical-slits-collected-moments",
+      "videoBytes": 132502,
+      "posterBytes": 39878,
+      "videoSHA256": "17c7ad726f5f4959e21283323e85688330c90b1938ea24463cc0b33145ac7fd6",
+      "posterSHA256": "f47b0940aa701eccf084fe50daf883b24d0f302f651e04a8b6328e969387343f"
+    },
+    {
+      "id": "reel-r7-asymmetric-grid-less-but-better",
+      "videoBytes": 158003,
+      "posterBytes": 54298,
+      "videoSHA256": "c1e4928668f2ce415998ea7a805a115ac2c571237889c68cdcf93c57ef392dd5",
+      "posterSHA256": "686b3ba5f3beb3d6a0fe54385493007026a6f07545af38d05d0b6bbd0302f037"
+    },
+    {
+      "id": "reel-r7-giant-editorial-type-poetry-in-motion",
+      "videoBytes": 146156,
+      "posterBytes": 33374,
+      "videoSHA256": "33b88a0074d76a9d47d507a6e686dc5a0d2e34ad4dcf04e4c9343c9386cb60d7",
+      "posterSHA256": "cef9348f1193fac24ce259c5958ec1cc3ed5831fb06406edd0b21b119d61cc2d"
+    },
+    {
+      "id": "reel-r7-business-moodboard-new-collection",
+      "videoBytes": 71067,
+      "posterBytes": 41171,
+      "videoSHA256": "d759fb4202dfc8c9eb72db1d9f615c38d992c678c30499bdb185ca6b10983ae4",
+      "posterSHA256": "91c99034fc284a8aaa5f6d799886d8351995491f7ee944660703fd9e45486ecc"
+    },
+    {
+      "id": "reel-r7-window-pane-triptych-slow-mornings",
+      "videoBytes": 51090,
+      "posterBytes": 41123,
+      "videoSHA256": "cbe300b947b25024c6a461354131db39c8cbe80f41c515b6fc22f764cb721852",
+      "posterSHA256": "dac0c064ff2468b629b2f862bdc157525efeae78db2c160f7f26c33d1a476e20"
+    },
+    {
+      "id": "reel-r7-curved-spiral-text-a-year-in-bloom",
+      "videoBytes": 194747,
+      "posterBytes": 54286,
+      "videoSHA256": "b161d2b6acd028f797b14e02e8c06badb5b675fb954aa2bfabd7736b1dab6203",
+      "posterSHA256": "2b34a5b8f31161329837b9f7810b4f3e0482cab50bcd3ed4849798e58669db10"
+    },
+    {
+      "id": "reel-r7-white-gallery-pop-golden-weekend",
+      "videoBytes": 143854,
+      "posterBytes": 39490,
+      "videoSHA256": "d21c0e46091b54f879396840cec68cb8ae872a20576344018b67e1498d0ef2d2",
+      "posterSHA256": "09d5cc1e2b23b82e7a1ad733c40c8dd79b69dc21d8895a60c090188f6da87af1"
+    },
+    {
+      "id": "reel-r7-black-cinema-tile-signal-soul",
+      "videoBytes": 151478,
+      "posterBytes": 50635,
+      "videoSHA256": "cc5a0097b3e2363cac96d4876d79d47d30698dea54254588b10b20465a1b02ff",
+      "posterSHA256": "4018fc02c67b5249ed92fb2464ff7187ee46a3c7ea0989581cb43e2b0566a4f3"
+    },
+    {
+      "id": "reel-r7-calendar12-months-dinner-at-eight",
+      "videoBytes": 95092,
+      "posterBytes": 46933,
+      "videoSHA256": "6bbf7fcb75de97ff417dd1fa8beac226af7cdfb79d7a4f4408834e1f7f81a986",
+      "posterSHA256": "57725794a9c89d05fe840e2926f3c630befacac9ccaee8332fd4a9a5c8b7237f"
+    },
+    {
+      "id": "reel-r7-holiday-script-glow-sunday-table",
+      "videoBytes": 183128,
+      "posterBytes": 44006,
+      "videoSHA256": "a2acd802a6c60bcd4670e81e5f68663e269b3fec57904baca901d982e3f6952f",
+      "posterSHA256": "e10a82d555e62f2bd2624d22e28acaea932ee08a85988f1a1e25118d252425ed"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-midnight-wishes",
+      "videoBytes": 145826,
+      "posterBytes": 43784,
+      "videoSHA256": "b4d3f2c9e96c22bfed629bade350a49252bc8c7367dcffbe72770bb2fd461015",
+      "posterSHA256": "38d7cf64359592a902a8dbdaefc0df5c63b3b3ce47b60527895704c8aa53aad5"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-after-hours",
+      "videoBytes": 141396,
+      "posterBytes": 36538,
+      "videoSHA256": "3e327e9e52e3a01545e9c124e9bffd93d6f1822fe0c6a33d7e4ef44f910e2702",
+      "posterSHA256": "7b003274a78576f0122c9366ea58894804fb7d90a44813a98914be6581033ece"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-love-letters",
+      "videoBytes": 218914,
+      "posterBytes": 58629,
+      "videoSHA256": "534004e3badb08d7e7a38134f9e06d5a851e5fc0a83ac5899aec49719d197d80",
+      "posterSHA256": "fcba1e3f1ec75dc9c91309ddcf8b85b127b7756bac0b157678b38eaab570fa8a"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-off-duty",
+      "videoBytes": 118958,
+      "posterBytes": 45024,
+      "videoSHA256": "b6ba4352d14e03b6069afc04dfab258237b10d2c69c6923e8ded6692b968010e",
+      "posterSHA256": "6cfe4ee12b26d1d013bdf5e0f5458ffb7b1947b9f6b92d7c26aab686d321fae9"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-city-geometry",
+      "videoBytes": 72370,
+      "posterBytes": 34755,
+      "videoSHA256": "6c3b95e33fe6cfeae1f0441a6a0e44d0c69c3041350c5c4bb09aaa233eae2039",
+      "posterSHA256": "ec3b6ea8947175c4a34b63b77bf6bfce6ba82c51445a3293addc8bede70583a2"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-paper-hearts",
+      "videoBytes": 209094,
+      "posterBytes": 51599,
+      "videoSHA256": "f99c4ca0a50ce75d60820efbf641021df5f20fece741f52deb43e466b3164c02",
+      "posterSHA256": "ff470db7496cfde21b936f60ddb4e3fd5133f01b66ac7880a4b69fbee67bbc9a"
+    },
+    {
+      "id": "story-r7-giant-editorial-type-the-long-way",
+      "videoBytes": 106225,
+      "posterBytes": 59213,
+      "videoSHA256": "3ae00d259a62c8f9bc897bd8d96de34f5ceed0091e626320ef375c851fb692a7",
+      "posterSHA256": "ded46f760252302cf84fcfe1427584f7c22b8e491a89200ee358a49fac7faeb7"
+    },
+    {
+      "id": "story-r7-business-moodboard-your-own-pace",
+      "videoBytes": 153110,
+      "posterBytes": 49694,
+      "videoSHA256": "d659e8b7dd35bb0e3a36972536c172df58b281630b5559bf60fa7b9291e95e2d",
+      "posterSHA256": "92796214ff84e4de58d0210873da1f2439b938ba85996a23fbc285780d3d836c"
+    },
+    {
+      "id": "story-r7-window-pane-triptych-saltwater-diary",
+      "videoBytes": 197558,
+      "posterBytes": 48974,
+      "videoSHA256": "c2667af1f542fbb515afe3923a1ceb43ee09dfd2279031cd69df7f9787a3c4f5",
+      "posterSHA256": "41751e5a774c3dddae7ee6afbb2c66c8cb85c0279d43e1554f2b546122f0ef28"
+    },
+    {
+      "id": "story-r7-curved-spiral-text-studio-studies",
+      "videoBytes": 124184,
+      "posterBytes": 34194,
+      "videoSHA256": "198b3c297e1202c5f55b25df37efe4b11de1f26dbf5ba9f0a60412f8f6a12f79",
+      "posterSHA256": "efce83eba8f151a9fb92a16e133ed6c42e7c958fdb8144e120793a984a5fcd5e"
+    },
+    {
+      "id": "story-r7-white-gallery-pop-collected-moments",
+      "videoBytes": 144401,
+      "posterBytes": 37238,
+      "videoSHA256": "a0a1092b8a3257a85553f3d7e7fbc83893d07f2e7cab6d682819020c96819674",
+      "posterSHA256": "57f59a87781dbd655e8a5cd1cd9f9cad9c8d2c789a4c164a43ddc13bafadfa70"
+    },
+    {
+      "id": "story-r7-black-cinema-tile-less-but-better",
+      "videoBytes": 187276,
+      "posterBytes": 36408,
+      "videoSHA256": "ace623ae81b1c58696f57bd67414ca1bb0a7ad56925596575091835b49394bf6",
+      "posterSHA256": "21e1cbf6759242225134879fd85f005118d15adc2aba6c952d21650b3b4e6949"
+    },
+    {
+      "id": "story-r7-calendar12-months-poetry-in-motion",
+      "videoBytes": 157234,
+      "posterBytes": 47153,
+      "videoSHA256": "78aa28922062ccdb2fad15c58426436e2284863cc8766de8cc50bdb05c50229a",
+      "posterSHA256": "243db137a7b8eba9361e399b4dea6cb747365931d1faf63061fa92bc43f19a1c"
+    },
+    {
+      "id": "story-r7-holiday-script-glow-new-collection",
+      "videoBytes": 110941,
+      "posterBytes": 34178,
+      "videoSHA256": "d85b3843cc7d7862363457bc318f8b5e55cab2e16db66b8b6d7d2825a88bfdef",
+      "posterSHA256": "3367f5617c9c95921fd61abad4070c4c0671bedd935713c1c7185e0ddf2ac5a5"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-slow-mornings",
+      "videoBytes": 101475,
+      "posterBytes": 49092,
+      "videoSHA256": "e49438f4b4fb5e5fa1db4ee6cf378ecbd56c8ebc5e1428d794b9b185d772044c",
+      "posterSHA256": "4386bc5f73d34d4e8f8438a43c4e3f5f8a4b33ec1ca9038aaacc004921da7161"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-a-year-in-bloom",
+      "videoBytes": 215430,
+      "posterBytes": 53082,
+      "videoSHA256": "1ebdc1723f6623d05a2b9ebe1ddf45d32fecd049d7f8292092f9e2433c8b3a30",
+      "posterSHA256": "e9941ca4af37c14d7e11e4d1a42209ebb40c8c291acac46d217109b536426e16"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-soft-december",
+      "videoBytes": 199366,
+      "posterBytes": 51993,
+      "videoSHA256": "5391a955450b1989794cee5327db5f6bbb70cb5f150ed207d5d565611f38e43b",
+      "posterSHA256": "2b46541dcc5476f6aa5707622e1184e507d9e2661a482fa65b351bf0cc4e1284"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-golden-weekend",
+      "videoBytes": 176729,
+      "posterBytes": 47890,
+      "videoSHA256": "841fb3ca7c93ba60322937835fe6798762a54b222e10bdf390542a31c0684a30",
+      "posterSHA256": "2b2f116b720a5a0449403fe427feef93ef99342f98d9e34e6f6083b14d0c7f71"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-signal-soul",
+      "videoBytes": 121067,
+      "posterBytes": 40683,
+      "videoSHA256": "7f3cd77b5f0a81c04f428bef149ddc0bb88ec1da1a508c559851643fcb4a115d",
+      "posterSHA256": "8fcb880bbd341672f1cc451fcdf2f68ddd52b1671b554871321d4faa73dc78c8"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-dinner-at-eight",
+      "videoBytes": 107463,
+      "posterBytes": 48476,
+      "videoSHA256": "caf1bc0fff982a4b21f2a2fd2941ffd6df31c572cedd111b7e8da0afbdcf809e",
+      "posterSHA256": "477a58e14534d810458f82f8913287c09fbb0d94ba7061ab0d5c4b0708c0a954"
+    },
+    {
+      "id": "story-r7-giant-editorial-type-sunday-table",
+      "videoBytes": 165358,
+      "posterBytes": 42146,
+      "videoSHA256": "cd8952842822d3588b07a15dfdaff12e24143b0d4b9943247934bfab078f4fa6",
+      "posterSHA256": "b108cb06526a2c76442e1f52c7a2895116e689f7cfaffb3f6e162e011b55bea5"
+    },
+    {
+      "id": "story-r7-business-moodboard-midnight-wishes",
+      "videoBytes": 75643,
+      "posterBytes": 41179,
+      "videoSHA256": "e8c377405c06ff34e0d092767431ff0cb730960af5538d7ad76527c8b932ddd6",
+      "posterSHA256": "d3982660df36c0bfe19b63132c848eab2aadf083e595bfcd4274f301e273a3b7"
+    },
+    {
+      "id": "story-r7-window-pane-triptych-after-hours",
+      "videoBytes": 111977,
+      "posterBytes": 44374,
+      "videoSHA256": "918ec94d83255e64f5022ac7a0d9de1276067891494fb635235fe9a74b749a8f",
+      "posterSHA256": "fd5bd756c0418d773015e6eaac0b62d1a307aebc20b3f1a72646ecc975b92d21"
+    },
+    {
+      "id": "story-r7-curved-spiral-text-love-letters",
+      "videoBytes": 223142,
+      "posterBytes": 49714,
+      "videoSHA256": "2e8c345634a3c809631da1fee9f7bf5d5bfd337848c25c838d8381605feebbe5",
+      "posterSHA256": "39e17b2a90e54bc598d2c1c9e0c9366254d18a8664dcc2864bf1c6050123279b"
+    },
+    {
+      "id": "story-r7-white-gallery-pop-city-geometry",
+      "videoBytes": 91980,
+      "posterBytes": 28685,
+      "videoSHA256": "870e59b2a898bd7febc2bb4507b126feaf9b90c6a800715b6cc89cd296ea9717",
+      "posterSHA256": "c31545b7215471f8a1d7dfa2c660181eed129b2984927efa9d2b4017d54450fc"
+    },
+    {
+      "id": "story-r7-black-cinema-tile-paper-hearts",
+      "videoBytes": 217460,
+      "posterBytes": 45729,
+      "videoSHA256": "65150ca894d980af84339fe901f8d2602bbcd314e21e85a70f4bfac68c6b6207",
+      "posterSHA256": "6da00c06a9cfa44b016574032771b146fb7d1723efadedf4e299d032af2f9594"
+    },
+    {
+      "id": "story-r7-calendar12-months-the-long-way",
+      "videoBytes": 110898,
+      "posterBytes": 50498,
+      "videoSHA256": "383a0129e3161622d58a819094b158c3b1bb63835258b5f1c5431dd0501c0147",
+      "posterSHA256": "3bf0c801d5e3e56fba5742ba63a68087b148ccc3f19e74f2133e3b6f5218e279"
+    },
+    {
+      "id": "story-r7-holiday-script-glow-your-own-pace",
+      "videoBytes": 220913,
+      "posterBytes": 51773,
+      "videoSHA256": "9b30ea8910e30ab0b32b99ce907a2fb758e0da0cb3d5e7ae8d899c792f118c6f",
+      "posterSHA256": "aacd8f425cda45a6eea06b0136ba84302f4204b3805b7a1305028324c1d5ca0c"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-saltwater-diary",
+      "videoBytes": 141418,
+      "posterBytes": 55809,
+      "videoSHA256": "f143143c78b4f23fec2da08a8657fa48bcc8c8514c6cb09f877089cad2c4a578",
+      "posterSHA256": "bff34974f5af85c164800bc5cd36ff698a2dc3e6cc33f07930a7c349fda40d30"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-studio-studies",
+      "videoBytes": 119170,
+      "posterBytes": 45112,
+      "videoSHA256": "3807a2a3c2f1a53de046275a53401c1c4c8002fc4b66022e5e4a56396c3cb946",
+      "posterSHA256": "06908384f3498c9fd0ab6cac0be9545ca02971611adaa1b502973f155c978f76"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-everyday-rituals",
+      "videoBytes": 144004,
+      "posterBytes": 54423,
+      "videoSHA256": "1d5430bdcc8d56e73ff47ce9e30107f3c16e2dad6c58a80a41cb7c02405533de",
+      "posterSHA256": "b25326d07b89641f7813b753602ca4c011f7d59317dcf4c11381d974e0e2d9e7"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-collected-moments",
+      "videoBytes": 146552,
+      "posterBytes": 44495,
+      "videoSHA256": "d16473298730b80d80fd970a0f1901bf640c533c4b73e56e2985323998ac01d8",
+      "posterSHA256": "9e034e08a7b146f355406615cbbbab4cbfaae2ec8818039cbda9fc415c2db4e2"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-less-but-better",
+      "videoBytes": 109308,
+      "posterBytes": 43015,
+      "videoSHA256": "1f1df9cfb83f3e1bdef20dab3aa93c377e3a4726ad165b13cb0292e52bdb7bdf",
+      "posterSHA256": "9e6a759b86dbf316a01ad0dc649def3aeee33c3b7507e09ac85d84e17042f4a5"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-poetry-in-motion",
+      "videoBytes": 158706,
+      "posterBytes": 43323,
+      "videoSHA256": "6437aa5ede6d2d39ed08dcc5112771cdf2f8f89036579cdd2e0e15e6d4954749",
+      "posterSHA256": "660b55414a1e78dce111802c20d7aeb3fe354813240b7369ecdb813550bee497"
+    },
+    {
+      "id": "story-r7-giant-editorial-type-new-collection",
+      "videoBytes": 98547,
+      "posterBytes": 34658,
+      "videoSHA256": "1e6c7dd8a6c50c8c432a0b755adbf1d7b85f91d755b3b0bdc1d2916ab37bc4c8",
+      "posterSHA256": "3491f0681ad196f790abbc68ef56e37553c56ecf04a238ecb9812e7e649c3fb3"
+    },
+    {
+      "id": "story-r7-business-moodboard-slow-mornings",
+      "videoBytes": 42168,
+      "posterBytes": 39642,
+      "videoSHA256": "7494b5a94f76ce36961d972e38ca55d62834e5df4d113d7a6f0abf2d214e10bc",
+      "posterSHA256": "2fd699a8e2618275f51c069e35ef66a041c5fc188f6aee8690aac7b07f04ed95"
+    },
+    {
+      "id": "story-r7-window-pane-triptych-a-year-in-bloom",
+      "videoBytes": 165947,
+      "posterBytes": 57833,
+      "videoSHA256": "29dc64668f991b72a2c52856d46cb46f7ac23515e84b4b3f7e9bb4c154d3dc4a",
+      "posterSHA256": "ee04d55694c44ce760fe76774545428c7dac0064e0cbe22fce2ba99a7cf22b20"
+    },
+    {
+      "id": "story-r7-curved-spiral-text-soft-december",
+      "videoBytes": 167961,
+      "posterBytes": 40339,
+      "videoSHA256": "d0c1302c5f8f53c36054fe78dc86163c5ffed3fb60c2e3fa3ba8a1a17cbed83d",
+      "posterSHA256": "a84c4594c94b2ec89c77295febb65f61b4867aefc64d13180d8a39b302f54fca"
+    },
+    {
+      "id": "story-r7-white-gallery-pop-signal-soul",
+      "videoBytes": 129229,
+      "posterBytes": 44527,
+      "videoSHA256": "e05084bc59fbd8047caeead81b948b74b5436a952a444162329036d182a5b3cf",
+      "posterSHA256": "cb67e1437893dbd8545879f7d2660ff89605e0d0ff5ab03606067f7c08906ecf"
+    },
+    {
+      "id": "story-r7-black-cinema-tile-dinner-at-eight",
+      "videoBytes": 107317,
+      "posterBytes": 34756,
+      "videoSHA256": "8bfc453a407e4d434f2eea955df619db3238beb5cc826b760f26078d664df8bc",
+      "posterSHA256": "abe59d39d46ee3b9504661f4b8505c4f076c062be0bf2f9d7d18627cbf5e092d"
+    },
+    {
+      "id": "story-r7-calendar12-months-sunday-table",
+      "videoBytes": 90656,
+      "posterBytes": 44156,
+      "videoSHA256": "f22ca8da5a0d61bc31976f932089e0809a4366d733f4784283a469aa4521eda1",
+      "posterSHA256": "2ad32916a898da0d192a26ed108352c7d667b0fbb9a7d8f14ce5c6fd4a806e93"
+    },
+    {
+      "id": "story-r7-holiday-script-glow-midnight-wishes",
+      "videoBytes": 110870,
+      "posterBytes": 35153,
+      "videoSHA256": "8fdd27388915afa66bf26465db51ed7d7fc6352427ded8c6020bd82ab2d716a8",
+      "posterSHA256": "598921a90419a190ca60d4abee448d381ec6307b63868ac758e9aa8cf58fa242"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-after-hours",
+      "videoBytes": 127066,
+      "posterBytes": 51652,
+      "videoSHA256": "ec771c1ba071588640a197dc96f0e56f231edc4ab53e14f04b2f2d8f9afd3f2e",
+      "posterSHA256": "c9404276c954079d0515c020565941f639bd5ebee99fce72d87af61123175d66"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-love-letters",
+      "videoBytes": 205137,
+      "posterBytes": 37768,
+      "videoSHA256": "4fe5580e970b4762a6419c81e44f9a75b42e7341745705bc752410ec84538e4a",
+      "posterSHA256": "cd857faf85e8779dfb637d22601295d51fc0de2fbabd2b93a8c0ecb7bfb94463"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-off-duty",
+      "videoBytes": 135168,
+      "posterBytes": 51080,
+      "videoSHA256": "14cdabc8a5bbc477bc845828f6847e8a10e475ed68548b0a338db4e971a2dd66",
+      "posterSHA256": "1e518b2c23ab37674ae487164bc37398d330b8ee5986eed444d5e29bbc00e5d8"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-city-geometry",
+      "videoBytes": 97721,
+      "posterBytes": 43420,
+      "videoSHA256": "68c3ea7c4dfa3858f5dcdb0ccbbd42eb775f68119da2ff603861599fde74c603",
+      "posterSHA256": "a075a9cb25a6eecf4c3e69918a8dc50ab811f060f0f85828d3fc8603611c6cdc"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-paper-hearts",
+      "videoBytes": 158612,
+      "posterBytes": 43530,
+      "videoSHA256": "ace3793503b19f7160c4741b0ff16ec6b00cdf3f116a2bfeda848a52832dd763",
+      "posterSHA256": "a896c48791105fc35d9441832b00c210983799ddd05d9cda3c28159e176499f4"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-the-long-way",
+      "videoBytes": 125285,
+      "posterBytes": 55476,
+      "videoSHA256": "9f1629559694ba6d875170c794eae18f5c8c6d595457b96549c12b304a447f63",
+      "posterSHA256": "19ef1d7fffe1e5d5d2318a1a7d19bddbadd5ad2dd1fa666fd83a961ee2f70cc6"
+    },
+    {
+      "id": "story-r7-giant-editorial-type-your-own-pace",
+      "videoBytes": 206230,
+      "posterBytes": 51826,
+      "videoSHA256": "7d1e3f9a754d9cebac5571c45e57ebee8a779aff5f4eaf4f4a90dba4c4effe6d",
+      "posterSHA256": "c9294bf3efe665af6d1f631395f4f1adb460881d9b0249712c39585f6d7db787"
+    },
+    {
+      "id": "story-r7-business-moodboard-saltwater-diary",
+      "videoBytes": 102921,
+      "posterBytes": 44863,
+      "videoSHA256": "96b56514d144b8f20cfbe0314977ec9467b99ba1d1fa9e9efaad55fd290d2fab",
+      "posterSHA256": "a56458d2bfc93976812bfa83a540447f8357987ddd6d70b2b2a8014736d707d4"
+    },
+    {
+      "id": "story-r7-window-pane-triptych-studio-studies",
+      "videoBytes": 68824,
+      "posterBytes": 43016,
+      "videoSHA256": "c232b512883f28661e7ce586a92537ad008b18322c0966116c1cbb13c4aeef7d",
+      "posterSHA256": "10342296d927c9ba79a504a712a664d8a79fe856e7ea590aa1cd4dad41c21d48"
+    },
+    {
+      "id": "story-r7-curved-spiral-text-everyday-rituals",
+      "videoBytes": 149750,
+      "posterBytes": 40829,
+      "videoSHA256": "30cad76e095ce79ffae480e60f19e359147b71c15f70b7642a869d2d12afeb85",
+      "posterSHA256": "fc0295574219f15b702d89967219a17280e44dd7eab995609deabb07abc78900"
+    },
+    {
+      "id": "story-r7-white-gallery-pop-less-but-better",
+      "videoBytes": 148829,
+      "posterBytes": 32962,
+      "videoSHA256": "617b8139aa68b8be713f8a094ee0bee19eef2d4fd832beec37d342543b51483d",
+      "posterSHA256": "b6e715c9edc1bf53c11a33a8bf940df8f50d3befec7074af91c850a67b1954a3"
+    },
+    {
+      "id": "story-r7-black-cinema-tile-poetry-in-motion",
+      "videoBytes": 162627,
+      "posterBytes": 29703,
+      "videoSHA256": "9d413fe1e18b7a92d535a9a6bc4eace02d5b8cb11e55b247bd2f4fbe12149438",
+      "posterSHA256": "d3f8a43973073960391487f13eacc540bdf76a44f6a8723683fc1c32ffa12042"
+    },
+    {
+      "id": "story-r7-calendar12-months-new-collection",
+      "videoBytes": 89564,
+      "posterBytes": 43611,
+      "videoSHA256": "131ffc47bf1e9fb9ed1fabf1075bbfa8e7e2d016777e4727960065e41e2998b2",
+      "posterSHA256": "dfd802da5af91ee3924c0c0c16484d23721bcef3d926708eb841997b4451f6b4"
+    },
+    {
+      "id": "story-r7-holiday-script-glow-slow-mornings",
+      "videoBytes": 84376,
+      "posterBytes": 37184,
+      "videoSHA256": "173ae2a06d574c9a6ea373a6b23156f2832900feb803658e767977fbbadd5757",
+      "posterSHA256": "c2becd968d96a7ad2a59d91bb8838bc3b9ddd3f75e6b2b60b0d68fdfb62d9deb"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-a-year-in-bloom",
+      "videoBytes": 202306,
+      "posterBytes": 60446,
+      "videoSHA256": "284b0a35031a5b8bc8bfde07061ee8bf6503953b74b6f1653055a1f96862995b",
+      "posterSHA256": "7bf80774af5cf42ce35c9b984e4188abef8c3eecab16602f425c9b38cd619402"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-soft-december",
+      "videoBytes": 202029,
+      "posterBytes": 25825,
+      "videoSHA256": "4e51fea3a17a24971063173d74d27f5b794156ae73767f8dcb214fc217dec632",
+      "posterSHA256": "f328998a5ec0167c03ea7151ed2bb5fde48ad51f98c8236af759f112ec0f6689"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-golden-weekend",
+      "videoBytes": 183616,
+      "posterBytes": 53669,
+      "videoSHA256": "66f223fec9fd215f04d08022d2a6351070f9bf1efcc3d52503a85a20d857666e",
+      "posterSHA256": "349c49f38f114f385814008641ed79ce71f32a3d8707d3e7e5158f063dfcbeb7"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-signal-soul",
+      "videoBytes": 164633,
+      "posterBytes": 41706,
+      "videoSHA256": "789c6a7f462cdac745dfe3b9e9e633ca62fbff52f56a5c60201e32a3fc5cd2ed",
+      "posterSHA256": "f37155b786eb413da98cf35a03561774897adb1c0ddcd010edcc33fb4e4569f7"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-dinner-at-eight",
+      "videoBytes": 88381,
+      "posterBytes": 36544,
+      "videoSHA256": "443e27ca8345250f0f023b2bbbcc5da5a0b3823307922bca4c1934c187cea71f",
+      "posterSHA256": "25bc8484acd86c85fb5dcc3800204011ba89072129faa9ae6a2bbf6e594374c1"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-sunday-table",
+      "videoBytes": 108133,
+      "posterBytes": 47920,
+      "videoSHA256": "5ec4eb72a86d6fd0663fd90ced78332f858b677fb81025c4f8586ea91b44a99c",
+      "posterSHA256": "d89532b41ec44217c6ac6131510f148ac98c0fc0b860a41e8fe8c0cd3ec5fd2f"
+    },
+    {
+      "id": "story-r7-giant-editorial-type-midnight-wishes",
+      "videoBytes": 93963,
+      "posterBytes": 35945,
+      "videoSHA256": "ec61dfee14bcc52c20cd2cd95e97096395da7c1c64e5d48ec9005e4776b81104",
+      "posterSHA256": "b89f631c163af437293a1486c9c389d59b4312cc916d13f4c636b2fdb4abb207"
+    },
+    {
+      "id": "story-r7-business-moodboard-after-hours",
+      "videoBytes": 67962,
+      "posterBytes": 41802,
+      "videoSHA256": "6261ed38208ca1686493d19fae934ac5af2f892923bf666aa83fabdfda7f03d8",
+      "posterSHA256": "273d3bfe16497ef904c81df5db5ce98965aaf3ae1af7706623ae005a1ec4be06"
+    },
+    {
+      "id": "story-r7-window-pane-triptych-love-letters",
+      "videoBytes": 184813,
+      "posterBytes": 45177,
+      "videoSHA256": "9c3d951b8ae6b3bfebd52b09a04423e900ab1a6a5ec5469a2432bc1140e05c7f",
+      "posterSHA256": "ab3aaf881eae7877c3dee5a77b1ea60c0d27c86153404442fb741c43c6593643"
+    },
+    {
+      "id": "story-r7-curved-spiral-text-off-duty",
+      "videoBytes": 135434,
+      "posterBytes": 38485,
+      "videoSHA256": "64afdb79d48b77dbcb5747661e7c00044928e6bc8ec915128bd3e422a4a7ad4b",
+      "posterSHA256": "91747c70b2bb2fe6b504935b0f9f3f7e80ae6f5a550bc8cd5698d4886dcad3fc"
+    },
+    {
+      "id": "story-r7-white-gallery-pop-paper-hearts",
+      "videoBytes": 180272,
+      "posterBytes": 40307,
+      "videoSHA256": "60bfd1010f01013ca2766ba2dc25cbee9c079db2a7423be55aa6f713acecb716",
+      "posterSHA256": "6ac06563cc2dd46cbe0dee88f88c44c1090da178fc852d011fbff804ecdf5ed4"
+    },
+    {
+      "id": "story-r7-black-cinema-tile-the-long-way",
+      "videoBytes": 146669,
+      "posterBytes": 50551,
+      "videoSHA256": "9ffe2c0896208fd5ae42efc046cb16656a23c55604baf7585bed62e84a34a7f1",
+      "posterSHA256": "2da311cc4af02d27dc8cc869212ef008568edfc86bedd612a025ba4047e795ae"
+    },
+    {
+      "id": "story-r7-calendar12-months-your-own-pace",
+      "videoBytes": 139775,
+      "posterBytes": 51899,
+      "videoSHA256": "755344ff85b26aba2c9a085d4b9bc031f0117d00bd9f1959b7d4eb4513b76b1b",
+      "posterSHA256": "1bfe284409e8d7d39adeda7637c1e025ac4e3558d4eba86a45da935f91be98fa"
+    },
+    {
+      "id": "story-r7-holiday-script-glow-saltwater-diary",
+      "videoBytes": 133941,
+      "posterBytes": 46805,
+      "videoSHA256": "c189dfc0342e6af2ff40aff55ce5ad56f9541c5beea285addecf3264b6437956",
+      "posterSHA256": "13d00bb27e176c009113ec43f3a661b44a628fbaddb43d03dd5fd2fa8496d043"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-studio-studies",
+      "videoBytes": 141357,
+      "posterBytes": 48323,
+      "videoSHA256": "fc3a2022f5a38468330ea57a575c4dd896609ae31d19642b2b546751b3752bd7",
+      "posterSHA256": "633deebf2085c3d67a546da4d0a5679c2de824812887cf30ff5492e4cfd0879e"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-everyday-rituals",
+      "videoBytes": 196197,
+      "posterBytes": 49695,
+      "videoSHA256": "c645e78eb1bb96cdee0ba24c90218df2bfa5c325a2de49cb002f8f8a20ff7187",
+      "posterSHA256": "a46e1cbaf639455994ba8fe6bde9a55fcc4103edf27b8bfd115b7fbe55fe132a"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-collected-moments",
+      "videoBytes": 157554,
+      "posterBytes": 46194,
+      "videoSHA256": "5826e80d3a1ae172b2046209d323ace2aad4bc887416c93a11acd75b64172280",
+      "posterSHA256": "7b79967f4e4f16c124761b80143aaf8e2d7e107b6d9041c7c6bffb9f0de36815"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-less-but-better",
+      "videoBytes": 153377,
+      "posterBytes": 43570,
+      "videoSHA256": "606c5517193fd65f0047088d39517798aecaab8054eb4e1699e8a7e98355930c",
+      "posterSHA256": "eebcabc84b5352d45c62cb3110e770f43ea59358c7e122672f941203fbc715d7"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-poetry-in-motion",
+      "videoBytes": 143373,
+      "posterBytes": 37933,
+      "videoSHA256": "4e4de48235be5b1298ab60d523b545d576d98462d9a82ced7ecb1a102184c216",
+      "posterSHA256": "08f19fbdb85701949f0ce78b6d710a0a2ba19c926c5925be2bdf88d44d4fb3b1"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-new-collection",
+      "videoBytes": 92099,
+      "posterBytes": 47016,
+      "videoSHA256": "a52a031931bc91405428c899a02ba26fe731ac2fdd865aaf5046b42bd0e97c94",
+      "posterSHA256": "f91978a69088af97b11f2b25259685b268c8c8fe27bb8ed8e2d99c90d7198bef"
+    },
+    {
+      "id": "story-r7-giant-editorial-type-slow-mornings",
+      "videoBytes": 63322,
+      "posterBytes": 37939,
+      "videoSHA256": "1b523b1ba75644b34410f47d80ed60d2e250bd6e73d47633d1e74d1d844dafbb",
+      "posterSHA256": "4482ef8aa240c94facf0512fcd50d848e47f67241ca97aa220fe15b14135ead5"
+    },
+    {
+      "id": "story-r7-business-moodboard-a-year-in-bloom",
+      "videoBytes": 119335,
+      "posterBytes": 52608,
+      "videoSHA256": "600f43306de2187f50fa1eed4364440a4bb4e0683c8b07b0d87ad7efbb884814",
+      "posterSHA256": "b1d3c874b7468b1bf8eb01abcc1caa1b39e8b1b5a4772b2dc33caf4de64e27c7"
+    },
+    {
+      "id": "story-r7-window-pane-triptych-soft-december",
+      "videoBytes": 194416,
+      "posterBytes": 43162,
+      "videoSHA256": "426112bb3409afab81a1e12e882cba7816dd29f30dfff31e8ef27f74c6f18b6f",
+      "posterSHA256": "7d5cd5d8017aa168099b14c97f999d8bbda6ef15e99b697c5dc839dc0c5754ac"
+    },
+    {
+      "id": "story-r7-curved-spiral-text-golden-weekend",
+      "videoBytes": 224399,
+      "posterBytes": 38598,
+      "videoSHA256": "5d03c47bb7b2b599a6f4cff7410d46a54888c9b9b77783cf83b5090a5539983c",
+      "posterSHA256": "6edb3e77b04c059ebeed00521864167fc0524ba28cf10b500a6a710a9b4319e9"
+    },
+    {
+      "id": "story-r7-white-gallery-pop-dinner-at-eight",
+      "videoBytes": 98053,
+      "posterBytes": 34116,
+      "videoSHA256": "90a3d5c804175f88aa57ca41d528f586ff972a2f8c7d4fca4f332ba41e20d931",
+      "posterSHA256": "a8ec44c9c15a6da16a4624fe0addec6d04221b94ca2d15b706ca38c42d8fa93d"
+    },
+    {
+      "id": "story-r7-black-cinema-tile-sunday-table",
+      "videoBytes": 106292,
+      "posterBytes": 28794,
+      "videoSHA256": "fef33d718786fc91abd837a0b9e516fc18bb8cf3a6a820360e46c6946b63f99e",
+      "posterSHA256": "b08b8ba9fdde8641b15e4676f9f8580d789324a8c1eaa4931ed198f172b10bb5"
+    },
+    {
+      "id": "story-r7-calendar12-months-midnight-wishes",
+      "videoBytes": 99997,
+      "posterBytes": 49105,
+      "videoSHA256": "6669f927d7bd3fac612c83e57be9911ad377f8d8b71ee3fc10703d2fc68c3713",
+      "posterSHA256": "93b19ef6cb75b5cdc88adfd37191597e787d34b03473ca29e40a79a6ac9cae2c"
+    },
+    {
+      "id": "story-r7-holiday-script-glow-after-hours",
+      "videoBytes": 92088,
+      "posterBytes": 43417,
+      "videoSHA256": "c8e2319019d71b787f718c57f0bec98429e5e007c88003f27782edd6cd1c024f",
+      "posterSHA256": "bba68b6f2450de6e0074169fa71dbbcce91db694b3f80e104c690c2d78fcc00f"
+    },
+    {
+      "id": "story-r7-cutout-kinetic-pop-love-letters",
+      "videoBytes": 219906,
+      "posterBytes": 56039,
+      "videoSHA256": "fafa5bdddfe11ae647eebcdc94cc2ef965fb644658fd3ee3c96750215259ed5c",
+      "posterSHA256": "3f104d804a950cc66bbca125b2712e2e103a4103872074cccf75ba7b8df7151b"
+    },
+    {
+      "id": "story-r7-imessage-notes-stack-off-duty",
+      "videoBytes": 174452,
+      "posterBytes": 28811,
+      "videoSHA256": "7f53a5a1232ce7c69a55446fe72119666a957b4f4d0f9598c2e67e4cc489847c",
+      "posterSHA256": "14b88299d0b639d5bb7eaa45b7d1d3d45dcae2b130afe2559ec327d5df94e0da"
+    },
+    {
+      "id": "story-r7-digital-core-o-s-city-geometry",
+      "videoBytes": 95264,
+      "posterBytes": 50780,
+      "videoSHA256": "07d581c6f9f7131c59870eeb1d78f2b9bc728fa2b0b122c25cba4b909302005d",
+      "posterSHA256": "9915a81cbb01d7326b9edc15df3de05a586504dd451efeb9bda3731de76a863d"
+    },
+    {
+      "id": "story-r7-scrapbook-paperclip-paper-hearts",
+      "videoBytes": 210048,
+      "posterBytes": 44258,
+      "videoSHA256": "b3ab1704288045e9a0223d60b41e9bdeadb35d0a125b1202755bb3f2cf030725",
+      "posterSHA256": "339b769c9f806433f6e56dacff37615b622c93b18c834b8fc546a2c4c926dccf"
+    },
+    {
+      "id": "story-r7-minimal-vertical-slits-the-long-way",
+      "videoBytes": 105002,
+      "posterBytes": 44563,
+      "videoSHA256": "73775fe7ea29baba874b350afcf8e2147612ae4d352ff32e9bb60d5b40adf33f",
+      "posterSHA256": "2498528969b1dce3c6b08a10742212ac85f9e5ebb584789ba66fcf177859574b"
+    },
+    {
+      "id": "story-r7-asymmetric-grid-your-own-pace",
+      "videoBytes": 195234,
+      "posterBytes": 55669,
+      "videoSHA256": "da2593b175a7031798afb648f578d381e0192caa5f5cdb56c90b5d6e8cfd1866",
+      "posterSHA256": "48e505e94d1547bffdeb8b4b37f66552f0a1731298b21f8ffc91716e83956183"
+    },
+    {
+      "id": "carousel-r7-giant-editorial-type-saltwater-diary",
+      "videoBytes": 100460,
+      "posterBytes": 46306,
+      "videoSHA256": "f0161fca53bab01946088241d40d15f9be71007770f5b9fc5643bf0866af91f6",
+      "posterSHA256": "8b8fd790b6312855d6bff043bb24c52d3b8b509a74dd99cf8e44bbda70192b2d"
+    },
+    {
+      "id": "carousel-r7-business-moodboard-studio-studies",
+      "videoBytes": 67640,
+      "posterBytes": 40423,
+      "videoSHA256": "ec7260f6974f518ce3ed98c5734615017fc5711af1df901d92cfe5c6ab638f3f",
+      "posterSHA256": "dd808c88dc3b0eabc0ad0cd6c8fa159375398de659533bd7f24ebcac20b437fe"
+    },
+    {
+      "id": "carousel-r7-window-pane-triptych-everyday-rituals",
+      "videoBytes": 174694,
+      "posterBytes": 52345,
+      "videoSHA256": "39e1456a01b648ec5c1c70dbd269b717f80dace3900e1bd92d0331fe17fc6a5c",
+      "posterSHA256": "d531c915fab2c67f6d7519cd35f34c39839ee3aecc0e1b0d9331b46a03f4a55a"
+    },
+    {
+      "id": "carousel-r7-curved-spiral-text-collected-moments",
+      "videoBytes": 126570,
+      "posterBytes": 26065,
+      "videoSHA256": "cf987857e4ee59aab2209e16181c9c09c57a8034b732265205d013ee017116d8",
+      "posterSHA256": "da672832faa0d8c25b742ed44dda8b371ffc8428233eca2b73948a3850e3e92d"
+    },
+    {
+      "id": "carousel-r7-white-gallery-pop-poetry-in-motion",
+      "videoBytes": 134512,
+      "posterBytes": 29933,
+      "videoSHA256": "5ed5ccdc769276ddf27a7ddb45cdb4e57b8a34303ef19703b109223c0f7bee03",
+      "posterSHA256": "da611e966559acfb53f957ffc11fda2e555013e01deb421e94118a16c9c5981b"
+    },
+    {
+      "id": "carousel-r7-black-cinema-tile-new-collection",
+      "videoBytes": 103603,
+      "posterBytes": 36130,
+      "videoSHA256": "4d772498e6faf0c1786db09ee6ae546c8cdbbfb341b761bb170d53392a6cdecf",
+      "posterSHA256": "801d295eb1802f4b4f80079dff8fb8a98f32d0198d58288dfc516228cda1b9a3"
+    },
+    {
+      "id": "carousel-r7-calendar12-months-slow-mornings",
+      "videoBytes": 88520,
+      "posterBytes": 45005,
+      "videoSHA256": "887a21c22044facc4328b439bc461ef0c1637eec6361d5d097c65427ead16788",
+      "posterSHA256": "634f1b6c52d5def6d036b910fa01a8efff248be425fea1c0a0800e01a3820d9a"
+    },
+    {
+      "id": "carousel-r7-holiday-script-glow-a-year-in-bloom",
+      "videoBytes": 178422,
+      "posterBytes": 52928,
+      "videoSHA256": "81c395a7224ad84a30e065f9d6c1e557a4a13a2a534ce9159436de84f2530c03",
+      "posterSHA256": "25fd9c886a8640791c17224f3f13c7ea54474968b6abc52f78a24f5367517b4a"
+    },
+    {
+      "id": "carousel-r7-cutout-kinetic-pop-soft-december",
+      "videoBytes": 215288,
+      "posterBytes": 54587,
+      "videoSHA256": "371716317515aa515bd15eb5f6f073df1c1149c14b1afa7fcd0910eeb8a5abbb",
+      "posterSHA256": "5f8e82d15c36201017daeb429e0ea386ff52be77bbbbb69d9d5dc315c919de1e"
+    },
+    {
+      "id": "carousel-r7-imessage-notes-stack-golden-weekend",
+      "videoBytes": 214986,
+      "posterBytes": 54117,
+      "videoSHA256": "010dcf60d73194b1acff5bfb31f53888bc789a96a27fef2afd805d7c1863245d",
+      "posterSHA256": "6b8b35e13d707f3ed18967233a09a64579dd0b2e3ba7700d72af7d50c03597a7"
+    },
+    {
+      "id": "carousel-r7-digital-core-o-s-signal-soul",
+      "videoBytes": 212393,
+      "posterBytes": 48019,
+      "videoSHA256": "909564606ffda7a145fb7f3182ee528f3a37a48bdb4247035bc246bf902960a2",
+      "posterSHA256": "e7fe3c7059112c802853f08cde97d394122d3e657249b5cf967592cf65acba1a"
+    },
+    {
+      "id": "carousel-r7-scrapbook-paperclip-dinner-at-eight",
+      "videoBytes": 114651,
+      "posterBytes": 38737,
+      "videoSHA256": "ba74377d4f817aa7fb4ceb3839c8449693314a91e54e466d4d08b5403df89618",
+      "posterSHA256": "17b10a49c440f2f31cc43ba795b703787dbbc9f2848e1ba60856861e5eb8b3c0"
+    },
+    {
+      "id": "carousel-r7-minimal-vertical-slits-sunday-table",
+      "videoBytes": 76809,
+      "posterBytes": 35099,
+      "videoSHA256": "61d6c1f1b5a7ac2c29a8cffe7eb358ced1f0eef3ea225ac115406648d8265ccb",
+      "posterSHA256": "7918f14c83995dd2dfc12808b1d2ae00800f4257916b8902903467b47bad6a0f"
+    },
+    {
+      "id": "carousel-r7-asymmetric-grid-midnight-wishes",
+      "videoBytes": 102063,
+      "posterBytes": 48755,
+      "videoSHA256": "778a1c5ba3e57118907474bf1f2e063a0bc379f8558ad5bf58d463fbceae8e92",
+      "posterSHA256": "b579f5414ca4f6befac110887b2b26a3beccc6d20e8ef242b455ab17b8e3ac5c"
+    },
+    {
+      "id": "carousel-r7-giant-editorial-type-after-hours",
+      "videoBytes": 65385,
+      "posterBytes": 40938,
+      "videoSHA256": "02a805a99fdfd2ce1cc9ead124093dbb809a76b281f44870c5df755307b9e9dc",
+      "posterSHA256": "aeb4afc180137cee7772dcdb2623b82193e4f8144e3ea0caa8efdb767a1b6e43"
+    },
+    {
+      "id": "carousel-r7-business-moodboard-love-letters",
+      "videoBytes": 181670,
+      "posterBytes": 43962,
+      "videoSHA256": "3f50ba72cb4d995dbe358634d2ac49354de772134094d2b227aafb275ca3f580",
+      "posterSHA256": "5f975dbc9f89e1350488318934e37c13b9c865d5854ec0922eab6144c68b9ef9"
+    },
+    {
+      "id": "carousel-r7-window-pane-triptych-off-duty",
+      "videoBytes": 127132,
+      "posterBytes": 45877,
+      "videoSHA256": "95f2d6ba3a94b0f722c0abeb3c66cb717e823769d32a31e0b2907fb9366ff200",
+      "posterSHA256": "29b07131a84d33905c1708e56acf03fd47513ce593b0392366f52652e0e7abe6"
+    },
+    {
+      "id": "carousel-r7-curved-spiral-text-city-geometry",
+      "videoBytes": 112413,
+      "posterBytes": 40716,
+      "videoSHA256": "ee34132d579f1e7fb5f5eee33c9afde1499b7acd957cac3bc0e338befcb2cbd3",
+      "posterSHA256": "1c1237ffa6d9c1531ca94bbc821882f87ff7f7da949e566c00ea03c6e0180f23"
+    },
+    {
+      "id": "carousel-r7-white-gallery-pop-the-long-way",
+      "videoBytes": 124224,
+      "posterBytes": 41763,
+      "videoSHA256": "067c9f07f94d9b44bafe3473a251a618dc4c91abc36f365373a8254e514ce420",
+      "posterSHA256": "31647d47db9b47332e62fffec5837a0588438f4df3f2006923e9f0d2cdf0f54c"
+    },
+    {
+      "id": "carousel-r7-black-cinema-tile-your-own-pace",
+      "videoBytes": 190053,
+      "posterBytes": 36231,
+      "videoSHA256": "eb02031ecbc7a083f753043c5e11b75df623957a5d70b91c93846eeca6913fe8",
+      "posterSHA256": "9714437fe5709b8c819a9e42f04297675807187f924c2174a220269a1d171c49"
+    },
+    {
+      "id": "carousel-r7-calendar12-months-saltwater-diary",
+      "videoBytes": 114027,
+      "posterBytes": 45015,
+      "videoSHA256": "80e50e32bfdbddc96228f8f1f2656c2e038239ccb65b95d4a86996e19de7ae90",
+      "posterSHA256": "59624a2af7e8205ecb9c9034ed10b32882e20c7c9c65ae855c7123caaebbbdd6"
+    },
+    {
+      "id": "carousel-r7-holiday-script-glow-studio-studies",
+      "videoBytes": 108300,
+      "posterBytes": 32849,
+      "videoSHA256": "ca3937a03e82ddb6c32f1e131da122fdf29020a09b4b29950eb4bd2b02c228dd",
+      "posterSHA256": "43559024b8b03fcdabac4d60307a347d1cce875c63ae67d41371aa3c3b02fdc2"
+    },
+    {
+      "id": "carousel-r7-cutout-kinetic-pop-everyday-rituals",
+      "videoBytes": 178337,
+      "posterBytes": 53857,
+      "videoSHA256": "e3eb8a5a3a45bd56289e83b4179e85257db725cfece315efcef5ffb70f56b753",
+      "posterSHA256": "5fccddbbacf30f6190a00fae6cf88d3efbaed84c1a54d31026cb2985ee651684"
+    },
+    {
+      "id": "carousel-r7-imessage-notes-stack-collected-moments",
+      "videoBytes": 199222,
+      "posterBytes": 57574,
+      "videoSHA256": "16fed99159938dfb7d317fbb80f27fad89e737b3cedb774db5af4cb266e7076a",
+      "posterSHA256": "2ea93eb3a93e0073853f0c2b8af5bcdc9d001702afc3893ad08b2f09985b697e"
+    },
+    {
+      "id": "carousel-r7-digital-core-o-s-less-but-better",
+      "videoBytes": 123852,
+      "posterBytes": 64423,
+      "videoSHA256": "6ab0ef73c5a761304ededaf67df6d569d9b17be65e170e6dbd1bef9680c03591",
+      "posterSHA256": "b5b4cefcd3fb6cd7e793a92ed559c4a7ef4185393407d5c2948851e906de9db0"
+    },
+    {
+      "id": "carousel-r7-scrapbook-paperclip-poetry-in-motion",
+      "videoBytes": 175796,
+      "posterBytes": 38615,
+      "videoSHA256": "26e7537e3d8783c21530804afc4219b030bb64c9b860e23790b600feec5d1d0a",
+      "posterSHA256": "0c64aacddfeb012832a53c8b5287ec95d1eaafc3b6a72e37ae3e2cd338aa0016"
+    },
+    {
+      "id": "carousel-r7-minimal-vertical-slits-new-collection",
+      "videoBytes": 86032,
+      "posterBytes": 36497,
+      "videoSHA256": "66e28b66b45f34b646e8c2f3b3d84563d6bd815651f55138a6778b42a205b2a4",
+      "posterSHA256": "1a956ad3c2264bdde75fb7589fdd00d02207b79f4a121a673a7d788bcdbdf60b"
+    },
+    {
+      "id": "carousel-r7-asymmetric-grid-slow-mornings",
+      "videoBytes": 79635,
+      "posterBytes": 44970,
+      "videoSHA256": "e6c8f804cb21c535ee905de496e9b76f5e10c90337b8c4f953a5b449b7d49c90",
+      "posterSHA256": "c6f13c061d33ae2fcfc66ce8b9a89ea94caafc38266bb8b081cc3ba1a18c61bc"
+    },
+    {
+      "id": "carousel-r7-giant-editorial-type-a-year-in-bloom",
+      "videoBytes": 144590,
+      "posterBytes": 51540,
+      "videoSHA256": "254bba034f10c0539fafab77d75391e7aaebc0a29bad68a81cf8165f18136a49",
+      "posterSHA256": "e77cfc69a89e5bb06ef1be7367d7fe9fdf3ae534c7f2fac0c086760d70ecdf29"
+    },
+    {
+      "id": "carousel-r7-business-moodboard-soft-december",
+      "videoBytes": 130629,
+      "posterBytes": 41698,
+      "videoSHA256": "128cec700c450e3abd9c3c8d3e8590cdaad9b146fba44046758ffabbafed7610",
+      "posterSHA256": "a0c164b5525b2f1dbdd42bad540c025c6b3a40bc307b814870fb1c963ed39981"
+    },
+    {
+      "id": "carousel-r7-window-pane-triptych-golden-weekend",
+      "videoBytes": 175495,
+      "posterBytes": 55077,
+      "videoSHA256": "2cbcf8a20eb79c7289fb40c6ecf6c09bfa9cb1272572fca385d35fe1ce71011c",
+      "posterSHA256": "7daeadd7722398d9f5763bc546e7fde15ea0a1881e275345914c1c11f54b7ceb"
+    },
+    {
+      "id": "carousel-r7-curved-spiral-text-signal-soul",
+      "videoBytes": 219318,
+      "posterBytes": 28077,
+      "videoSHA256": "260360364d4e728304386c3cbf850a98d65caf847bda49a56bf81907f128eb9d",
+      "posterSHA256": "d83c523f3e72d0f6353b5df3a82f48da317e34cfb934965818d23e601e03d3ce"
+    },
+    {
+      "id": "carousel-r7-white-gallery-pop-sunday-table",
+      "videoBytes": 99408,
+      "posterBytes": 28879,
+      "videoSHA256": "116eb51f985057977d4822d4c7d7f241f75217e755af4154dd555f7b38c2b46a",
+      "posterSHA256": "e7fa75b08d490c852c1847d8c48121200b3aa04662d46f0740bbec273212fb1d"
+    },
+    {
+      "id": "carousel-r7-black-cinema-tile-midnight-wishes",
+      "videoBytes": 105295,
+      "posterBytes": 38369,
+      "videoSHA256": "270ae7fd61fc09ec47d551b743c3b29affdfad6a50504200dbe104f2f6f404eb",
+      "posterSHA256": "52fc2af081912723f28f0e42aa6316e01f37da82b7c12996045f9011181bd64c"
+    },
+    {
+      "id": "carousel-r7-calendar12-months-after-hours",
+      "videoBytes": 142107,
+      "posterBytes": 45489,
+      "videoSHA256": "17a94bd339c20e44bb547d997d522a63f6727866cbf20b5da70f0156c4b43191",
+      "posterSHA256": "c7f0c0c97a7d6a6dce76c2d34c8c60b29aa031471a6c8b89dcd8a9df91a90e4b"
+    },
+    {
+      "id": "carousel-r7-holiday-script-glow-love-letters",
+      "videoBytes": 220437,
+      "posterBytes": 50630,
+      "videoSHA256": "4b4ec91acdaea5276e1e5e90677047636f73bf63d2b54922d96d8d978223e607",
+      "posterSHA256": "f35f10070b0923456f9a9e8d6651a95248ffaf9571089c2e71099b830a07be8b"
+    },
+    {
+      "id": "carousel-r7-cutout-kinetic-pop-off-duty",
+      "videoBytes": 158823,
+      "posterBytes": 48350,
+      "videoSHA256": "77e7795a354478ea7a4bd362cac7d1b16603f3163cb3ac5ee6b205bdfa900822",
+      "posterSHA256": "e5f980271e7283a06f426b3b115e14db5626a7177f2e819d45609c0714f5a5c3"
+    },
+    {
+      "id": "carousel-r7-imessage-notes-stack-city-geometry",
+      "videoBytes": 129642,
+      "posterBytes": 36155,
+      "videoSHA256": "fac6f0f826fd3f691ac906f1dc474d48d06f237779910f6e62591bcec876135c",
+      "posterSHA256": "f1b14da85d621f7a084263051d73d95d6926f06ea49bc35a7146d49d195b6abc"
+    },
+    {
+      "id": "carousel-r7-digital-core-o-s-paper-hearts",
+      "videoBytes": 216542,
+      "posterBytes": 48310,
+      "videoSHA256": "f7eabdbd8b3ae53d3260ff6be2bb0e7d36a9c76aada0ee42a72f2545883170a1",
+      "posterSHA256": "4e3379d9f0f6ae790c41a7ff4b1d58145320a3bcb8bf740a2d53df00bb391ad6"
+    },
+    {
+      "id": "carousel-r7-scrapbook-paperclip-the-long-way",
+      "videoBytes": 95059,
+      "posterBytes": 44649,
+      "videoSHA256": "f91a6322e0d6805722b018e1218d33d500f6f93af14f3e4126791ef7a0480c43",
+      "posterSHA256": "9b965f39bb2577dd30ddff3116658b3e986266cb873343ecf581a690a58a1a89"
+    },
+    {
+      "id": "carousel-r7-minimal-vertical-slits-your-own-pace",
+      "videoBytes": 134480,
+      "posterBytes": 43671,
+      "videoSHA256": "f99bf9d386f8048bad9dc4a052cf3ac94cc38215916a68054da12c71afa4a7ed",
+      "posterSHA256": "7c0ce356ec51e4948144d19601db33489c24639c12180cb1ee14c880b2867844"
+    },
+    {
+      "id": "carousel-r7-asymmetric-grid-saltwater-diary",
+      "videoBytes": 132853,
+      "posterBytes": 47189,
+      "videoSHA256": "b8905070bbabc80bf3329706b65ca8ab6c52ee2552097f8773c2b7f1a2fb308f",
+      "posterSHA256": "be17bb57af563c4ace280abcf912d029e813f770b8a19f34a1a6e441a0e86010"
+    },
+    {
+      "id": "carousel-r7-giant-editorial-type-studio-studies",
+      "videoBytes": 97377,
+      "posterBytes": 34044,
+      "videoSHA256": "ef2f1227dfec6cac712c2dad96d9ec58db18ddb9919668ee039300120e007a77",
+      "posterSHA256": "a0bbee96765d731d7f5d810274d661fb4459cd023bb4b73a3c2a18fd499f5fdd"
+    },
+    {
+      "id": "carousel-r7-business-moodboard-everyday-rituals",
+      "videoBytes": 122741,
+      "posterBytes": 45859,
+      "videoSHA256": "adc0805d93ecd82df1e54b9ca974112b04379de9eb8b64afc2e9974206f8af37",
+      "posterSHA256": "911c177019deda48dcb26f2d5e93a14d10af99dec5b9ae5cf070493a2e972271"
+    },
+    {
+      "id": "carousel-r7-window-pane-triptych-collected-moments",
+      "videoBytes": 177150,
+      "posterBytes": 57603,
+      "videoSHA256": "b4ed78092621c6053d1b62b13086fb4473fab7f0e01366323d8afb114aa9197b",
+      "posterSHA256": "c6ad2fe1a1fb83d8ae49ea179b0ea78f314c9ae298912e77563755ff97a0a027"
+    },
+    {
+      "id": "carousel-r7-curved-spiral-text-less-but-better",
+      "videoBytes": 146403,
+      "posterBytes": 48161,
+      "videoSHA256": "26ecd1a85efb9a3513b1ff57427746d443b96fe770000b0da1ecbe276db363f2",
+      "posterSHA256": "0d4cd3ee17eb10aad14cee33830b0934cb3e3cabd1aa977c8cb2d915ddf3e9f9"
+    },
+    {
+      "id": "carousel-r7-white-gallery-pop-new-collection",
+      "videoBytes": 93447,
+      "posterBytes": 31412,
+      "videoSHA256": "ce458879ac9c397a3e2764982f63cf766e4ae963b2011cf7ff56772b53ecee11",
+      "posterSHA256": "9ed291b308115d624ef4ac61d93b548cf734cc71bf223bcf504fe212fd859e12"
+    },
+    {
+      "id": "carousel-r7-black-cinema-tile-slow-mornings",
+      "videoBytes": 80802,
+      "posterBytes": 35486,
+      "videoSHA256": "6f3cbbd860f59373e2eab43a153a7130e6ba0b464a9554f3e34fe37d05dd600a",
+      "posterSHA256": "1f09c0c0c3bbcc9cb70f77675a923dc7eb0bf39708038763ab05a9103d79b102"
+    },
+    {
+      "id": "carousel-r7-calendar12-months-a-year-in-bloom",
+      "videoBytes": 145176,
+      "posterBytes": 54383,
+      "videoSHA256": "00ef0e405318f024a06a497e00c27f8af31544f067cf65340c94fa0c9f58474d",
+      "posterSHA256": "7bad3fe1107f463aa7cfb1fb6fbd645cc2660b5a10b0dd870632df4e01152915"
+    },
+    {
+      "id": "carousel-r7-holiday-script-glow-soft-december",
+      "videoBytes": 158999,
+      "posterBytes": 40029,
+      "videoSHA256": "9d17b24c6bd6a4536673e3e29d7f90528da3e55f9903833225c1ca4df2e3a510",
+      "posterSHA256": "50c334ad17a2a4b4803d436e040ccbad56beedc7e44e614e3fa51b7d7f681a82"
+    },
+    {
+      "id": "carousel-r7-cutout-kinetic-pop-golden-weekend",
+      "videoBytes": 220416,
+      "posterBytes": 53007,
+      "videoSHA256": "b9008e131413f4402cd9803f92c7db06a047922a40eda92242c326549fdc405f",
+      "posterSHA256": "a6604e6500706f94858f2278c6df5a4d56b944626a122b8499a73457fc0a9c2a"
+    },
+    {
+      "id": "carousel-r7-imessage-notes-stack-signal-soul",
+      "videoBytes": 164346,
+      "posterBytes": 60117,
+      "videoSHA256": "7595cf896c62f26ce5289c967a930d6189a686d3391f1fae0afce9e8e3d569a3",
+      "posterSHA256": "34c943d5ec0ccad5f89cc9f4eb0b7631b5b1d173e6fe36b29f8c1b4c29e7dde4"
+    },
+    {
+      "id": "carousel-r7-digital-core-o-s-dinner-at-eight",
+      "videoBytes": 117558,
+      "posterBytes": 45178,
+      "videoSHA256": "c2b23dc76df1e05cebfef042413a9412d8f061e6f92b36eb333129276b3380f9",
+      "posterSHA256": "95ebee49496a598fdbe0eecfd05f42449ee495ba97d0ff83c4a61e8e7e67e093"
+    },
+    {
+      "id": "carousel-r7-scrapbook-paperclip-sunday-table",
+      "videoBytes": 108879,
+      "posterBytes": 44605,
+      "videoSHA256": "21ac1314544bcaa4ed091b49832f87106ead48537dbbb07a05ed9c419404ff79",
+      "posterSHA256": "8f13754b1159b18a2009adc3bf11d544412b05399d998f5ba88ab403f6f09dba"
+    },
+    {
+      "id": "carousel-r7-minimal-vertical-slits-midnight-wishes",
+      "videoBytes": 91345,
+      "posterBytes": 36357,
+      "videoSHA256": "d3d573b72769daa46dd25c060ec0bea1b8200187289f96ba697b3e46b251c0af",
+      "posterSHA256": "ff7e5d953da0f79277d3c080e22672fb9c8c7511587af47cd88611710754c4aa"
+    },
+    {
+      "id": "carousel-r7-asymmetric-grid-after-hours",
+      "videoBytes": 134735,
+      "posterBytes": 47788,
+      "videoSHA256": "52404b6c8b270f9b5a3faf5ca20a838479f873797fcd054ea77c88a53844cf95",
+      "posterSHA256": "6cf1635ac298444c6e8f309c147033eb2c0c2dc9a2d3e0855a62e56647dd0cd1"
+    },
+    {
+      "id": "carousel-r7-giant-editorial-type-love-letters",
+      "videoBytes": 216651,
+      "posterBytes": 48542,
+      "videoSHA256": "bb09991fdaaf2284bab9355a5c0b5d8e6f29625ae14e91045213dec5a3410144",
+      "posterSHA256": "8808602cbd3267b61e7e2ed87ec81cbfcfdf18d9a98edf803de8c024d6f3ee60"
+    },
+    {
+      "id": "carousel-r7-business-moodboard-off-duty",
+      "videoBytes": 80554,
+      "posterBytes": 40358,
+      "videoSHA256": "ff118cbd6dd0d3f2d134112372396a3aee45d5684646a1fbfc51ef265fc3e19e",
+      "posterSHA256": "bdfa947881f6d68b08fecb54127eba45e6a0b71a550bc920444b84280656b4e1"
+    },
+    {
+      "id": "carousel-r7-window-pane-triptych-city-geometry",
+      "videoBytes": 80725,
+      "posterBytes": 45268,
+      "videoSHA256": "c81e9041fe9608bd78f70f45f1f2eff42c443f8a8bc1838bbdafacede61408da",
+      "posterSHA256": "4abd56967dd6e8e6777ef7528b84213edf6c0670b5dfdea0fb42b056cc86e61a"
+    },
+    {
+      "id": "carousel-r7-curved-spiral-text-paper-hearts",
+      "videoBytes": 224285,
+      "posterBytes": 29249,
+      "videoSHA256": "d181f2d93035f812b7289ebaec41c7e98d0eae3bdc79aad5bcf4e7e286a4ddee",
+      "posterSHA256": "f7e065e20f04331eee64fa3aacd05829c7f8311265cf816950e477fd1f3ebf51"
+    },
+    {
+      "id": "collage-r7-white-gallery-pop-your-own-pace",
+      "videoBytes": 155254,
+      "posterBytes": 33823,
+      "videoSHA256": "c25d0276b32e32ae8b1796713e4af41ff674473a9f8248996bf389a51f49bb4f",
+      "posterSHA256": "5085ed33960a2b56523361b17121d1c22313919561133c060d6451088db6c17c"
+    },
+    {
+      "id": "collage-r7-black-cinema-tile-saltwater-diary",
+      "videoBytes": 116411,
+      "posterBytes": 50666,
+      "videoSHA256": "5e5871cf261b7d93af1636e9b75166711919445b73283ae1677b12ae8eb011bb",
+      "posterSHA256": "6520235287073cf949c9949c6f59b8a67efbc17d91c6f27cdbd9e17ceb16eef5"
+    },
+    {
+      "id": "collage-r7-calendar12-months-studio-studies",
+      "videoBytes": 82508,
+      "posterBytes": 42839,
+      "videoSHA256": "b7278baee5e8a264ee277b1847924777a9b51ca04ecaf7183cef052517fb1bf6",
+      "posterSHA256": "fc9aa5c2c52e4a47f9fdeccbceeab67c070f7599bf27723acabedce2382a573e"
+    },
+    {
+      "id": "collage-r7-holiday-script-glow-everyday-rituals",
+      "videoBytes": 148140,
+      "posterBytes": 39698,
+      "videoSHA256": "3dac6f374b5ed2083596641c9069f6a6229198acd4ce472e3ee1cc0c0f62d690",
+      "posterSHA256": "60890c84d062c565bd6ae019b54880298db3260f39b6dc1763eaf986fb59f62e"
+    },
+    {
+      "id": "collage-r7-cutout-kinetic-pop-collected-moments",
+      "videoBytes": 171453,
+      "posterBytes": 42959,
+      "videoSHA256": "dd3aa14ff8f481442f2281b7453e77c2c84744ad9b2dea493be52ddac91a424d",
+      "posterSHA256": "6dc66d696dada18a8ae70da5e6c74fba052a842700da04e8acd647f176f4b311"
+    },
+    {
+      "id": "collage-r7-imessage-notes-stack-less-but-better",
+      "videoBytes": 214033,
+      "posterBytes": 44887,
+      "videoSHA256": "3ce520c64e4d91e01f6aac202beef88959d2be64e29e0538727ae9b9a4dfd3b3",
+      "posterSHA256": "a2b9813d5e1fcd6156018d5b96babd7a4154c7edcae554c6d5b4ccbd07b39052"
+    },
+    {
+      "id": "collage-r7-digital-core-o-s-poetry-in-motion",
+      "videoBytes": 188933,
+      "posterBytes": 44964,
+      "videoSHA256": "6fdad9cba0f1fe1901df8e56c0b329434e7405e9e33939ce08f8145334e7d789",
+      "posterSHA256": "1911474709505098749255ba5ae1270f050d1d25651fce3845c14f6e83d4d360"
+    },
+    {
+      "id": "collage-r7-scrapbook-paperclip-new-collection",
+      "videoBytes": 102168,
+      "posterBytes": 41115,
+      "videoSHA256": "5c0f82cfd7426d2dd1bbbe482277e89341479dcb4a833af45309dcb65799c3df",
+      "posterSHA256": "12095f31b3c64fa2091e3bee05b772941b9cb3486cfcd4978e62386ebcffe92f"
+    },
+    {
+      "id": "collage-r7-minimal-vertical-slits-slow-mornings",
+      "videoBytes": 69229,
+      "posterBytes": 35546,
+      "videoSHA256": "b7ed53cb951d0979620ed353383c4c32367dd574bf3d24b8d92993f130eb5554",
+      "posterSHA256": "13b4e63b208862dc30ab8696c5aae607d47695bc98158e32f5409edfbc7014e2"
+    },
+    {
+      "id": "collage-r7-asymmetric-grid-a-year-in-bloom",
+      "videoBytes": 149207,
+      "posterBytes": 59436,
+      "videoSHA256": "80e47a14bded5c0666299243cc020516bdb7eda5a5f508e6a6922fffa1bc4c92",
+      "posterSHA256": "48c3c7e4423742e3f58c2603246c3ef67fde36e603b0f2485ded5bf07bd108b0"
+    },
+    {
+      "id": "collage-r7-giant-editorial-type-soft-december",
+      "videoBytes": 134502,
+      "posterBytes": 38018,
+      "videoSHA256": "44ab00482ade0d9b20acb9cc57c7d1e5f5c53ef2916476b32e1e69e59530e7d0",
+      "posterSHA256": "038e8dd9543bc1814ab70939e1eeed9bdb04aa46043ea4354e7f4e120ce1f6d3"
+    },
+    {
+      "id": "collage-r7-business-moodboard-golden-weekend",
+      "videoBytes": 149281,
+      "posterBytes": 48961,
+      "videoSHA256": "3fe74c656745cd9976445d84dfaf4e3cda0ae3573fbb74dbcfbc96742171d6b8",
+      "posterSHA256": "ae337df7791978ce9bbc999157cc1d7fd3148bc3db618476101b8dbf37620b93"
+    },
+    {
+      "id": "collage-r7-window-pane-triptych-signal-soul",
+      "videoBytes": 181928,
+      "posterBytes": 54075,
+      "videoSHA256": "879649dfabd1b2526ea1dca4d26c4e53f0073278d6a97e6d9a6e2ae57444909a",
+      "posterSHA256": "00eec4b5741f27bd19008f690569b86b5f278fb8ce822b501de70d1a20575e25"
+    },
+    {
+      "id": "collage-r7-curved-spiral-text-dinner-at-eight",
+      "videoBytes": 139478,
+      "posterBytes": 27568,
+      "videoSHA256": "f03ae6c56140342214a7eb51c8a8d0ac70f364f4de73ceb62ba2aeba1ac07642",
+      "posterSHA256": "318cd20be4c72e8c65df5f5ee06551570dfc0353bd08753d9494ad4b09f29252"
+    },
+    {
+      "id": "collage-r7-white-gallery-pop-midnight-wishes",
+      "videoBytes": 98917,
+      "posterBytes": 35664,
+      "videoSHA256": "a6a3dd8abf0dea26cca1233c2bfca4cc981da607e6d04edcf47d4339fa49d402",
+      "posterSHA256": "a2fbb96df9ede3534f458e2c81b346be5a5c9f898fa1a53bc14fc70a6ba708fc"
+    },
+    {
+      "id": "collage-r7-black-cinema-tile-after-hours",
+      "videoBytes": 124511,
+      "posterBytes": 29485,
+      "videoSHA256": "906148d63275b9b646dc5fcf5dfb0d49ce75e4ccf71c9170b805cbd73642f401",
+      "posterSHA256": "e5e5bad664ed4c74d78c2c54174e126e679b4870673ff855ec702563f458bcce"
+    },
+    {
+      "id": "collage-r7-calendar12-months-love-letters",
+      "videoBytes": 181272,
+      "posterBytes": 48211,
+      "videoSHA256": "dcc39f94fdf38e63f65a77672bed9dee4764a2d47492b694684d89558caa2b8c",
+      "posterSHA256": "e7cddae43f2f3e96bedd41d06310a4cec7b54e5620128b4f97ae786eab8e6b15"
+    },
+    {
+      "id": "collage-r7-holiday-script-glow-off-duty",
+      "videoBytes": 123936,
+      "posterBytes": 38319,
+      "videoSHA256": "074302b92050adad8180d107e845d32ab4ce6b9d2b64fa46e06898a228e84e6d",
+      "posterSHA256": "a353ff9c8ecd050a51550bd46dd0e4e66d96ae4666867e4f9219656fbf3ba46e"
+    },
+    {
+      "id": "collage-r7-cutout-kinetic-pop-city-geometry",
+      "videoBytes": 127882,
+      "posterBytes": 54012,
+      "videoSHA256": "c223edd64c66ec49cc5fa9c9ca9475874044bc7a66655654f3c49d5a340145bd",
+      "posterSHA256": "a7679879526f6e37bcac9b9b1f10f5cd7aea810fb82507a17163fea0671baee1"
+    },
+    {
+      "id": "collage-r7-imessage-notes-stack-paper-hearts",
+      "videoBytes": 222318,
+      "posterBytes": 57744,
+      "videoSHA256": "b5990d1ce0727fb876fd2ea33b393535e74f2e7f5426e9799f34224bcdbabdad",
+      "posterSHA256": "0ce23613cc3b44604e3ea83173a66f569bd116664844da294f8a8125e9d43faa"
+    }
+  ]
+}

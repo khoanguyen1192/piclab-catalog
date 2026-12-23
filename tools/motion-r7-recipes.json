@@ -1,0 +1,4802 @@
+[
+  {
+    "index": 0,
+    "id": "reel-r7-white-gallery-pop-slow-mornings",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 0,
+    "themeIndex": 0,
+    "kind": "reel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Gallery"
+  },
+  {
+    "index": 1,
+    "id": "reel-r7-black-cinema-tile-a-year-in-bloom",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 0,
+    "themeIndex": 3,
+    "kind": "reel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Cinema"
+  },
+  {
+    "index": 2,
+    "id": "reel-r7-calendar12-months-soft-december",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 0,
+    "themeIndex": 6,
+    "kind": "reel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Twelve Chapters"
+  },
+  {
+    "index": 3,
+    "id": "reel-r7-holiday-script-glow-golden-weekend",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 0,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Love in Script"
+  },
+  {
+    "index": 4,
+    "id": "reel-r7-cutout-kinetic-pop-signal-soul",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 0,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Paper Pop"
+  },
+  {
+    "index": 5,
+    "id": "reel-r7-imessage-notes-stack-dinner-at-eight",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 0,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Messages"
+  },
+  {
+    "index": 6,
+    "id": "reel-r7-digital-core-o-s-sunday-table",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 0,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Contact OS"
+  },
+  {
+    "index": 7,
+    "id": "reel-r7-scrapbook-paperclip-midnight-wishes",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 0,
+    "themeIndex": 21,
+    "kind": "reel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Keepsakes"
+  },
+  {
+    "index": 8,
+    "id": "reel-r7-minimal-vertical-slits-after-hours",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 0,
+    "themeIndex": 2,
+    "kind": "reel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Quiet Slits"
+  },
+  {
+    "index": 9,
+    "id": "reel-r7-asymmetric-grid-love-letters",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 0,
+    "themeIndex": 5,
+    "kind": "reel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Editorial"
+  },
+  {
+    "index": 10,
+    "id": "reel-r7-giant-editorial-type-off-duty",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 0,
+    "themeIndex": 8,
+    "kind": "reel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Type Study"
+  },
+  {
+    "index": 11,
+    "id": "reel-r7-business-moodboard-city-geometry",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 0,
+    "themeIndex": 11,
+    "kind": "reel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Studio Board"
+  },
+  {
+    "index": 12,
+    "id": "reel-r7-window-pane-triptych-paper-hearts",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 0,
+    "themeIndex": 14,
+    "kind": "reel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Window Seat"
+  },
+  {
+    "index": 13,
+    "id": "reel-r7-curved-spiral-text-the-long-way",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 0,
+    "themeIndex": 17,
+    "kind": "reel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Orbit"
+  },
+  {
+    "index": 14,
+    "id": "reel-r7-white-gallery-pop-saltwater-diary",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 1,
+    "themeIndex": 1,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Gallery"
+  },
+  {
+    "index": 15,
+    "id": "reel-r7-black-cinema-tile-studio-studies",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 1,
+    "themeIndex": 4,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Cinema"
+  },
+  {
+    "index": 16,
+    "id": "reel-r7-calendar12-months-everyday-rituals",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 1,
+    "themeIndex": 7,
+    "kind": "reel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Twelve Chapters"
+  },
+  {
+    "index": 17,
+    "id": "reel-r7-holiday-script-glow-collected-moments",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 1,
+    "themeIndex": 10,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Love in Script"
+  },
+  {
+    "index": 18,
+    "id": "reel-r7-cutout-kinetic-pop-less-but-better",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 1,
+    "themeIndex": 13,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Paper Pop"
+  },
+  {
+    "index": 19,
+    "id": "reel-r7-imessage-notes-stack-poetry-in-motion",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 1,
+    "themeIndex": 16,
+    "kind": "reel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Messages"
+  },
+  {
+    "index": 20,
+    "id": "reel-r7-digital-core-o-s-new-collection",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 1,
+    "themeIndex": 19,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Contact OS"
+  },
+  {
+    "index": 21,
+    "id": "reel-r7-scrapbook-paperclip-slow-mornings",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 1,
+    "themeIndex": 0,
+    "kind": "reel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Keepsakes"
+  },
+  {
+    "index": 22,
+    "id": "reel-r7-minimal-vertical-slits-a-year-in-bloom",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 1,
+    "themeIndex": 3,
+    "kind": "reel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Quiet Slits"
+  },
+  {
+    "index": 23,
+    "id": "reel-r7-asymmetric-grid-soft-december",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 1,
+    "themeIndex": 6,
+    "kind": "reel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Editorial"
+  },
+  {
+    "index": 24,
+    "id": "reel-r7-giant-editorial-type-golden-weekend",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 1,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Type Study"
+  },
+  {
+    "index": 25,
+    "id": "reel-r7-business-moodboard-signal-soul",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 1,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Studio Board"
+  },
+  {
+    "index": 26,
+    "id": "reel-r7-window-pane-triptych-dinner-at-eight",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 1,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Window Seat"
+  },
+  {
+    "index": 27,
+    "id": "reel-r7-curved-spiral-text-sunday-table",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 1,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Orbit"
+  },
+  {
+    "index": 28,
+    "id": "reel-r7-white-gallery-pop-after-hours",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 2,
+    "themeIndex": 2,
+    "kind": "reel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Gallery"
+  },
+  {
+    "index": 29,
+    "id": "reel-r7-black-cinema-tile-love-letters",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 2,
+    "themeIndex": 5,
+    "kind": "reel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Cinema"
+  },
+  {
+    "index": 30,
+    "id": "reel-r7-calendar12-months-off-duty",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 2,
+    "themeIndex": 8,
+    "kind": "reel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Twelve Chapters"
+  },
+  {
+    "index": 31,
+    "id": "reel-r7-holiday-script-glow-city-geometry",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 2,
+    "themeIndex": 11,
+    "kind": "reel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Love in Script"
+  },
+  {
+    "index": 32,
+    "id": "reel-r7-cutout-kinetic-pop-paper-hearts",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 2,
+    "themeIndex": 14,
+    "kind": "reel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Paper Pop"
+  },
+  {
+    "index": 33,
+    "id": "reel-r7-imessage-notes-stack-the-long-way",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 2,
+    "themeIndex": 17,
+    "kind": "reel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Messages"
+  },
+  {
+    "index": 34,
+    "id": "reel-r7-digital-core-o-s-your-own-pace",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 2,
+    "themeIndex": 20,
+    "kind": "reel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Contact OS"
+  },
+  {
+    "index": 35,
+    "id": "reel-r7-scrapbook-paperclip-saltwater-diary",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 2,
+    "themeIndex": 1,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Keepsakes"
+  },
+  {
+    "index": 36,
+    "id": "reel-r7-minimal-vertical-slits-studio-studies",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 2,
+    "themeIndex": 4,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Quiet Slits"
+  },
+  {
+    "index": 37,
+    "id": "reel-r7-asymmetric-grid-everyday-rituals",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 2,
+    "themeIndex": 7,
+    "kind": "reel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Editorial"
+  },
+  {
+    "index": 38,
+    "id": "reel-r7-giant-editorial-type-collected-moments",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 2,
+    "themeIndex": 10,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Type Study"
+  },
+  {
+    "index": 39,
+    "id": "reel-r7-business-moodboard-less-but-better",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 2,
+    "themeIndex": 13,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Studio Board"
+  },
+  {
+    "index": 40,
+    "id": "reel-r7-window-pane-triptych-poetry-in-motion",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 2,
+    "themeIndex": 16,
+    "kind": "reel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Window Seat"
+  },
+  {
+    "index": 41,
+    "id": "reel-r7-curved-spiral-text-new-collection",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 2,
+    "themeIndex": 19,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Orbit"
+  },
+  {
+    "index": 42,
+    "id": "reel-r7-white-gallery-pop-a-year-in-bloom",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 3,
+    "themeIndex": 3,
+    "kind": "reel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Gallery"
+  },
+  {
+    "index": 43,
+    "id": "reel-r7-black-cinema-tile-soft-december",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 3,
+    "themeIndex": 6,
+    "kind": "reel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Cinema"
+  },
+  {
+    "index": 44,
+    "id": "reel-r7-calendar12-months-golden-weekend",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 3,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Twelve Chapters"
+  },
+  {
+    "index": 45,
+    "id": "reel-r7-holiday-script-glow-signal-soul",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 3,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Love in Script"
+  },
+  {
+    "index": 46,
+    "id": "reel-r7-cutout-kinetic-pop-dinner-at-eight",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 3,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Paper Pop"
+  },
+  {
+    "index": 47,
+    "id": "reel-r7-imessage-notes-stack-sunday-table",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 3,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Messages"
+  },
+  {
+    "index": 48,
+    "id": "reel-r7-digital-core-o-s-midnight-wishes",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 3,
+    "themeIndex": 21,
+    "kind": "reel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Contact OS"
+  },
+  {
+    "index": 49,
+    "id": "reel-r7-scrapbook-paperclip-after-hours",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 3,
+    "themeIndex": 2,
+    "kind": "reel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Keepsakes"
+  },
+  {
+    "index": 50,
+    "id": "reel-r7-minimal-vertical-slits-love-letters",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 3,
+    "themeIndex": 5,
+    "kind": "reel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Quiet Slits"
+  },
+  {
+    "index": 51,
+    "id": "reel-r7-asymmetric-grid-off-duty",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 3,
+    "themeIndex": 8,
+    "kind": "reel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Editorial"
+  },
+  {
+    "index": 52,
+    "id": "reel-r7-giant-editorial-type-city-geometry",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 3,
+    "themeIndex": 11,
+    "kind": "reel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Type Study"
+  },
+  {
+    "index": 53,
+    "id": "reel-r7-business-moodboard-paper-hearts",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 3,
+    "themeIndex": 14,
+    "kind": "reel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Studio Board"
+  },
+  {
+    "index": 54,
+    "id": "reel-r7-window-pane-triptych-the-long-way",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 3,
+    "themeIndex": 17,
+    "kind": "reel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Window Seat"
+  },
+  {
+    "index": 55,
+    "id": "reel-r7-curved-spiral-text-your-own-pace",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 3,
+    "themeIndex": 20,
+    "kind": "reel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Orbit"
+  },
+  {
+    "index": 56,
+    "id": "reel-r7-white-gallery-pop-studio-studies",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 4,
+    "themeIndex": 4,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Gallery"
+  },
+  {
+    "index": 57,
+    "id": "reel-r7-black-cinema-tile-everyday-rituals",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 4,
+    "themeIndex": 7,
+    "kind": "reel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Cinema"
+  },
+  {
+    "index": 58,
+    "id": "reel-r7-calendar12-months-collected-moments",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 4,
+    "themeIndex": 10,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Twelve Chapters"
+  },
+  {
+    "index": 59,
+    "id": "reel-r7-holiday-script-glow-less-but-better",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 4,
+    "themeIndex": 13,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Love in Script"
+  },
+  {
+    "index": 60,
+    "id": "reel-r7-cutout-kinetic-pop-poetry-in-motion",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 4,
+    "themeIndex": 16,
+    "kind": "reel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Paper Pop"
+  },
+  {
+    "index": 61,
+    "id": "reel-r7-imessage-notes-stack-new-collection",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 4,
+    "themeIndex": 19,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Messages"
+  },
+  {
+    "index": 62,
+    "id": "reel-r7-digital-core-o-s-slow-mornings",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 4,
+    "themeIndex": 0,
+    "kind": "reel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Contact OS"
+  },
+  {
+    "index": 63,
+    "id": "reel-r7-scrapbook-paperclip-a-year-in-bloom",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 4,
+    "themeIndex": 3,
+    "kind": "reel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Keepsakes"
+  },
+  {
+    "index": 64,
+    "id": "reel-r7-minimal-vertical-slits-soft-december",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 4,
+    "themeIndex": 6,
+    "kind": "reel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Quiet Slits"
+  },
+  {
+    "index": 65,
+    "id": "reel-r7-asymmetric-grid-golden-weekend",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 4,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Editorial"
+  },
+  {
+    "index": 66,
+    "id": "reel-r7-giant-editorial-type-signal-soul",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 4,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Type Study"
+  },
+  {
+    "index": 67,
+    "id": "reel-r7-business-moodboard-dinner-at-eight",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 4,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Studio Board"
+  },
+  {
+    "index": 68,
+    "id": "reel-r7-window-pane-triptych-sunday-table",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 4,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Window Seat"
+  },
+  {
+    "index": 69,
+    "id": "reel-r7-curved-spiral-text-midnight-wishes",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 4,
+    "themeIndex": 21,
+    "kind": "reel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Orbit"
+  },
+  {
+    "index": 70,
+    "id": "reel-r7-white-gallery-pop-love-letters",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 5,
+    "themeIndex": 5,
+    "kind": "reel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Gallery"
+  },
+  {
+    "index": 71,
+    "id": "reel-r7-black-cinema-tile-off-duty",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 5,
+    "themeIndex": 8,
+    "kind": "reel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Cinema"
+  },
+  {
+    "index": 72,
+    "id": "reel-r7-calendar12-months-city-geometry",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 5,
+    "themeIndex": 11,
+    "kind": "reel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Twelve Chapters"
+  },
+  {
+    "index": 73,
+    "id": "reel-r7-holiday-script-glow-paper-hearts",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 5,
+    "themeIndex": 14,
+    "kind": "reel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Love in Script"
+  },
+  {
+    "index": 74,
+    "id": "reel-r7-cutout-kinetic-pop-the-long-way",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 5,
+    "themeIndex": 17,
+    "kind": "reel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Paper Pop"
+  },
+  {
+    "index": 75,
+    "id": "reel-r7-imessage-notes-stack-your-own-pace",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 5,
+    "themeIndex": 20,
+    "kind": "reel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Messages"
+  },
+  {
+    "index": 76,
+    "id": "reel-r7-digital-core-o-s-saltwater-diary",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 5,
+    "themeIndex": 1,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Contact OS"
+  },
+  {
+    "index": 77,
+    "id": "reel-r7-scrapbook-paperclip-studio-studies",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 5,
+    "themeIndex": 4,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Keepsakes"
+  },
+  {
+    "index": 78,
+    "id": "reel-r7-minimal-vertical-slits-everyday-rituals",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 5,
+    "themeIndex": 7,
+    "kind": "reel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Quiet Slits"
+  },
+  {
+    "index": 79,
+    "id": "reel-r7-asymmetric-grid-collected-moments",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 5,
+    "themeIndex": 10,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Editorial"
+  },
+  {
+    "index": 80,
+    "id": "reel-r7-giant-editorial-type-less-but-better",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 5,
+    "themeIndex": 13,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Type Study"
+  },
+  {
+    "index": 81,
+    "id": "reel-r7-business-moodboard-poetry-in-motion",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 5,
+    "themeIndex": 16,
+    "kind": "reel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Studio Board"
+  },
+  {
+    "index": 82,
+    "id": "reel-r7-window-pane-triptych-new-collection",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 5,
+    "themeIndex": 19,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Window Seat"
+  },
+  {
+    "index": 83,
+    "id": "reel-r7-curved-spiral-text-slow-mornings",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 5,
+    "themeIndex": 0,
+    "kind": "reel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Orbit"
+  },
+  {
+    "index": 84,
+    "id": "reel-r7-white-gallery-pop-soft-december",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 6,
+    "themeIndex": 6,
+    "kind": "reel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Gallery"
+  },
+  {
+    "index": 85,
+    "id": "reel-r7-black-cinema-tile-golden-weekend",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 6,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Cinema"
+  },
+  {
+    "index": 86,
+    "id": "reel-r7-calendar12-months-signal-soul",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 6,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Twelve Chapters"
+  },
+  {
+    "index": 87,
+    "id": "reel-r7-holiday-script-glow-dinner-at-eight",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 6,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Love in Script"
+  },
+  {
+    "index": 88,
+    "id": "reel-r7-cutout-kinetic-pop-sunday-table",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 6,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Paper Pop"
+  },
+  {
+    "index": 89,
+    "id": "reel-r7-imessage-notes-stack-midnight-wishes",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 6,
+    "themeIndex": 21,
+    "kind": "reel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Messages"
+  },
+  {
+    "index": 90,
+    "id": "reel-r7-digital-core-o-s-after-hours",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 6,
+    "themeIndex": 2,
+    "kind": "reel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Contact OS"
+  },
+  {
+    "index": 91,
+    "id": "reel-r7-scrapbook-paperclip-love-letters",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 6,
+    "themeIndex": 5,
+    "kind": "reel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Keepsakes"
+  },
+  {
+    "index": 92,
+    "id": "reel-r7-minimal-vertical-slits-off-duty",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 6,
+    "themeIndex": 8,
+    "kind": "reel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Quiet Slits"
+  },
+  {
+    "index": 93,
+    "id": "reel-r7-asymmetric-grid-city-geometry",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 6,
+    "themeIndex": 11,
+    "kind": "reel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Editorial"
+  },
+  {
+    "index": 94,
+    "id": "reel-r7-giant-editorial-type-paper-hearts",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 6,
+    "themeIndex": 14,
+    "kind": "reel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Type Study"
+  },
+  {
+    "index": 95,
+    "id": "reel-r7-business-moodboard-the-long-way",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 6,
+    "themeIndex": 17,
+    "kind": "reel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Studio Board"
+  },
+  {
+    "index": 96,
+    "id": "reel-r7-window-pane-triptych-your-own-pace",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 6,
+    "themeIndex": 20,
+    "kind": "reel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Window Seat"
+  },
+  {
+    "index": 97,
+    "id": "reel-r7-curved-spiral-text-saltwater-diary",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 6,
+    "themeIndex": 1,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Orbit"
+  },
+  {
+    "index": 98,
+    "id": "reel-r7-white-gallery-pop-everyday-rituals",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 7,
+    "themeIndex": 7,
+    "kind": "reel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Gallery"
+  },
+  {
+    "index": 99,
+    "id": "reel-r7-black-cinema-tile-collected-moments",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 7,
+    "themeIndex": 10,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Cinema"
+  },
+  {
+    "index": 100,
+    "id": "reel-r7-calendar12-months-less-but-better",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 7,
+    "themeIndex": 13,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Twelve Chapters"
+  },
+  {
+    "index": 101,
+    "id": "reel-r7-holiday-script-glow-poetry-in-motion",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 7,
+    "themeIndex": 16,
+    "kind": "reel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Love in Script"
+  },
+  {
+    "index": 102,
+    "id": "reel-r7-cutout-kinetic-pop-new-collection",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 7,
+    "themeIndex": 19,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Paper Pop"
+  },
+  {
+    "index": 103,
+    "id": "reel-r7-imessage-notes-stack-slow-mornings",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 7,
+    "themeIndex": 0,
+    "kind": "reel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Messages"
+  },
+  {
+    "index": 104,
+    "id": "reel-r7-digital-core-o-s-a-year-in-bloom",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 7,
+    "themeIndex": 3,
+    "kind": "reel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Contact OS"
+  },
+  {
+    "index": 105,
+    "id": "reel-r7-scrapbook-paperclip-soft-december",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 7,
+    "themeIndex": 6,
+    "kind": "reel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Keepsakes"
+  },
+  {
+    "index": 106,
+    "id": "reel-r7-minimal-vertical-slits-golden-weekend",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 7,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Quiet Slits"
+  },
+  {
+    "index": 107,
+    "id": "reel-r7-asymmetric-grid-signal-soul",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 7,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Editorial"
+  },
+  {
+    "index": 108,
+    "id": "reel-r7-giant-editorial-type-dinner-at-eight",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 7,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Type Study"
+  },
+  {
+    "index": 109,
+    "id": "reel-r7-business-moodboard-sunday-table",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 7,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Studio Board"
+  },
+  {
+    "index": 110,
+    "id": "reel-r7-window-pane-triptych-midnight-wishes",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 7,
+    "themeIndex": 21,
+    "kind": "reel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Window Seat"
+  },
+  {
+    "index": 111,
+    "id": "reel-r7-curved-spiral-text-after-hours",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 7,
+    "themeIndex": 2,
+    "kind": "reel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Orbit"
+  },
+  {
+    "index": 112,
+    "id": "reel-r7-white-gallery-pop-off-duty",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 8,
+    "themeIndex": 8,
+    "kind": "reel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Gallery"
+  },
+  {
+    "index": 113,
+    "id": "reel-r7-black-cinema-tile-city-geometry",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 8,
+    "themeIndex": 11,
+    "kind": "reel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Cinema"
+  },
+  {
+    "index": 114,
+    "id": "reel-r7-calendar12-months-paper-hearts",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 8,
+    "themeIndex": 14,
+    "kind": "reel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Twelve Chapters"
+  },
+  {
+    "index": 115,
+    "id": "reel-r7-holiday-script-glow-the-long-way",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 8,
+    "themeIndex": 17,
+    "kind": "reel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Love in Script"
+  },
+  {
+    "index": 116,
+    "id": "reel-r7-cutout-kinetic-pop-your-own-pace",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 8,
+    "themeIndex": 20,
+    "kind": "reel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Paper Pop"
+  },
+  {
+    "index": 117,
+    "id": "reel-r7-imessage-notes-stack-saltwater-diary",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 8,
+    "themeIndex": 1,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Messages"
+  },
+  {
+    "index": 118,
+    "id": "reel-r7-digital-core-o-s-studio-studies",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 8,
+    "themeIndex": 4,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Contact OS"
+  },
+  {
+    "index": 119,
+    "id": "reel-r7-scrapbook-paperclip-everyday-rituals",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 8,
+    "themeIndex": 7,
+    "kind": "reel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Keepsakes"
+  },
+  {
+    "index": 120,
+    "id": "reel-r7-minimal-vertical-slits-collected-moments",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 8,
+    "themeIndex": 10,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Quiet Slits"
+  },
+  {
+    "index": 121,
+    "id": "reel-r7-asymmetric-grid-less-but-better",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 8,
+    "themeIndex": 13,
+    "kind": "reel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Editorial"
+  },
+  {
+    "index": 122,
+    "id": "reel-r7-giant-editorial-type-poetry-in-motion",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 8,
+    "themeIndex": 16,
+    "kind": "reel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Type Study"
+  },
+  {
+    "index": 123,
+    "id": "reel-r7-business-moodboard-new-collection",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 8,
+    "themeIndex": 19,
+    "kind": "reel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Studio Board"
+  },
+  {
+    "index": 124,
+    "id": "reel-r7-window-pane-triptych-slow-mornings",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 8,
+    "themeIndex": 0,
+    "kind": "reel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Window Seat"
+  },
+  {
+    "index": 125,
+    "id": "reel-r7-curved-spiral-text-a-year-in-bloom",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 8,
+    "themeIndex": 3,
+    "kind": "reel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Orbit"
+  },
+  {
+    "index": 126,
+    "id": "reel-r7-white-gallery-pop-golden-weekend",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 9,
+    "themeIndex": 9,
+    "kind": "reel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Gallery"
+  },
+  {
+    "index": 127,
+    "id": "reel-r7-black-cinema-tile-signal-soul",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 9,
+    "themeIndex": 12,
+    "kind": "reel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Cinema"
+  },
+  {
+    "index": 128,
+    "id": "reel-r7-calendar12-months-dinner-at-eight",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 9,
+    "themeIndex": 15,
+    "kind": "reel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Twelve Chapters"
+  },
+  {
+    "index": 129,
+    "id": "reel-r7-holiday-script-glow-sunday-table",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 9,
+    "themeIndex": 18,
+    "kind": "reel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Love in Script"
+  },
+  {
+    "index": 130,
+    "id": "story-r7-cutout-kinetic-pop-midnight-wishes",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 9,
+    "themeIndex": 21,
+    "kind": "story",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Paper Pop"
+  },
+  {
+    "index": 131,
+    "id": "story-r7-imessage-notes-stack-after-hours",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 9,
+    "themeIndex": 2,
+    "kind": "story",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Messages"
+  },
+  {
+    "index": 132,
+    "id": "story-r7-digital-core-o-s-love-letters",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 9,
+    "themeIndex": 5,
+    "kind": "story",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Contact OS"
+  },
+  {
+    "index": 133,
+    "id": "story-r7-scrapbook-paperclip-off-duty",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 9,
+    "themeIndex": 8,
+    "kind": "story",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Keepsakes"
+  },
+  {
+    "index": 134,
+    "id": "story-r7-minimal-vertical-slits-city-geometry",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 9,
+    "themeIndex": 11,
+    "kind": "story",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Quiet Slits"
+  },
+  {
+    "index": 135,
+    "id": "story-r7-asymmetric-grid-paper-hearts",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 9,
+    "themeIndex": 14,
+    "kind": "story",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Editorial"
+  },
+  {
+    "index": 136,
+    "id": "story-r7-giant-editorial-type-the-long-way",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 9,
+    "themeIndex": 17,
+    "kind": "story",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Type Study"
+  },
+  {
+    "index": 137,
+    "id": "story-r7-business-moodboard-your-own-pace",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 9,
+    "themeIndex": 20,
+    "kind": "story",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Studio Board"
+  },
+  {
+    "index": 138,
+    "id": "story-r7-window-pane-triptych-saltwater-diary",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 9,
+    "themeIndex": 1,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Window Seat"
+  },
+  {
+    "index": 139,
+    "id": "story-r7-curved-spiral-text-studio-studies",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 9,
+    "themeIndex": 4,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Orbit"
+  },
+  {
+    "index": 140,
+    "id": "story-r7-white-gallery-pop-collected-moments",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 10,
+    "themeIndex": 10,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Gallery"
+  },
+  {
+    "index": 141,
+    "id": "story-r7-black-cinema-tile-less-but-better",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 10,
+    "themeIndex": 13,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Cinema"
+  },
+  {
+    "index": 142,
+    "id": "story-r7-calendar12-months-poetry-in-motion",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 10,
+    "themeIndex": 16,
+    "kind": "story",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Twelve Chapters"
+  },
+  {
+    "index": 143,
+    "id": "story-r7-holiday-script-glow-new-collection",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 10,
+    "themeIndex": 19,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Love in Script"
+  },
+  {
+    "index": 144,
+    "id": "story-r7-cutout-kinetic-pop-slow-mornings",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 10,
+    "themeIndex": 0,
+    "kind": "story",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Paper Pop"
+  },
+  {
+    "index": 145,
+    "id": "story-r7-imessage-notes-stack-a-year-in-bloom",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 10,
+    "themeIndex": 3,
+    "kind": "story",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Messages"
+  },
+  {
+    "index": 146,
+    "id": "story-r7-digital-core-o-s-soft-december",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 10,
+    "themeIndex": 6,
+    "kind": "story",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Contact OS"
+  },
+  {
+    "index": 147,
+    "id": "story-r7-scrapbook-paperclip-golden-weekend",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 10,
+    "themeIndex": 9,
+    "kind": "story",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Keepsakes"
+  },
+  {
+    "index": 148,
+    "id": "story-r7-minimal-vertical-slits-signal-soul",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 10,
+    "themeIndex": 12,
+    "kind": "story",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Quiet Slits"
+  },
+  {
+    "index": 149,
+    "id": "story-r7-asymmetric-grid-dinner-at-eight",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 10,
+    "themeIndex": 15,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Editorial"
+  },
+  {
+    "index": 150,
+    "id": "story-r7-giant-editorial-type-sunday-table",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 10,
+    "themeIndex": 18,
+    "kind": "story",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Type Study"
+  },
+  {
+    "index": 151,
+    "id": "story-r7-business-moodboard-midnight-wishes",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 10,
+    "themeIndex": 21,
+    "kind": "story",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Studio Board"
+  },
+  {
+    "index": 152,
+    "id": "story-r7-window-pane-triptych-after-hours",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 10,
+    "themeIndex": 2,
+    "kind": "story",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Window Seat"
+  },
+  {
+    "index": 153,
+    "id": "story-r7-curved-spiral-text-love-letters",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 10,
+    "themeIndex": 5,
+    "kind": "story",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Orbit"
+  },
+  {
+    "index": 154,
+    "id": "story-r7-white-gallery-pop-city-geometry",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 11,
+    "themeIndex": 11,
+    "kind": "story",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Gallery"
+  },
+  {
+    "index": 155,
+    "id": "story-r7-black-cinema-tile-paper-hearts",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 11,
+    "themeIndex": 14,
+    "kind": "story",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Cinema"
+  },
+  {
+    "index": 156,
+    "id": "story-r7-calendar12-months-the-long-way",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 11,
+    "themeIndex": 17,
+    "kind": "story",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Twelve Chapters"
+  },
+  {
+    "index": 157,
+    "id": "story-r7-holiday-script-glow-your-own-pace",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 11,
+    "themeIndex": 20,
+    "kind": "story",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Love in Script"
+  },
+  {
+    "index": 158,
+    "id": "story-r7-cutout-kinetic-pop-saltwater-diary",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 11,
+    "themeIndex": 1,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Paper Pop"
+  },
+  {
+    "index": 159,
+    "id": "story-r7-imessage-notes-stack-studio-studies",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 11,
+    "themeIndex": 4,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Messages"
+  },
+  {
+    "index": 160,
+    "id": "story-r7-digital-core-o-s-everyday-rituals",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 11,
+    "themeIndex": 7,
+    "kind": "story",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Contact OS"
+  },
+  {
+    "index": 161,
+    "id": "story-r7-scrapbook-paperclip-collected-moments",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 11,
+    "themeIndex": 10,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Keepsakes"
+  },
+  {
+    "index": 162,
+    "id": "story-r7-minimal-vertical-slits-less-but-better",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 11,
+    "themeIndex": 13,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Quiet Slits"
+  },
+  {
+    "index": 163,
+    "id": "story-r7-asymmetric-grid-poetry-in-motion",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 11,
+    "themeIndex": 16,
+    "kind": "story",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Editorial"
+  },
+  {
+    "index": 164,
+    "id": "story-r7-giant-editorial-type-new-collection",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 11,
+    "themeIndex": 19,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Type Study"
+  },
+  {
+    "index": 165,
+    "id": "story-r7-business-moodboard-slow-mornings",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 11,
+    "themeIndex": 0,
+    "kind": "story",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Studio Board"
+  },
+  {
+    "index": 166,
+    "id": "story-r7-window-pane-triptych-a-year-in-bloom",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 11,
+    "themeIndex": 3,
+    "kind": "story",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Window Seat"
+  },
+  {
+    "index": 167,
+    "id": "story-r7-curved-spiral-text-soft-december",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 11,
+    "themeIndex": 6,
+    "kind": "story",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Orbit"
+  },
+  {
+    "index": 168,
+    "id": "story-r7-white-gallery-pop-signal-soul",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 12,
+    "themeIndex": 12,
+    "kind": "story",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Gallery"
+  },
+  {
+    "index": 169,
+    "id": "story-r7-black-cinema-tile-dinner-at-eight",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 12,
+    "themeIndex": 15,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Cinema"
+  },
+  {
+    "index": 170,
+    "id": "story-r7-calendar12-months-sunday-table",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 12,
+    "themeIndex": 18,
+    "kind": "story",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Twelve Chapters"
+  },
+  {
+    "index": 171,
+    "id": "story-r7-holiday-script-glow-midnight-wishes",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 12,
+    "themeIndex": 21,
+    "kind": "story",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Love in Script"
+  },
+  {
+    "index": 172,
+    "id": "story-r7-cutout-kinetic-pop-after-hours",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 12,
+    "themeIndex": 2,
+    "kind": "story",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Paper Pop"
+  },
+  {
+    "index": 173,
+    "id": "story-r7-imessage-notes-stack-love-letters",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 12,
+    "themeIndex": 5,
+    "kind": "story",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Messages"
+  },
+  {
+    "index": 174,
+    "id": "story-r7-digital-core-o-s-off-duty",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 12,
+    "themeIndex": 8,
+    "kind": "story",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Contact OS"
+  },
+  {
+    "index": 175,
+    "id": "story-r7-scrapbook-paperclip-city-geometry",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 12,
+    "themeIndex": 11,
+    "kind": "story",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Keepsakes"
+  },
+  {
+    "index": 176,
+    "id": "story-r7-minimal-vertical-slits-paper-hearts",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 12,
+    "themeIndex": 14,
+    "kind": "story",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Quiet Slits"
+  },
+  {
+    "index": 177,
+    "id": "story-r7-asymmetric-grid-the-long-way",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 12,
+    "themeIndex": 17,
+    "kind": "story",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Editorial"
+  },
+  {
+    "index": 178,
+    "id": "story-r7-giant-editorial-type-your-own-pace",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 12,
+    "themeIndex": 20,
+    "kind": "story",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Type Study"
+  },
+  {
+    "index": 179,
+    "id": "story-r7-business-moodboard-saltwater-diary",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 12,
+    "themeIndex": 1,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Studio Board"
+  },
+  {
+    "index": 180,
+    "id": "story-r7-window-pane-triptych-studio-studies",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 12,
+    "themeIndex": 4,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Window Seat"
+  },
+  {
+    "index": 181,
+    "id": "story-r7-curved-spiral-text-everyday-rituals",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 12,
+    "themeIndex": 7,
+    "kind": "story",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Orbit"
+  },
+  {
+    "index": 182,
+    "id": "story-r7-white-gallery-pop-less-but-better",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 13,
+    "themeIndex": 13,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Gallery"
+  },
+  {
+    "index": 183,
+    "id": "story-r7-black-cinema-tile-poetry-in-motion",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 13,
+    "themeIndex": 16,
+    "kind": "story",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Cinema"
+  },
+  {
+    "index": 184,
+    "id": "story-r7-calendar12-months-new-collection",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 13,
+    "themeIndex": 19,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Twelve Chapters"
+  },
+  {
+    "index": 185,
+    "id": "story-r7-holiday-script-glow-slow-mornings",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 13,
+    "themeIndex": 0,
+    "kind": "story",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Love in Script"
+  },
+  {
+    "index": 186,
+    "id": "story-r7-cutout-kinetic-pop-a-year-in-bloom",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 13,
+    "themeIndex": 3,
+    "kind": "story",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Paper Pop"
+  },
+  {
+    "index": 187,
+    "id": "story-r7-imessage-notes-stack-soft-december",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 13,
+    "themeIndex": 6,
+    "kind": "story",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Messages"
+  },
+  {
+    "index": 188,
+    "id": "story-r7-digital-core-o-s-golden-weekend",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 13,
+    "themeIndex": 9,
+    "kind": "story",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Contact OS"
+  },
+  {
+    "index": 189,
+    "id": "story-r7-scrapbook-paperclip-signal-soul",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 13,
+    "themeIndex": 12,
+    "kind": "story",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Keepsakes"
+  },
+  {
+    "index": 190,
+    "id": "story-r7-minimal-vertical-slits-dinner-at-eight",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 13,
+    "themeIndex": 15,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Quiet Slits"
+  },
+  {
+    "index": 191,
+    "id": "story-r7-asymmetric-grid-sunday-table",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 13,
+    "themeIndex": 18,
+    "kind": "story",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Editorial"
+  },
+  {
+    "index": 192,
+    "id": "story-r7-giant-editorial-type-midnight-wishes",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 13,
+    "themeIndex": 21,
+    "kind": "story",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Type Study"
+  },
+  {
+    "index": 193,
+    "id": "story-r7-business-moodboard-after-hours",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 13,
+    "themeIndex": 2,
+    "kind": "story",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Studio Board"
+  },
+  {
+    "index": 194,
+    "id": "story-r7-window-pane-triptych-love-letters",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 13,
+    "themeIndex": 5,
+    "kind": "story",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Window Seat"
+  },
+  {
+    "index": 195,
+    "id": "story-r7-curved-spiral-text-off-duty",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 13,
+    "themeIndex": 8,
+    "kind": "story",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Orbit"
+  },
+  {
+    "index": 196,
+    "id": "story-r7-white-gallery-pop-paper-hearts",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 14,
+    "themeIndex": 14,
+    "kind": "story",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Gallery"
+  },
+  {
+    "index": 197,
+    "id": "story-r7-black-cinema-tile-the-long-way",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 14,
+    "themeIndex": 17,
+    "kind": "story",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Cinema"
+  },
+  {
+    "index": 198,
+    "id": "story-r7-calendar12-months-your-own-pace",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 14,
+    "themeIndex": 20,
+    "kind": "story",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Twelve Chapters"
+  },
+  {
+    "index": 199,
+    "id": "story-r7-holiday-script-glow-saltwater-diary",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 14,
+    "themeIndex": 1,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Love in Script"
+  },
+  {
+    "index": 200,
+    "id": "story-r7-cutout-kinetic-pop-studio-studies",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 14,
+    "themeIndex": 4,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Paper Pop"
+  },
+  {
+    "index": 201,
+    "id": "story-r7-imessage-notes-stack-everyday-rituals",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 14,
+    "themeIndex": 7,
+    "kind": "story",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Messages"
+  },
+  {
+    "index": 202,
+    "id": "story-r7-digital-core-o-s-collected-moments",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 14,
+    "themeIndex": 10,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Contact OS"
+  },
+  {
+    "index": 203,
+    "id": "story-r7-scrapbook-paperclip-less-but-better",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 14,
+    "themeIndex": 13,
+    "kind": "story",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Keepsakes"
+  },
+  {
+    "index": 204,
+    "id": "story-r7-minimal-vertical-slits-poetry-in-motion",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 14,
+    "themeIndex": 16,
+    "kind": "story",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Quiet Slits"
+  },
+  {
+    "index": 205,
+    "id": "story-r7-asymmetric-grid-new-collection",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 14,
+    "themeIndex": 19,
+    "kind": "story",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Editorial"
+  },
+  {
+    "index": 206,
+    "id": "story-r7-giant-editorial-type-slow-mornings",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 14,
+    "themeIndex": 0,
+    "kind": "story",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Type Study"
+  },
+  {
+    "index": 207,
+    "id": "story-r7-business-moodboard-a-year-in-bloom",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 14,
+    "themeIndex": 3,
+    "kind": "story",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Studio Board"
+  },
+  {
+    "index": 208,
+    "id": "story-r7-window-pane-triptych-soft-december",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 14,
+    "themeIndex": 6,
+    "kind": "story",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Window Seat"
+  },
+  {
+    "index": 209,
+    "id": "story-r7-curved-spiral-text-golden-weekend",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 14,
+    "themeIndex": 9,
+    "kind": "story",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Orbit"
+  },
+  {
+    "index": 210,
+    "id": "story-r7-white-gallery-pop-dinner-at-eight",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 15,
+    "themeIndex": 15,
+    "kind": "story",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Gallery"
+  },
+  {
+    "index": 211,
+    "id": "story-r7-black-cinema-tile-sunday-table",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 15,
+    "themeIndex": 18,
+    "kind": "story",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Cinema"
+  },
+  {
+    "index": 212,
+    "id": "story-r7-calendar12-months-midnight-wishes",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 15,
+    "themeIndex": 21,
+    "kind": "story",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Twelve Chapters"
+  },
+  {
+    "index": 213,
+    "id": "story-r7-holiday-script-glow-after-hours",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 15,
+    "themeIndex": 2,
+    "kind": "story",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Love in Script"
+  },
+  {
+    "index": 214,
+    "id": "story-r7-cutout-kinetic-pop-love-letters",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 15,
+    "themeIndex": 5,
+    "kind": "story",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Paper Pop"
+  },
+  {
+    "index": 215,
+    "id": "story-r7-imessage-notes-stack-off-duty",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 15,
+    "themeIndex": 8,
+    "kind": "story",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Messages"
+  },
+  {
+    "index": 216,
+    "id": "story-r7-digital-core-o-s-city-geometry",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 15,
+    "themeIndex": 11,
+    "kind": "story",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Contact OS"
+  },
+  {
+    "index": 217,
+    "id": "story-r7-scrapbook-paperclip-paper-hearts",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 15,
+    "themeIndex": 14,
+    "kind": "story",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Keepsakes"
+  },
+  {
+    "index": 218,
+    "id": "story-r7-minimal-vertical-slits-the-long-way",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 15,
+    "themeIndex": 17,
+    "kind": "story",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Quiet Slits"
+  },
+  {
+    "index": 219,
+    "id": "story-r7-asymmetric-grid-your-own-pace",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 15,
+    "themeIndex": 20,
+    "kind": "story",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Editorial"
+  },
+  {
+    "index": 220,
+    "id": "carousel-r7-giant-editorial-type-saltwater-diary",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 15,
+    "themeIndex": 1,
+    "kind": "carousel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Type Study"
+  },
+  {
+    "index": 221,
+    "id": "carousel-r7-business-moodboard-studio-studies",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 15,
+    "themeIndex": 4,
+    "kind": "carousel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Studio Board"
+  },
+  {
+    "index": 222,
+    "id": "carousel-r7-window-pane-triptych-everyday-rituals",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 15,
+    "themeIndex": 7,
+    "kind": "carousel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Window Seat"
+  },
+  {
+    "index": 223,
+    "id": "carousel-r7-curved-spiral-text-collected-moments",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 15,
+    "themeIndex": 10,
+    "kind": "carousel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Orbit"
+  },
+  {
+    "index": 224,
+    "id": "carousel-r7-white-gallery-pop-poetry-in-motion",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 16,
+    "themeIndex": 16,
+    "kind": "carousel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Gallery"
+  },
+  {
+    "index": 225,
+    "id": "carousel-r7-black-cinema-tile-new-collection",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 16,
+    "themeIndex": 19,
+    "kind": "carousel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Cinema"
+  },
+  {
+    "index": 226,
+    "id": "carousel-r7-calendar12-months-slow-mornings",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 16,
+    "themeIndex": 0,
+    "kind": "carousel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Twelve Chapters"
+  },
+  {
+    "index": 227,
+    "id": "carousel-r7-holiday-script-glow-a-year-in-bloom",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 16,
+    "themeIndex": 3,
+    "kind": "carousel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Love in Script"
+  },
+  {
+    "index": 228,
+    "id": "carousel-r7-cutout-kinetic-pop-soft-december",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 16,
+    "themeIndex": 6,
+    "kind": "carousel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Paper Pop"
+  },
+  {
+    "index": 229,
+    "id": "carousel-r7-imessage-notes-stack-golden-weekend",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 16,
+    "themeIndex": 9,
+    "kind": "carousel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Messages"
+  },
+  {
+    "index": 230,
+    "id": "carousel-r7-digital-core-o-s-signal-soul",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 16,
+    "themeIndex": 12,
+    "kind": "carousel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Contact OS"
+  },
+  {
+    "index": 231,
+    "id": "carousel-r7-scrapbook-paperclip-dinner-at-eight",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 16,
+    "themeIndex": 15,
+    "kind": "carousel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Keepsakes"
+  },
+  {
+    "index": 232,
+    "id": "carousel-r7-minimal-vertical-slits-sunday-table",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 16,
+    "themeIndex": 18,
+    "kind": "carousel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Quiet Slits"
+  },
+  {
+    "index": 233,
+    "id": "carousel-r7-asymmetric-grid-midnight-wishes",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 16,
+    "themeIndex": 21,
+    "kind": "carousel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Editorial"
+  },
+  {
+    "index": 234,
+    "id": "carousel-r7-giant-editorial-type-after-hours",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 16,
+    "themeIndex": 2,
+    "kind": "carousel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Type Study"
+  },
+  {
+    "index": 235,
+    "id": "carousel-r7-business-moodboard-love-letters",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 16,
+    "themeIndex": 5,
+    "kind": "carousel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Studio Board"
+  },
+  {
+    "index": 236,
+    "id": "carousel-r7-window-pane-triptych-off-duty",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 16,
+    "themeIndex": 8,
+    "kind": "carousel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Window Seat"
+  },
+  {
+    "index": 237,
+    "id": "carousel-r7-curved-spiral-text-city-geometry",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 16,
+    "themeIndex": 11,
+    "kind": "carousel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Orbit"
+  },
+  {
+    "index": 238,
+    "id": "carousel-r7-white-gallery-pop-the-long-way",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 17,
+    "themeIndex": 17,
+    "kind": "carousel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Gallery"
+  },
+  {
+    "index": 239,
+    "id": "carousel-r7-black-cinema-tile-your-own-pace",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 17,
+    "themeIndex": 20,
+    "kind": "carousel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Cinema"
+  },
+  {
+    "index": 240,
+    "id": "carousel-r7-calendar12-months-saltwater-diary",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 17,
+    "themeIndex": 1,
+    "kind": "carousel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Twelve Chapters"
+  },
+  {
+    "index": 241,
+    "id": "carousel-r7-holiday-script-glow-studio-studies",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 17,
+    "themeIndex": 4,
+    "kind": "carousel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Love in Script"
+  },
+  {
+    "index": 242,
+    "id": "carousel-r7-cutout-kinetic-pop-everyday-rituals",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 17,
+    "themeIndex": 7,
+    "kind": "carousel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Paper Pop"
+  },
+  {
+    "index": 243,
+    "id": "carousel-r7-imessage-notes-stack-collected-moments",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 17,
+    "themeIndex": 10,
+    "kind": "carousel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Messages"
+  },
+  {
+    "index": 244,
+    "id": "carousel-r7-digital-core-o-s-less-but-better",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 17,
+    "themeIndex": 13,
+    "kind": "carousel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Contact OS"
+  },
+  {
+    "index": 245,
+    "id": "carousel-r7-scrapbook-paperclip-poetry-in-motion",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 17,
+    "themeIndex": 16,
+    "kind": "carousel",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Keepsakes"
+  },
+  {
+    "index": 246,
+    "id": "carousel-r7-minimal-vertical-slits-new-collection",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 17,
+    "themeIndex": 19,
+    "kind": "carousel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Quiet Slits"
+  },
+  {
+    "index": 247,
+    "id": "carousel-r7-asymmetric-grid-slow-mornings",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 17,
+    "themeIndex": 0,
+    "kind": "carousel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Editorial"
+  },
+  {
+    "index": 248,
+    "id": "carousel-r7-giant-editorial-type-a-year-in-bloom",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 17,
+    "themeIndex": 3,
+    "kind": "carousel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Type Study"
+  },
+  {
+    "index": 249,
+    "id": "carousel-r7-business-moodboard-soft-december",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 17,
+    "themeIndex": 6,
+    "kind": "carousel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Studio Board"
+  },
+  {
+    "index": 250,
+    "id": "carousel-r7-window-pane-triptych-golden-weekend",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 17,
+    "themeIndex": 9,
+    "kind": "carousel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Window Seat"
+  },
+  {
+    "index": 251,
+    "id": "carousel-r7-curved-spiral-text-signal-soul",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 17,
+    "themeIndex": 12,
+    "kind": "carousel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Orbit"
+  },
+  {
+    "index": 252,
+    "id": "carousel-r7-white-gallery-pop-sunday-table",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 18,
+    "themeIndex": 18,
+    "kind": "carousel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Gallery"
+  },
+  {
+    "index": 253,
+    "id": "carousel-r7-black-cinema-tile-midnight-wishes",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 18,
+    "themeIndex": 21,
+    "kind": "carousel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Cinema"
+  },
+  {
+    "index": 254,
+    "id": "carousel-r7-calendar12-months-after-hours",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 18,
+    "themeIndex": 2,
+    "kind": "carousel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Twelve Chapters"
+  },
+  {
+    "index": 255,
+    "id": "carousel-r7-holiday-script-glow-love-letters",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 18,
+    "themeIndex": 5,
+    "kind": "carousel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Love in Script"
+  },
+  {
+    "index": 256,
+    "id": "carousel-r7-cutout-kinetic-pop-off-duty",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 18,
+    "themeIndex": 8,
+    "kind": "carousel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Paper Pop"
+  },
+  {
+    "index": 257,
+    "id": "carousel-r7-imessage-notes-stack-city-geometry",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 18,
+    "themeIndex": 11,
+    "kind": "carousel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Messages"
+  },
+  {
+    "index": 258,
+    "id": "carousel-r7-digital-core-o-s-paper-hearts",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 18,
+    "themeIndex": 14,
+    "kind": "carousel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Contact OS"
+  },
+  {
+    "index": 259,
+    "id": "carousel-r7-scrapbook-paperclip-the-long-way",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 18,
+    "themeIndex": 17,
+    "kind": "carousel",
+    "clips": [
+      "trv_mountain_road",
+      "cozy_highway_drive",
+      "trv_coastal_boat",
+      "ocn_palm"
+    ],
+    "title": "The Long Way / Keepsakes"
+  },
+  {
+    "index": 260,
+    "id": "carousel-r7-minimal-vertical-slits-your-own-pace",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 18,
+    "themeIndex": 20,
+    "kind": "carousel",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Quiet Slits"
+  },
+  {
+    "index": 261,
+    "id": "carousel-r7-asymmetric-grid-saltwater-diary",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 18,
+    "themeIndex": 1,
+    "kind": "carousel",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Editorial"
+  },
+  {
+    "index": 262,
+    "id": "carousel-r7-giant-editorial-type-studio-studies",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 18,
+    "themeIndex": 4,
+    "kind": "carousel",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Type Study"
+  },
+  {
+    "index": 263,
+    "id": "carousel-r7-business-moodboard-everyday-rituals",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 18,
+    "themeIndex": 7,
+    "kind": "carousel",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Studio Board"
+  },
+  {
+    "index": 264,
+    "id": "carousel-r7-window-pane-triptych-collected-moments",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 18,
+    "themeIndex": 10,
+    "kind": "carousel",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Window Seat"
+  },
+  {
+    "index": 265,
+    "id": "carousel-r7-curved-spiral-text-less-but-better",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 18,
+    "themeIndex": 13,
+    "kind": "carousel",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Orbit"
+  },
+  {
+    "index": 266,
+    "id": "carousel-r7-white-gallery-pop-new-collection",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 19,
+    "themeIndex": 19,
+    "kind": "carousel",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Gallery"
+  },
+  {
+    "index": 267,
+    "id": "carousel-r7-black-cinema-tile-slow-mornings",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 19,
+    "themeIndex": 0,
+    "kind": "carousel",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Cinema"
+  },
+  {
+    "index": 268,
+    "id": "carousel-r7-calendar12-months-a-year-in-bloom",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 19,
+    "themeIndex": 3,
+    "kind": "carousel",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Twelve Chapters"
+  },
+  {
+    "index": 269,
+    "id": "carousel-r7-holiday-script-glow-soft-december",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 19,
+    "themeIndex": 6,
+    "kind": "carousel",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Love in Script"
+  },
+  {
+    "index": 270,
+    "id": "carousel-r7-cutout-kinetic-pop-golden-weekend",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 19,
+    "themeIndex": 9,
+    "kind": "carousel",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Paper Pop"
+  },
+  {
+    "index": 271,
+    "id": "carousel-r7-imessage-notes-stack-signal-soul",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 19,
+    "themeIndex": 12,
+    "kind": "carousel",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Messages"
+  },
+  {
+    "index": 272,
+    "id": "carousel-r7-digital-core-o-s-dinner-at-eight",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 19,
+    "themeIndex": 15,
+    "kind": "carousel",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Contact OS"
+  },
+  {
+    "index": 273,
+    "id": "carousel-r7-scrapbook-paperclip-sunday-table",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 19,
+    "themeIndex": 18,
+    "kind": "carousel",
+    "clips": [
+      "food_cafe_tea",
+      "cof_chemex",
+      "food_pastry_cake",
+      "cof_cup"
+    ],
+    "title": "Sunday Table / Keepsakes"
+  },
+  {
+    "index": 274,
+    "id": "carousel-r7-minimal-vertical-slits-midnight-wishes",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 19,
+    "themeIndex": 21,
+    "kind": "carousel",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Quiet Slits"
+  },
+  {
+    "index": 275,
+    "id": "carousel-r7-asymmetric-grid-after-hours",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 19,
+    "themeIndex": 2,
+    "kind": "carousel",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Editorial"
+  },
+  {
+    "index": 276,
+    "id": "carousel-r7-giant-editorial-type-love-letters",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 19,
+    "themeIndex": 5,
+    "kind": "carousel",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Type Study"
+  },
+  {
+    "index": 277,
+    "id": "carousel-r7-business-moodboard-off-duty",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 19,
+    "themeIndex": 8,
+    "kind": "carousel",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Studio Board"
+  },
+  {
+    "index": 278,
+    "id": "carousel-r7-window-pane-triptych-city-geometry",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 19,
+    "themeIndex": 11,
+    "kind": "carousel",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Window Seat"
+  },
+  {
+    "index": 279,
+    "id": "carousel-r7-curved-spiral-text-paper-hearts",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 19,
+    "themeIndex": 14,
+    "kind": "carousel",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Orbit"
+  },
+  {
+    "index": 280,
+    "id": "collage-r7-white-gallery-pop-your-own-pace",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 20,
+    "themeIndex": 20,
+    "kind": "collage",
+    "clips": [
+      "cozy_sunlight_tree",
+      "cozy_wildflowers",
+      "aes_orchid",
+      "cozy_reading_book"
+    ],
+    "title": "Your Own Pace / Gallery"
+  },
+  {
+    "index": 281,
+    "id": "collage-r7-black-cinema-tile-saltwater-diary",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 20,
+    "themeIndex": 1,
+    "kind": "collage",
+    "clips": [
+      "ocn_waves",
+      "ocn_walk",
+      "trv_coastal_boat",
+      "ocn_sunset"
+    ],
+    "title": "Saltwater Diary / Cinema"
+  },
+  {
+    "index": 282,
+    "id": "collage-r7-calendar12-months-studio-studies",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 20,
+    "themeIndex": 4,
+    "kind": "collage",
+    "clips": [
+      "sty_studio_shoot",
+      "sty_urban_window",
+      "trv_gothic_facade",
+      "sty_editorial_boots"
+    ],
+    "title": "Studio Studies / Twelve Chapters"
+  },
+  {
+    "index": 283,
+    "id": "collage-r7-holiday-script-glow-everyday-rituals",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 20,
+    "themeIndex": 7,
+    "kind": "collage",
+    "clips": [
+      "cof_grounds",
+      "cozy_reading_book",
+      "cozy_sunlight_tree",
+      "food_brunch_berries"
+    ],
+    "title": "Everyday Rituals / Love in Script"
+  },
+  {
+    "index": 284,
+    "id": "collage-r7-cutout-kinetic-pop-collected-moments",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 20,
+    "themeIndex": 10,
+    "kind": "collage",
+    "clips": [
+      "ngt_party_toast",
+      "trv_coastal_boat",
+      "cozy_wildflowers",
+      "fash_dancer"
+    ],
+    "title": "Collected Moments / Paper Pop"
+  },
+  {
+    "index": 285,
+    "id": "collage-r7-imessage-notes-stack-less-but-better",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 20,
+    "themeIndex": 13,
+    "kind": "collage",
+    "clips": [
+      "ocn_waves",
+      "cozy_sunlight_tree",
+      "aes_orchid",
+      "trv_mountain_road"
+    ],
+    "title": "Less, But Better / Messages"
+  },
+  {
+    "index": 286,
+    "id": "collage-r7-digital-core-o-s-poetry-in-motion",
+    "engine": "digitalCoreOS",
+    "engineIndex": 6,
+    "variant": 20,
+    "themeIndex": 16,
+    "kind": "collage",
+    "clips": [
+      "fash_dancer",
+      "aes_spin",
+      "ocn_sunset",
+      "cozy_reading_book"
+    ],
+    "title": "Poetry in Motion / Contact OS"
+  },
+  {
+    "index": 287,
+    "id": "collage-r7-scrapbook-paperclip-new-collection",
+    "engine": "scrapbookPaperclip",
+    "engineIndex": 7,
+    "variant": 20,
+    "themeIndex": 19,
+    "kind": "collage",
+    "clips": [
+      "sty_studio_shoot",
+      "fash_model",
+      "sty_urban_window",
+      "fash_camaro"
+    ],
+    "title": "New Collection / Keepsakes"
+  },
+  {
+    "index": 288,
+    "id": "collage-r7-minimal-vertical-slits-slow-mornings",
+    "engine": "minimalVerticalSlits",
+    "engineIndex": 8,
+    "variant": 20,
+    "themeIndex": 0,
+    "kind": "collage",
+    "clips": [
+      "cof_brew",
+      "cof_cup",
+      "cof_chemex",
+      "food_cafe_tea"
+    ],
+    "title": "Slow Mornings / Quiet Slits"
+  },
+  {
+    "index": 289,
+    "id": "collage-r7-asymmetric-grid-a-year-in-bloom",
+    "engine": "asymmetricGrid",
+    "engineIndex": 9,
+    "variant": 20,
+    "themeIndex": 3,
+    "kind": "collage",
+    "clips": [
+      "cozy_wildflowers",
+      "aes_orchid",
+      "aes_picnic",
+      "cozy_sunlight_tree"
+    ],
+    "title": "A Year in Bloom / Editorial"
+  },
+  {
+    "index": 290,
+    "id": "collage-r7-giant-editorial-type-soft-december",
+    "engine": "giantEditorialType",
+    "engineIndex": 10,
+    "variant": 20,
+    "themeIndex": 6,
+    "kind": "collage",
+    "clips": [
+      "cozy_reading_book",
+      "aes_rain",
+      "ngt_avenue_bokeh",
+      "food_cafe_tea"
+    ],
+    "title": "Soft December / Type Study"
+  },
+  {
+    "index": 291,
+    "id": "collage-r7-business-moodboard-golden-weekend",
+    "engine": "businessMoodboard",
+    "engineIndex": 11,
+    "variant": 20,
+    "themeIndex": 9,
+    "kind": "collage",
+    "clips": [
+      "sum_pool_sunlight",
+      "ocn_palm",
+      "aes_picnic",
+      "food_margarita"
+    ],
+    "title": "Golden Weekend / Studio Board"
+  },
+  {
+    "index": 292,
+    "id": "collage-r7-window-pane-triptych-signal-soul",
+    "engine": "windowPaneTriptych",
+    "engineIndex": 12,
+    "variant": 20,
+    "themeIndex": 12,
+    "kind": "collage",
+    "clips": [
+      "ngt_neon_glasses",
+      "ngt_aerial",
+      "fash_booth",
+      "ngt_walk"
+    ],
+    "title": "Signal & Soul / Window Seat"
+  },
+  {
+    "index": 293,
+    "id": "collage-r7-curved-spiral-text-dinner-at-eight",
+    "engine": "curvedSpiralText",
+    "engineIndex": 13,
+    "variant": 20,
+    "themeIndex": 15,
+    "kind": "collage",
+    "clips": [
+      "ngt_party_toast",
+      "food_pastry_cake",
+      "food_margarita",
+      "food_brunch_berries"
+    ],
+    "title": "Dinner at Eight / Orbit"
+  },
+  {
+    "index": 294,
+    "id": "collage-r7-white-gallery-pop-midnight-wishes",
+    "engine": "whiteGalleryPop",
+    "engineIndex": 0,
+    "variant": 21,
+    "themeIndex": 21,
+    "kind": "collage",
+    "clips": [
+      "ngt_sky",
+      "ngt_party_toast",
+      "ngt_aerial",
+      "ocn_sunset"
+    ],
+    "title": "Midnight Wishes / Gallery"
+  },
+  {
+    "index": 295,
+    "id": "collage-r7-black-cinema-tile-after-hours",
+    "engine": "blackCinemaTile",
+    "engineIndex": 1,
+    "variant": 21,
+    "themeIndex": 2,
+    "kind": "collage",
+    "clips": [
+      "ngt_walk",
+      "ngt_avenue_bokeh",
+      "ngt_city_skyline",
+      "ngt_neon_glasses"
+    ],
+    "title": "After Hours / Cinema"
+  },
+  {
+    "index": 296,
+    "id": "collage-r7-calendar12-months-love-letters",
+    "engine": "calendar12Months",
+    "engineIndex": 2,
+    "variant": 21,
+    "themeIndex": 5,
+    "kind": "collage",
+    "clips": [
+      "sum_couple_sunset",
+      "ngt_couple",
+      "aes_rain",
+      "trv_cafe_date"
+    ],
+    "title": "Love Letters / Twelve Chapters"
+  },
+  {
+    "index": 297,
+    "id": "collage-r7-holiday-script-glow-off-duty",
+    "engine": "holidayScriptGlow",
+    "engineIndex": 3,
+    "variant": 21,
+    "themeIndex": 8,
+    "kind": "collage",
+    "clips": [
+      "fash_model",
+      "sty_sunglasses",
+      "sty_editorial_boots",
+      "sum_tropical_dress"
+    ],
+    "title": "Off Duty / Love in Script"
+  },
+  {
+    "index": 298,
+    "id": "collage-r7-cutout-kinetic-pop-city-geometry",
+    "engine": "cutoutKineticPop",
+    "engineIndex": 4,
+    "variant": 21,
+    "themeIndex": 11,
+    "kind": "collage",
+    "clips": [
+      "trv_gothic_facade",
+      "sty_urban_window",
+      "ngt_city_skyline",
+      "cozy_highway_drive"
+    ],
+    "title": "City Geometry / Paper Pop"
+  },
+  {
+    "index": 299,
+    "id": "collage-r7-imessage-notes-stack-paper-hearts",
+    "engine": "imessageNotesStack",
+    "engineIndex": 5,
+    "variant": 21,
+    "themeIndex": 14,
+    "kind": "collage",
+    "clips": [
+      "aes_spin",
+      "sum_couple_sunset",
+      "cozy_wildflowers",
+      "aes_picnic"
+    ],
+    "title": "Paper Hearts / Messages"
+  }
+]
