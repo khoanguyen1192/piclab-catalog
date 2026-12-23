@@ -40,24 +40,6 @@
       ]
     },
     {
-      "id": "drop-table-for-two",
-      "title": "Table for Two",
-      "theme": "Food",
-      "shape": "square",
-      "layouts": [
-        "splitFocus",
-        "masonry"
-      ],
-      "palette": "rosewood",
-      "photos": [
-        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
-        "editorial-espresso",
-        "editorial-picnic",
-        "gallery-citrus",
-        "editorial-florals"
-      ]
-    },
-    {
       "id": "drop-sunday-letters",
       "title": "Sunday Letters",
       "theme": "Lifestyle",
@@ -212,59 +194,6 @@
       ]
     },
     {
-      "id": "story-alpine",
-      "title": "Above the Timberline",
-      "layouts": [
-        "feature"
-      ],
-      "shape": "story",
-      "spacing": "compact",
-      "palette": "mist",
-      "captionStyle": "mono",
-      "signature": "ALPINE CLUB",
-      "theme": "Travel",
-      "photos": [
-        "remote-7a4f97628103d220894a45b7c4e822c00225b2898a4cc66ad84d2430346e5614",
-        "editorial-headland",
-        "editorial-lobby"
-      ]
-    },
-    {
-      "id": "classic-tart",
-      "title": "Lemon & Linen",
-      "layouts": [
-        "feature"
-      ],
-      "shape": "classic",
-      "spacing": "regular",
-      "palette": "oat",
-      "captionStyle": "editorial",
-      "signature": "AT THE TABLE",
-      "theme": "Food",
-      "photos": [
-        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
-        "editorial-espresso",
-        "editorial-picnic"
-      ]
-    },
-    {
-      "id": "square-soft-focus",
-      "title": "Soft Focus",
-      "layouts": [
-        "offset"
-      ],
-      "shape": "square",
-      "spacing": "regular",
-      "palette": "lavender",
-      "captionStyle": "editorial",
-      "signature": "IN SEASON",
-      "theme": "Lifestyle",
-      "photos": [
-        "editorial-florals",
-        "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6"
-      ]
-    },
-    {
       "id": "portrait-structure",
       "title": "Lines of Light",
       "layouts": [
@@ -303,50 +232,6 @@
         "editorial-cyclist",
         "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
         "editorial-florals"
-      ]
-    },
-    {
-      "id": "story-city-in-six",
-      "title": "City in Six",
-      "layouts": [
-        "feature",
-        "feature"
-      ],
-      "shape": "story",
-      "spacing": "regular",
-      "palette": "ink",
-      "captionStyle": "modern",
-      "signature": "CONTACT SHEET",
-      "theme": "Recaps",
-      "photos": [
-        "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
-        "editorial-cyclist",
-        "editorial-museum",
-        "gallery-stairwell",
-        "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
-        "gallery-citrus"
-      ]
-    },
-    {
-      "id": "story-quiet-month",
-      "title": "A Quiet Month",
-      "layouts": [
-        "splitFocus",
-        "offset"
-      ],
-      "shape": "story",
-      "spacing": "regular",
-      "palette": "olive",
-      "captionStyle": "editorial",
-      "signature": "LITTLE MOMENTS",
-      "theme": "Recaps",
-      "photos": [
-        "editorial-florals",
-        "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6",
-        "editorial-picnic",
-        "editorial-espresso",
-        "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
-        "editorial-headland"
       ]
     },
     {
@@ -2348,7 +2233,7 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 4,
+  "revision": 5,
   "aliases": [
     {
       "name": "sticker-weekend-3",
