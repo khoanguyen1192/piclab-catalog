@@ -18,7 +18,8 @@
         "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b",
         "remote-18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1",
         "editorial-florals"
-      ]
+      ],
+      "premium": false
     },
     {
       "id": "drop-alpine-post",
@@ -37,7 +38,8 @@
         "editorial-headland",
         "gallery-kayak",
         "remote-3e26fd2facdcd9c238f375fa9879650a6ec94aa71932692a5adc0150595f238b"
-      ]
+      ],
+      "premium": false
     },
     {
       "id": "drop-sunday-letters",
@@ -54,7 +56,8 @@
         "editorial-espresso",
         "editorial-florals",
         "gallery-stairwell"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "story-table-for-two",
@@ -75,7 +78,8 @@
         "editorial-florals",
         "editorial-picnic",
         "gallery-citrus"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "portrait-after-the-rain",
@@ -97,7 +101,8 @@
         "editorial-museum",
         "editorial-lobby",
         "gallery-stairwell"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "portrait-coastal-postcard",
@@ -115,7 +120,8 @@
         "editorial-headland",
         "gallery-citrus",
         "gallery-stairwell"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "portrait-city-issue",
@@ -134,7 +140,8 @@
         "editorial-museum",
         "editorial-cyclist",
         "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "story-bloom-notes",
@@ -152,7 +159,8 @@
         "editorial-florals",
         "editorial-picnic",
         "remote-18c6df9e121f684c2c3ce586069fd7836625a4063851cf8c030f79ae5db570d1"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "story-dinner-party",
@@ -170,7 +178,8 @@
         "remote-a0aed7c297588b5d8eb74221deed8f7d047cf5edbf3075bb07b69c968d90afe6",
         "remote-817982467e188781ef49e6edc2e0900c19f7afeb6be2988e75560eb2057e6b21",
         "editorial-florals"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "portrait-check-in",
@@ -191,7 +200,8 @@
         "gallery-stairwell",
         "gallery-citrus",
         "editorial-museum"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "portrait-structure",
@@ -210,7 +220,8 @@
         "editorial-lobby",
         "gallery-kayak",
         "coast"
-      ]
+      ],
+      "premium": true
     },
     {
       "id": "story-weekend-recap",
@@ -232,7 +243,8 @@
         "editorial-cyclist",
         "remote-51429eb50f1f3acd158a185649f4fd91e37481b3805df373bf810931ed154233",
         "editorial-florals"
-      ]
+      ],
+      "premium": true
     },
     {
       "premium": true,
@@ -279,7 +291,7 @@
       "spacing": "compact",
       "captionStyle": "editorial",
       "signature": "OCEAN AIR JOURNAL",
-      "premium": false
+      "premium": true
     },
     {
       "id": "scrl-city-in-six-frames",
@@ -393,7 +405,7 @@
       "spacing": "regular",
       "captionStyle": "modern",
       "signature": "MUSEUM MILE",
-      "premium": false
+      "premium": true
     },
     {
       "id": "scrl-pool-to-coast",
@@ -508,7 +520,7 @@
       "spacing": "compact",
       "captionStyle": "mono",
       "signature": "WEEKEND IN BLOOM",
-      "premium": false
+      "premium": true
     },
     {
       "id": "scrl-architectural-silence",
@@ -621,7 +633,7 @@
       "spacing": "regular",
       "captionStyle": "editorial",
       "signature": "STREET STYLE INDEX",
-      "premium": false
+      "premium": true
     },
     {
       "id": "scrl-a-table-in-the-sun",
@@ -735,7 +747,7 @@
       "spacing": "compact",
       "captionStyle": "modern",
       "signature": "GARDEN PARTY ALBUM",
-      "premium": false
+      "premium": true
     },
     {
       "id": "scrl-room-with-a-view",
@@ -851,7 +863,7 @@
       "spacing": "regular",
       "captionStyle": "mono",
       "signature": "SWEET SUNDAY SPREAD",
-      "premium": false
+      "premium": true
     },
     {
       "id": "scrl-open-road-scrapbook",
@@ -909,7 +921,8 @@
         "filter": "Amber",
         "position": 0.7
       },
-      "theme": "Recaps"
+      "theme": "Recaps",
+      "premium": false
     },
     {
       "name": "Daybook",
@@ -937,7 +950,8 @@
         "filter": "Fade",
         "position": 0.72
       },
-      "theme": "Recaps"
+      "theme": "Recaps",
+      "premium": true
     },
     {
       "name": "After Hours",
@@ -965,7 +979,8 @@
         "filter": "Cinema",
         "position": 0.26
       },
-      "theme": "Lifestyle"
+      "theme": "Lifestyle",
+      "premium": true
     },
     {
       "name": "Postcard",
@@ -993,7 +1008,8 @@
         "filter": "Amber",
         "position": 0.66
       },
-      "theme": "Travel"
+      "theme": "Travel",
+      "premium": true
     },
     {
       "name": "Coast Cut",
@@ -1023,7 +1039,8 @@
         "filter": "Amber",
         "position": 0.28
       },
-      "theme": "Travel"
+      "theme": "Travel",
+      "premium": true
     },
     {
       "name": "Night Edit",
@@ -1054,7 +1071,8 @@
         "filter": "Mono",
         "position": 0.46
       },
-      "theme": "Style"
+      "theme": "Style",
+      "premium": true
     },
     {
       "name": "City Lines",
@@ -1084,7 +1102,8 @@
         "filter": "Mono",
         "position": 0.68
       },
-      "theme": "Minimal"
+      "theme": "Minimal",
+      "premium": true
     },
     {
       "name": "Market Morning",
@@ -1114,7 +1133,8 @@
         "filter": "Amber",
         "position": 0.22
       },
-      "theme": "Food"
+      "theme": "Food",
+      "premium": true
     },
     {
       "name": "In Bloom",
@@ -1144,7 +1164,8 @@
         "filter": "Fade",
         "position": 0.65
       },
-      "theme": "Lifestyle"
+      "theme": "Lifestyle",
+      "premium": true
     },
     {
       "name": "Street Edit",
@@ -1174,7 +1195,8 @@
         "filter": "Cinema",
         "position": 0.27
       },
-      "theme": "Style"
+      "theme": "Style",
+      "premium": true
     },
     {
       "name": "Make a Wish",
@@ -1204,7 +1226,8 @@
         "filter": "Amber",
         "position": 0.7
       },
-      "theme": "Occasions"
+      "theme": "Occasions",
+      "premium": true
     },
     {
       "name": "Alpine Hours",
@@ -1234,7 +1257,8 @@
         "filter": "Fade",
         "position": 0.24
       },
-      "theme": "Travel"
+      "theme": "Travel",
+      "premium": true
     }
   ],
   "stickers": [
@@ -2853,7 +2877,7 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 6,
+  "revision": 7,
   "aliases": [
     {
       "name": "sticker-weekend-3",
