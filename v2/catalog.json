@@ -257,6 +257,626 @@
       "showsCaption": true,
       "captionStyle": "editorial",
       "signature": "A CITY IN FRAMES"
+    },
+    {
+      "id": "scrl-ocean-air-journal",
+      "title": "Ocean Air Journal",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "feature",
+        "diptych",
+        "offset"
+      ],
+      "palette": "chalk",
+      "photos": [
+        "editorial-headland",
+        "coast",
+        "gallery-kayak",
+        "gallery-citrus",
+        "gallery-stairwell"
+      ],
+      "spacing": "compact",
+      "captionStyle": "editorial",
+      "signature": "OCEAN AIR JOURNAL",
+      "premium": false
+    },
+    {
+      "id": "scrl-city-in-six-frames",
+      "title": "City in Six Frames",
+      "theme": "Travel",
+      "shape": "story",
+      "layouts": [
+        "offCenter",
+        "cascade",
+        "masonry"
+      ],
+      "palette": "mist",
+      "photos": [
+        "editorial-museum",
+        "editorial-lobby",
+        "editorial-cyclist",
+        "gallery-stairwell",
+        "contours",
+        "terrace"
+      ],
+      "spacing": "regular",
+      "captionStyle": "mono",
+      "signature": "CITY IN SIX FRAMES",
+      "premium": true
+    },
+    {
+      "id": "scrl-the-espresso-edit",
+      "title": "The Espresso Edit",
+      "theme": "Food",
+      "shape": "portrait",
+      "layouts": [
+        "diptych",
+        "feature",
+        "offset"
+      ],
+      "palette": "oat",
+      "photos": [
+        "editorial-espresso",
+        "gallery-citrus",
+        "editorial-picnic",
+        "editorial-florals"
+      ],
+      "spacing": "compact",
+      "captionStyle": "modern",
+      "signature": "THE ESPRESSO EDIT",
+      "premium": true
+    },
+    {
+      "id": "scrl-botanical-sunday",
+      "title": "Botanical Sunday",
+      "theme": "Lifestyle",
+      "shape": "portrait",
+      "layouts": [
+        "masonry",
+        "offCenter",
+        "feature"
+      ],
+      "palette": "olive",
+      "photos": [
+        "editorial-florals",
+        "editorial-picnic",
+        "terrace",
+        "editorial-headland"
+      ],
+      "spacing": "regular",
+      "captionStyle": "editorial",
+      "signature": "BOTANICAL SUNDAY",
+      "premium": true
+    },
+    {
+      "id": "scrl-night-walk-archive",
+      "title": "Night Walk Archive",
+      "theme": "Style",
+      "shape": "story",
+      "layouts": [
+        "cascade",
+        "splitFocus",
+        "offset"
+      ],
+      "palette": "ink",
+      "photos": [
+        "editorial-night",
+        "editorial-cyclist",
+        "editorial-museum",
+        "strata",
+        "contours"
+      ],
+      "spacing": "compact",
+      "captionStyle": "mono",
+      "signature": "NIGHT WALK ARCHIVE",
+      "premium": true
+    },
+    {
+      "id": "scrl-museum-mile",
+      "title": "Museum Mile",
+      "theme": "Minimal",
+      "shape": "portrait",
+      "layouts": [
+        "splitFocus",
+        "feature",
+        "offCenter"
+      ],
+      "palette": "chalk",
+      "photos": [
+        "editorial-museum",
+        "contours",
+        "gallery-stairwell",
+        "editorial-lobby",
+        "strata"
+      ],
+      "spacing": "regular",
+      "captionStyle": "modern",
+      "signature": "MUSEUM MILE",
+      "premium": false
+    },
+    {
+      "id": "scrl-pool-to-coast",
+      "title": "Pool to Coast",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "feature",
+        "offset",
+        "diptych"
+      ],
+      "palette": "mist",
+      "photos": [
+        "coast",
+        "gallery-kayak",
+        "editorial-headland",
+        "current",
+        "terrace"
+      ],
+      "spacing": "compact",
+      "captionStyle": "editorial",
+      "signature": "POOL TO COAST",
+      "premium": true
+    },
+    {
+      "id": "scrl-fashion-contact-book",
+      "title": "Fashion Contact Book",
+      "theme": "Style",
+      "shape": "story",
+      "layouts": [
+        "masonry",
+        "cascade",
+        "diptych"
+      ],
+      "palette": "ink",
+      "photos": [
+        "editorial-fashion",
+        "editorial-cyclist",
+        "editorial-night",
+        "contours",
+        "gallery-stairwell"
+      ],
+      "spacing": "regular",
+      "captionStyle": "mono",
+      "signature": "FASHION CONTACT BOOK",
+      "premium": true
+    },
+    {
+      "id": "scrl-citrus-table-club",
+      "title": "Citrus Table Club",
+      "theme": "Food",
+      "shape": "portrait",
+      "layouts": [
+        "feature",
+        "masonry",
+        "offCenter"
+      ],
+      "palette": "oat",
+      "photos": [
+        "gallery-citrus",
+        "editorial-picnic",
+        "editorial-espresso",
+        "editorial-florals",
+        "terrace"
+      ],
+      "spacing": "compact",
+      "captionStyle": "modern",
+      "signature": "CITRUS TABLE CLUB",
+      "premium": true
+    },
+    {
+      "id": "scrl-letters-from-the-lobby",
+      "title": "Letters from the Lobby",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "offset",
+        "feature",
+        "cascade"
+      ],
+      "palette": "pine",
+      "photos": [
+        "editorial-lobby",
+        "gallery-stairwell",
+        "editorial-museum",
+        "terrace",
+        "contours"
+      ],
+      "spacing": "regular",
+      "captionStyle": "editorial",
+      "signature": "LETTERS FROM THE LOBBY",
+      "premium": true
+    },
+    {
+      "id": "scrl-weekend-in-bloom",
+      "title": "Weekend in Bloom",
+      "theme": "Recaps",
+      "shape": "story",
+      "layouts": [
+        "offCenter",
+        "masonry",
+        "feature"
+      ],
+      "palette": "rosewood",
+      "photos": [
+        "editorial-florals",
+        "editorial-espresso",
+        "editorial-picnic",
+        "editorial-headland",
+        "gallery-citrus"
+      ],
+      "spacing": "compact",
+      "captionStyle": "mono",
+      "signature": "WEEKEND IN BLOOM",
+      "premium": false
+    },
+    {
+      "id": "scrl-architectural-silence",
+      "title": "Architectural Silence",
+      "theme": "Minimal",
+      "shape": "portrait",
+      "layouts": [
+        "splitFocus",
+        "diptych",
+        "offset"
+      ],
+      "palette": "chalk",
+      "photos": [
+        "strata",
+        "contours",
+        "editorial-museum",
+        "gallery-stairwell",
+        "editorial-lobby"
+      ],
+      "spacing": "regular",
+      "captionStyle": "modern",
+      "signature": "ARCHITECTURAL SILENCE",
+      "premium": true
+    },
+    {
+      "id": "scrl-coastal-color-study",
+      "title": "Coastal Color Study",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "diptych",
+        "feature",
+        "masonry"
+      ],
+      "palette": "olive",
+      "photos": [
+        "editorial-headland",
+        "coast",
+        "gallery-citrus",
+        "gallery-kayak",
+        "current"
+      ],
+      "spacing": "compact",
+      "captionStyle": "editorial",
+      "signature": "COASTAL COLOR STUDY",
+      "premium": true
+    },
+    {
+      "id": "scrl-slow-living-pages",
+      "title": "Slow Living Pages",
+      "theme": "Lifestyle",
+      "shape": "story",
+      "layouts": [
+        "offset",
+        "offCenter",
+        "diptych"
+      ],
+      "palette": "oat",
+      "photos": [
+        "editorial-espresso",
+        "terrace",
+        "editorial-florals",
+        "editorial-picnic"
+      ],
+      "spacing": "regular",
+      "captionStyle": "mono",
+      "signature": "SLOW LIVING PAGES",
+      "premium": true
+    },
+    {
+      "id": "scrl-afterparty-keepsakes",
+      "title": "Afterparty Keepsakes",
+      "theme": "Occasions",
+      "shape": "portrait",
+      "layouts": [
+        "cascade",
+        "masonry",
+        "feature"
+      ],
+      "palette": "rosewood",
+      "photos": [
+        "editorial-night",
+        "editorial-fashion",
+        "editorial-florals",
+        "editorial-lobby"
+      ],
+      "spacing": "compact",
+      "captionStyle": "modern",
+      "signature": "AFTERPARTY KEEPSAKES",
+      "premium": true
+    },
+    {
+      "id": "scrl-street-style-index",
+      "title": "Street Style Index",
+      "theme": "Style",
+      "shape": "portrait",
+      "layouts": [
+        "masonry",
+        "splitFocus",
+        "cascade"
+      ],
+      "palette": "mist",
+      "photos": [
+        "editorial-fashion",
+        "editorial-cyclist",
+        "gallery-stairwell",
+        "editorial-museum",
+        "contours"
+      ],
+      "spacing": "regular",
+      "captionStyle": "editorial",
+      "signature": "STREET STYLE INDEX",
+      "premium": false
+    },
+    {
+      "id": "scrl-a-table-in-the-sun",
+      "title": "A Table in the Sun",
+      "theme": "Food",
+      "shape": "story",
+      "layouts": [
+        "offCenter",
+        "feature",
+        "diptych"
+      ],
+      "palette": "olive",
+      "photos": [
+        "editorial-picnic",
+        "gallery-citrus",
+        "editorial-espresso",
+        "terrace",
+        "editorial-florals"
+      ],
+      "spacing": "compact",
+      "captionStyle": "mono",
+      "signature": "A TABLE IN THE SUN",
+      "premium": true
+    },
+    {
+      "id": "scrl-blue-water-notes",
+      "title": "Blue Water Notes",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "splitFocus",
+        "offset",
+        "feature"
+      ],
+      "palette": "mist",
+      "photos": [
+        "current",
+        "coast",
+        "gallery-kayak",
+        "editorial-headland",
+        "terrace"
+      ],
+      "spacing": "regular",
+      "captionStyle": "modern",
+      "signature": "BLUE WATER NOTES",
+      "premium": true
+    },
+    {
+      "id": "scrl-the-friday-collection",
+      "title": "The Friday Collection",
+      "theme": "Recaps",
+      "shape": "portrait",
+      "layouts": [
+        "cascade",
+        "offCenter",
+        "masonry"
+      ],
+      "palette": "ink",
+      "photos": [
+        "editorial-cyclist",
+        "editorial-espresso",
+        "editorial-fashion",
+        "editorial-night",
+        "editorial-lobby"
+      ],
+      "spacing": "compact",
+      "captionStyle": "editorial",
+      "signature": "THE FRIDAY COLLECTION",
+      "premium": true
+    },
+    {
+      "id": "scrl-soft-corners",
+      "title": "Soft Corners",
+      "theme": "Minimal",
+      "shape": "story",
+      "layouts": [
+        "offset",
+        "diptych",
+        "splitFocus"
+      ],
+      "palette": "oat",
+      "photos": [
+        "gallery-stairwell",
+        "editorial-lobby",
+        "contours",
+        "editorial-museum"
+      ],
+      "spacing": "regular",
+      "captionStyle": "mono",
+      "signature": "SOFT CORNERS",
+      "premium": true
+    },
+    {
+      "id": "scrl-garden-party-album",
+      "title": "Garden Party Album",
+      "theme": "Occasions",
+      "shape": "portrait",
+      "layouts": [
+        "feature",
+        "offCenter",
+        "masonry"
+      ],
+      "palette": "rosewood",
+      "photos": [
+        "editorial-florals",
+        "terrace",
+        "editorial-picnic",
+        "gallery-citrus",
+        "editorial-espresso"
+      ],
+      "spacing": "compact",
+      "captionStyle": "modern",
+      "signature": "GARDEN PARTY ALBUM",
+      "premium": false
+    },
+    {
+      "id": "scrl-room-with-a-view",
+      "title": "Room with a View",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "feature",
+        "splitFocus",
+        "offset"
+      ],
+      "palette": "pine",
+      "photos": [
+        "editorial-lobby",
+        "terrace",
+        "editorial-headland",
+        "gallery-stairwell",
+        "coast"
+      ],
+      "spacing": "regular",
+      "captionStyle": "editorial",
+      "signature": "ROOM WITH A VIEW",
+      "premium": true
+    },
+    {
+      "id": "scrl-everyday-paper-trail",
+      "title": "Everyday Paper Trail",
+      "theme": "Lifestyle",
+      "shape": "story",
+      "layouts": [
+        "masonry",
+        "offset",
+        "cascade"
+      ],
+      "palette": "chalk",
+      "photos": [
+        "editorial-espresso",
+        "editorial-museum",
+        "editorial-florals",
+        "gallery-stairwell",
+        "editorial-picnic"
+      ],
+      "spacing": "compact",
+      "captionStyle": "mono",
+      "signature": "EVERYDAY PAPER TRAIL",
+      "premium": true
+    },
+    {
+      "id": "scrl-the-monochrome-walk",
+      "title": "The Monochrome Walk",
+      "theme": "Style",
+      "shape": "portrait",
+      "layouts": [
+        "splitFocus",
+        "cascade",
+        "diptych"
+      ],
+      "palette": "ink",
+      "photos": [
+        "contours",
+        "strata",
+        "editorial-cyclist",
+        "editorial-fashion",
+        "editorial-museum"
+      ],
+      "spacing": "regular",
+      "captionStyle": "modern",
+      "signature": "THE MONOCHROME WALK",
+      "premium": true
+    },
+    {
+      "id": "scrl-postcards-for-tomorrow",
+      "title": "Postcards for Tomorrow",
+      "theme": "Recaps",
+      "shape": "portrait",
+      "layouts": [
+        "offCenter",
+        "feature",
+        "offset",
+        "masonry"
+      ],
+      "palette": "mist",
+      "photos": [
+        "coast",
+        "editorial-florals",
+        "editorial-lobby",
+        "editorial-picnic",
+        "editorial-cyclist",
+        "gallery-kayak"
+      ],
+      "spacing": "compact",
+      "captionStyle": "editorial",
+      "signature": "POSTCARDS FOR TOMORROW",
+      "premium": true
+    },
+    {
+      "id": "scrl-sweet-sunday-spread",
+      "title": "Sweet Sunday Spread",
+      "theme": "Food",
+      "shape": "story",
+      "layouts": [
+        "diptych",
+        "masonry",
+        "feature"
+      ],
+      "palette": "rosewood",
+      "photos": [
+        "gallery-citrus",
+        "editorial-espresso",
+        "editorial-florals",
+        "editorial-picnic"
+      ],
+      "spacing": "regular",
+      "captionStyle": "mono",
+      "signature": "SWEET SUNDAY SPREAD",
+      "premium": false
+    },
+    {
+      "id": "scrl-open-road-scrapbook",
+      "title": "Open Road Scrapbook",
+      "theme": "Travel",
+      "shape": "portrait",
+      "layouts": [
+        "cascade",
+        "feature",
+        "offCenter",
+        "offset"
+      ],
+      "palette": "pine",
+      "photos": [
+        "editorial-headland",
+        "gallery-kayak",
+        "coast",
+        "terrace",
+        "strata",
+        "current"
+      ],
+      "spacing": "compact",
+      "captionStyle": "modern",
+      "signature": "OPEN ROAD SCRAPBOOK",
+      "premium": true
     }
   ],
   "reels": [
@@ -2233,7 +2853,7 @@
     }
   ],
   "schemaVersion": 2,
-  "revision": 5,
+  "revision": 6,
   "aliases": [
     {
       "name": "sticker-weekend-3",
