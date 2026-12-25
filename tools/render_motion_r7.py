@@ -76,14 +76,49 @@ def prepare_one(path):
     np.save(target,a)
 @functools.lru_cache(8)
 def bank(name):return np.load(CACHE/(name+'.npy'),mmap_mode='r')
+def _clip_pools():
+    all_stems = sorted(p.stem for p in CLIPS.glob('*.mp4'))
+    pools = {}
+    for stem in all_stems:
+        low = stem.lower()
+        if any(k in low for k in ('fash', 'sty_', 'fashion')): pools.setdefault('fashion', []).append(stem)
+        if any(k in low for k in ('trv_', 'travel', 'city', 'arch', 'highway')): pools.setdefault('travel', []).append(stem)
+        if any(k in low for k in ('cof_', 'food_', 'coffee')): pools.setdefault('food', []).append(stem)
+        if any(k in low for k in ('ocn_', 'sum_', 'beach', 'summer', 'sunset')): pools.setdefault('summer', []).append(stem)
+        if any(k in low for k in ('ngt_', 'night')): pools.setdefault('night', []).append(stem)
+        if any(k in low for k in ('cozy_', 'aes_', 'nature', 'winter', 'lifestyle', 'love')): pools.setdefault('lifestyle', []).append(stem)
+    pools['all'] = all_stems
+    return pools
+
 def recipes():
+    pools = _clip_pools()
+    all_clips = pools['all']
+    theme_pool_key = {
+        'Food & Cafe': 'food', 'Travel': 'travel', 'Cinematic': 'night',
+        '2026 Recap': 'all', 'Business': 'travel', 'Love': 'lifestyle',
+        'Winter': 'lifestyle', 'Lifestyle': 'lifestyle', 'Fashion': 'fashion',
+        'Trends': 'summer', 'Grids': 'travel', 'Digital Core': 'night',
+        'Minimal': 'lifestyle', 'Cut Out': 'fashion', 'Holidays': 'food',
+        'Aesthetic Fonts': 'summer',
+    }
     out=[]
     for i in range(300):
         e=i%14;v=i//14; theme=THEMES[(v+e*3)%22]
         kind='reel' if i<130 else 'story' if i<220 else 'carousel' if i<280 else 'collage'
         slug=re.sub('[^a-z0-9]+','-',theme[0].lower()).strip('-')
         ident=f'{kind}-r7-{re.sub(r"(?<!^)(?=[A-Z])","-",ENGINES[e]).lower()}-{slug}'
-        out.append(dict(index=i,id=ident,engine=ENGINES[e],engineIndex=e,variant=v,themeIndex=(v+e*3)%22,kind=kind,clips=theme[3].split(),title=f'{theme[0]} / '+['Gallery','Cinema','Twelve Chapters','Love in Script','Paper Pop','Messages','Contact OS','Keepsakes','Quiet Slits','Editorial','Type Study','Studio Board','Window Seat','Orbit'][e]))
+        pkey = theme_pool_key.get(theme[2], 'all')
+        pool = pools.get(pkey) or all_clips
+        if len(pool) < 8: pool = pool + all_clips
+        # Distinct 4-clip draw per template using all 118+ clips so adjacent templates never repeat
+        base_idx = (i * 3 + v * 7 + e * 5) % len(pool)
+        picked = []
+        for step in range(4):
+            cand = pool[(base_idx + step * 5) % len(pool)]
+            if cand in picked:
+                cand = all_clips[(i * 7 + step * 11) % len(all_clips)]
+            picked.append(cand)
+        out.append(dict(index=i,id=ident,engine=ENGINES[e],engineIndex=e,variant=v,themeIndex=(v+e*3)%22,kind=kind,clips=picked,title=f'{theme[0]} / '+['Gallery','Cinema','Twelve Chapters','Love in Script','Paper Pop','Messages','Contact OS','Keepsakes','Quiet Slits','Editorial','Type Study','Studio Board','Window Seat','Orbit'][e]))
     return out
 
 def frame(r,f):
@@ -252,7 +287,7 @@ def add_manifest(rs):
         slots=12 if e==2 else 6 if e in (0,1,5) else 4 if e in (6,8,9) else 3 if e in (7,11,12) else 1
         t=dict(id=r['id'],title=r['title'],kind=r['kind'],category=cat,badge='Free' if i<12 else 'Pro',premium=i>=12,ratio='9:16',duration=3.0,slotCount=slots,posterImage='posters/'+r['id']+'.jpg',previewVideo='previews/'+r['id']+'.mp4',lutID=m['luts'][(i*7)%len(m['luts'])]['id'],lutIntensity=.65,filmFX=dict(grain=.08,dust=.02,halation=.1,lightLeak=0,softGlow=.06,chromaticAberration=0,vhs=0,showsDateStamp=False),transition=['crossfade','flashWhite','crossfade','crossfade','whipLeft','flashWhite','glitch','crossfade','crossfade','crossfade','crossfade','crossfade','filmBurn','crossfade'][e],clipMotion='beatPulse',frameStyle=['outline','film35mm','postage','outline','tornPaper','outline','camcorder','polaroid','outline','outline','outline','outline','film35mm','outline'][e],captionMotion=['bouncePop','fade','fade','rise','bouncePop','typewriter','glitchSnap','rise','fade','fade','scalePulse','fade','fade','fade'][e],titleText=theme[1],subtitleText=theme[0].upper(),audioTrackID=m['audioTracks'][i%len(m['audioTracks'])]['id'],slotDurations=[3.0/slots]*slots,compositionStyle=COMPS[e],bubbleText="how's 2026 going?" if e==5 else None,curvedText=theme[1] if e==13 else None,accentBadge='2026' if e==2 else f'{r["variant"]+1:02d}')
         new.append(t)
-    m.update(motionTemplates=old+new,revision=7,updatedAt='2026-12-23T16:00:00Z')
+    m.update(motionTemplates=old+new,revision=8,updatedAt='2026-12-25T07:20:00Z')
     path.write_text(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n')
     (ROOT/'tools/motion-r7-recipes.json').write_text(json.dumps(rs,indent=2)+'\n')
 
